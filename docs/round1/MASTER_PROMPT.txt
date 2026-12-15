@@ -1,0 +1,29 @@
+I'm attaching a zip of image requests for a 3D reconstruction test of one original anime-style character, Kai.
+Make one new image per request.
+
+In the zip: one folder per request with a prompt.txt, and PROMPTS.md with all prompts. There are no start images:
+P1-00 (a turnaround sheet) defines the character. For every later request, use your P1-00 image as the character
+reference and keep the face, hair, outfit, colours, proportions and pose exactly the same.
+
+Work in order: P1-00 first, then P1-01 to P1-08, then P2 (optional). Follow each prompt exactly: plain flat light grey
+background, no floor shadow, the same A-pose, the same size in every view, full body, long-lens look with almost no perspective.
+Never put text, letters, labels, arrows, numbers, grid lines, panel borders, watermarks or logos in an image.
+
+Return: name each image by its number only (P1-00.png, P1-01.png ...). After each, say in one line if anything
+didn't match (pose, outfit, angle, cropping). If you can't do one, skip it, say why, and move on.
+
+P1-00: the most important one: one picture keeps the character consistent
+P1-01: single view, 0 degrees
+P1-02: single view, 45 degrees
+P1-03: single view, 90 degrees
+P1-04: single view, 135 degrees
+P1-05: single view, 180 degrees
+P1-06: single view, 225 degrees
+P1-07: single view, 270 degrees
+P1-08: single view, 315 degrees
+P2-09: optional: high view
+P2-10: optional: high view
+P2-11: optional: high view
+P2-12: optional: high view
+
+If you can't open zip files, tell me and I'll paste the prompts one at a time from PROMPTS.md.

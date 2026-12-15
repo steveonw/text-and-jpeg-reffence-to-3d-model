@@ -1,0 +1,26 @@
+{
+ "body model (B5)": {
+  "acc_med": 0.197,
+  "acc_p90": 0.395,
+  "comp_med": 0.232,
+  "comp_p90": 0.582,
+  "face_med": 0.26,
+  "face_p90": 0.857
+ },
+ "head model": {
+  "acc_med": 0.155,
+  "acc_p90": 0.414,
+  "comp_med": 0.173,
+  "comp_p90": 0.54,
+  "face_med": 0.195,
+  "face_p90": 0.797
+ },
+ "head model + depth": {
+  "acc_med": 0.147,
+  "acc_p90": 0.343,
+  "comp_med": 0.165,
+  "comp_p90": 0.476,
+  "face_med": 0.175,
+  "face_p90": 0.698
+ }
+}

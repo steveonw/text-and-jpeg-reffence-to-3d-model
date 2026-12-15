@@ -1,0 +1,448 @@
+{
+  "cameras": [
+    {
+      "id": "holdout-1",
+      "kind": "body",
+      "azimuth_deg": 22.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        314,
+        95,
+        961,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-2",
+      "kind": "body",
+      "azimuth_deg": 67.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        488,
+        95,
+        786,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-3",
+      "kind": "body",
+      "azimuth_deg": 112.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        488,
+        95,
+        786,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-4",
+      "kind": "body",
+      "azimuth_deg": 157.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        314,
+        95,
+        961,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-5",
+      "kind": "body",
+      "azimuth_deg": 202.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        318,
+        95,
+        965,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-6",
+      "kind": "body",
+      "azimuth_deg": 247.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        493,
+        95,
+        791,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-7",
+      "kind": "body",
+      "azimuth_deg": 292.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        493,
+        95,
+        791,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-8",
+      "kind": "body",
+      "azimuth_deg": 337.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        318,
+        95,
+        965,
+        1184
+      ]
+    }
+  ],
+  "models": [
+    {
+      "index": 1,
+      "model": "theirs_18pictures_nodepth.obj",
+      "mean_iou": 0.9601262500000001,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.956048,
+          "missing_pixels": 108,
+          "excess_pixels": 10392,
+          "mean_abs_depth_error": 0.0047386991791427135
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.963686,
+          "missing_pixels": 196,
+          "excess_pixels": 7131,
+          "mean_abs_depth_error": 0.007267634849995375
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.9645,
+          "missing_pixels": 241,
+          "excess_pixels": 6918,
+          "mean_abs_depth_error": 0.004617263097316027
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.956271,
+          "missing_pixels": 100,
+          "excess_pixels": 10342,
+          "mean_abs_depth_error": 0.0032963596750050783
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.956048,
+          "missing_pixels": 108,
+          "excess_pixels": 10392,
+          "mean_abs_depth_error": 0.0032863630913197994
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.963686,
+          "missing_pixels": 196,
+          "excess_pixels": 7131,
+          "mean_abs_depth_error": 0.004696387331932783
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.9645,
+          "missing_pixels": 241,
+          "excess_pixels": 6918,
+          "mean_abs_depth_error": 0.007438945583999157
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.956271,
+          "missing_pixels": 100,
+          "excess_pixels": 10342,
+          "mean_abs_depth_error": 0.004706494975835085
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.005006018473068252
+    },
+    {
+      "index": 2,
+      "model": "ours_final_calibrated.obj",
+      "mean_iou": 0.962439,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.959628,
+          "missing_pixels": 4570,
+          "excess_pixels": 4851,
+          "mean_abs_depth_error": 0.0039361887611448765
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.962468,
+          "missing_pixels": 4847,
+          "excess_pixels": 2554,
+          "mean_abs_depth_error": 0.005645832046866417
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.96532,
+          "missing_pixels": 4543,
+          "excess_pixels": 2290,
+          "mean_abs_depth_error": 0.004520798102021217
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.96234,
+          "missing_pixels": 3836,
+          "excess_pixels": 4954,
+          "mean_abs_depth_error": 0.003552862210199237
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.959628,
+          "missing_pixels": 4570,
+          "excess_pixels": 4851,
+          "mean_abs_depth_error": 0.0033997870050370693
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.962468,
+          "missing_pixels": 4847,
+          "excess_pixels": 2554,
+          "mean_abs_depth_error": 0.004263058304786682
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.96532,
+          "missing_pixels": 4543,
+          "excess_pixels": 2290,
+          "mean_abs_depth_error": 0.0057566165924072266
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.96234,
+          "missing_pixels": 3836,
+          "excess_pixels": 4954,
+          "mean_abs_depth_error": 0.00405493751168251
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.0043912600667681545
+    }
+  ]
+}

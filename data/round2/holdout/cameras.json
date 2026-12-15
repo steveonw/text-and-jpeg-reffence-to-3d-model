@@ -1,0 +1,45 @@
+{
+  "projection": "orthographic",
+  "views": [
+    {
+      "id": "holdout-1",
+      "azimuth_deg": 22.5,
+      "pixels_per_unit": 1090
+    },
+    {
+      "id": "holdout-2",
+      "azimuth_deg": 67.5,
+      "pixels_per_unit": 1090
+    },
+    {
+      "id": "holdout-3",
+      "azimuth_deg": 112.5,
+      "pixels_per_unit": 1090
+    },
+    {
+      "id": "holdout-4",
+      "azimuth_deg": 157.5,
+      "pixels_per_unit": 1090
+    },
+    {
+      "id": "holdout-5",
+      "azimuth_deg": 202.5,
+      "pixels_per_unit": 1090
+    },
+    {
+      "id": "holdout-6",
+      "azimuth_deg": 247.5,
+      "pixels_per_unit": 1090
+    },
+    {
+      "id": "holdout-7",
+      "azimuth_deg": 292.5,
+      "pixels_per_unit": 1090
+    },
+    {
+      "id": "holdout-8",
+      "azimuth_deg": 337.5,
+      "pixels_per_unit": 1090
+    }
+  ]
+}

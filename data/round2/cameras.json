@@ -1,0 +1,979 @@
+{
+  "projection": "orthographic",
+  "image_size_px": [
+    1280,
+    1280
+  ],
+  "sample_point": "[column + 0.5, row + 0.5]",
+  "world": "x screen-right at front, y up, z toward front camera. One unit is full height. Origin between feet at ground.",
+  "background_rgb": [
+    230,
+    230,
+    230
+  ],
+  "depth_png": "uint16. Zero is background. For nonzero q, normalized signed depth toward the camera = (float(q)-32768)/54500 relative to view origin.",
+  "views": [
+    {
+      "id": "R2-01",
+      "kind": "body",
+      "azimuth_deg": 0,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        1.0,
+        0,
+        0.0
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        293,
+        95,
+        986,
+        1184
+      ]
+    },
+    {
+      "id": "R2-02",
+      "kind": "body",
+      "azimuth_deg": 45,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.7071067811865476,
+        0,
+        0.7071067811865475
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        382,
+        95,
+        893,
+        1184
+      ]
+    },
+    {
+      "id": "R2-03",
+      "kind": "body",
+      "azimuth_deg": 90,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        6.123233995736766e-17,
+        0,
+        1.0
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        511,
+        95,
+        738,
+        1184
+      ]
+    },
+    {
+      "id": "R2-04",
+      "kind": "body",
+      "azimuth_deg": 135,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865475
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        382,
+        95,
+        893,
+        1184
+      ]
+    },
+    {
+      "id": "R2-05",
+      "kind": "body",
+      "azimuth_deg": 180,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -1.0,
+        0,
+        1.2246467991473532e-16
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -1.2246467991473532e-16,
+        0.0,
+        -1.0
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        293,
+        95,
+        986,
+        1184
+      ]
+    },
+    {
+      "id": "R2-06",
+      "kind": "body",
+      "azimuth_deg": 225,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.7071067811865477,
+        0,
+        -0.7071067811865475
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        0.7071067811865475,
+        0.0,
+        -0.7071067811865477
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        386,
+        95,
+        897,
+        1184
+      ]
+    },
+    {
+      "id": "R2-07",
+      "kind": "body",
+      "azimuth_deg": 270,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -1.8369701987210297e-16,
+        0,
+        -1.0
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        1.0,
+        0.0,
+        -1.8369701987210297e-16
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        541,
+        95,
+        768,
+        1184
+      ]
+    },
+    {
+      "id": "R2-08",
+      "kind": "body",
+      "azimuth_deg": 315,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.7071067811865474,
+        0,
+        -0.7071067811865477
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        0.7071067811865477,
+        0.0,
+        0.7071067811865474
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        386,
+        95,
+        897,
+        1184
+      ]
+    },
+    {
+      "id": "R2-09",
+      "kind": "head",
+      "azimuth_deg": 0,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.9045871559633027,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        560
+      ],
+      "pixels_per_unit": 5362.8,
+      "right": [
+        1.0,
+        0,
+        0.0
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        0,
+        48,
+        1279,
+        1279
+      ]
+    },
+    {
+      "id": "R2-10",
+      "kind": "head",
+      "azimuth_deg": 45,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.9045871559633027,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        560
+      ],
+      "pixels_per_unit": 5362.8,
+      "right": [
+        0.7071067811865476,
+        0,
+        0.7071067811865475
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        110,
+        48,
+        1211,
+        1279
+      ]
+    },
+    {
+      "id": "R2-11",
+      "kind": "head",
+      "azimuth_deg": 90,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.9045871559633027,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        560
+      ],
+      "pixels_per_unit": 5362.8,
+      "right": [
+        6.123233995736766e-17,
+        0,
+        1.0
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        174,
+        48,
+        1056,
+        1279
+      ]
+    },
+    {
+      "id": "R2-12",
+      "kind": "head",
+      "azimuth_deg": 270,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.9045871559633027,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        560
+      ],
+      "pixels_per_unit": 5362.8,
+      "right": [
+        -1.8369701987210297e-16,
+        0,
+        -1.0
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        1.0,
+        0.0,
+        -1.8369701987210297e-16
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        223,
+        48,
+        1105,
+        1279
+      ]
+    },
+    {
+      "id": "R2-13",
+      "kind": "head",
+      "azimuth_deg": 315,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.9045871559633027,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        560
+      ],
+      "pixels_per_unit": 5362.8,
+      "right": [
+        0.7071067811865474,
+        0,
+        -0.7071067811865477
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        0.7071067811865477,
+        0.0,
+        0.7071067811865474
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        129,
+        48,
+        1204,
+        1279
+      ]
+    },
+    {
+      "id": "R2-14",
+      "kind": "elevated",
+      "azimuth_deg": 0,
+      "elevation_deg": 30,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        1.0,
+        0,
+        0.0
+      ],
+      "down": [
+        -0.0,
+        -0.8660254037844387,
+        0.49999999999999994
+      ],
+      "toward_camera": [
+        -0.0,
+        0.49999999999999994,
+        0.8660254037844387
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        293,
+        152,
+        986,
+        1154
+      ]
+    },
+    {
+      "id": "R2-15",
+      "kind": "elevated",
+      "azimuth_deg": 90,
+      "elevation_deg": 30,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        6.123233995736766e-17,
+        0,
+        1.0
+      ],
+      "down": [
+        -0.49999999999999994,
+        -0.8660254037844387,
+        3.0616169978683824e-17
+      ],
+      "toward_camera": [
+        -0.8660254037844387,
+        0.49999999999999994,
+        5.3028761936245346e-17
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        511,
+        156,
+        738,
+        1179
+      ]
+    },
+    {
+      "id": "R2-16",
+      "kind": "elevated",
+      "azimuth_deg": 180,
+      "elevation_deg": 30,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -1.0,
+        0,
+        1.2246467991473532e-16
+      ],
+      "down": [
+        -6.123233995736765e-17,
+        -0.8660254037844387,
+        -0.49999999999999994
+      ],
+      "toward_camera": [
+        -1.0605752387249069e-16,
+        0.49999999999999994,
+        -0.8660254037844387
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        293,
+        156,
+        986,
+        1131
+      ]
+    },
+    {
+      "id": "R2-17",
+      "kind": "elevated",
+      "azimuth_deg": 270,
+      "elevation_deg": 30,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -1.8369701987210297e-16,
+        0,
+        -1.0
+      ],
+      "down": [
+        0.49999999999999994,
+        -0.8660254037844387,
+        -9.184850993605147e-17
+      ],
+      "toward_camera": [
+        0.8660254037844387,
+        0.49999999999999994,
+        -1.5908628580873602e-16
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        541,
+        156,
+        768,
+        1179
+      ]
+    },
+    {
+      "id": "R2-18",
+      "kind": "top",
+      "azimuth_deg": 0,
+      "elevation_deg": 90,
+      "origin": [
+        0.0,
+        0.5,
+        -0.003669724770642202
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        1.0,
+        0,
+        0.0
+      ],
+      "down": [
+        -0.0,
+        -6.123233995736766e-17,
+        1.0
+      ],
+      "toward_camera": [
+        -0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        293,
+        515,
+        986,
+        742
+      ]
+    },
+    {
+      "id": "R2-19",
+      "kind": "clay",
+      "azimuth_deg": 0,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        1.0,
+        0,
+        0.0
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        293,
+        95,
+        986,
+        1184
+      ]
+    },
+    {
+      "id": "R2-20",
+      "kind": "clay",
+      "azimuth_deg": 45,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.7071067811865476,
+        0,
+        0.7071067811865475
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        382,
+        95,
+        893,
+        1184
+      ]
+    },
+    {
+      "id": "R2-21",
+      "kind": "clay",
+      "azimuth_deg": 90,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        6.123233995736766e-17,
+        0,
+        1.0
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        511,
+        95,
+        738,
+        1184
+      ]
+    },
+    {
+      "id": "R2-22",
+      "kind": "clay",
+      "azimuth_deg": 135,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865475
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        382,
+        95,
+        893,
+        1184
+      ]
+    },
+    {
+      "id": "R2-23",
+      "kind": "clay",
+      "azimuth_deg": 180,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -1.0,
+        0,
+        1.2246467991473532e-16
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -1.2246467991473532e-16,
+        0.0,
+        -1.0
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        293,
+        95,
+        986,
+        1184
+      ]
+    },
+    {
+      "id": "R2-24",
+      "kind": "clay",
+      "azimuth_deg": 225,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.7071067811865477,
+        0,
+        -0.7071067811865475
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        0.7071067811865475,
+        0.0,
+        -0.7071067811865477
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        386,
+        95,
+        897,
+        1184
+      ]
+    },
+    {
+      "id": "R2-25",
+      "kind": "clay",
+      "azimuth_deg": 270,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -1.8369701987210297e-16,
+        0,
+        -1.0
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        1.0,
+        0.0,
+        -1.8369701987210297e-16
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        541,
+        95,
+        768,
+        1184
+      ]
+    },
+    {
+      "id": "R2-26",
+      "kind": "clay",
+      "azimuth_deg": 315,
+      "elevation_deg": 0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640,
+        640
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.7071067811865474,
+        0,
+        -0.7071067811865477
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        0.7071067811865477,
+        0.0,
+        0.7071067811865474
+      ],
+      "visible_bounds_inclusive_xyxy": [
+        386,
+        95,
+        897,
+        1184
+      ]
+    }
+  ]
+}

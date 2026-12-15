@@ -1,0 +1,81 @@
+{
+ "model": "B5_strict_depth_from_clay",
+ "accuracy": {
+  "median": 0.243,
+  "mean": 0.379,
+  "p90": 0.827,
+  "within_0.5pct": 0.8,
+  "within_1pct": 0.928
+ },
+ "completeness": {
+  "median": 0.236,
+  "mean": 0.329,
+  "p90": 0.637,
+  "within_0.5pct": 0.844,
+  "within_1pct": 0.963
+ },
+ "completeness_by_region_median": {
+  "head": 0.216,
+  "hands": 0.213,
+  "legs+feet": 0.224,
+  "torso+arms": 0.271
+ },
+ "completeness_by_region_p90": {
+  "head": 0.504,
+  "hands": 0.409,
+  "legs+feet": 0.479,
+  "torso+arms": 0.805
+ },
+ "per_camera": {
+  "1": {
+   "outline_iou": 0.9543,
+   "depth_err_median": 0.39,
+   "depth_err_p90": 1.298,
+   "depth_bias_median": 0.377
+  },
+  "2": {
+   "outline_iou": 0.9606,
+   "depth_err_median": 0.37,
+   "depth_err_p90": 1.207,
+   "depth_bias_median": 0.352
+  },
+  "3": {
+   "outline_iou": 0.9593,
+   "depth_err_median": 0.341,
+   "depth_err_p90": 1.481,
+   "depth_bias_median": 0.309
+  },
+  "4": {
+   "outline_iou": 0.9545,
+   "depth_err_median": 0.302,
+   "depth_err_p90": 1.038,
+   "depth_bias_median": 0.287
+  },
+  "5": {
+   "outline_iou": 0.9543,
+   "depth_err_median": 0.294,
+   "depth_err_p90": 1.127,
+   "depth_bias_median": 0.265
+  },
+  "6": {
+   "outline_iou": 0.9606,
+   "depth_err_median": 0.306,
+   "depth_err_p90": 1.039,
+   "depth_bias_median": 0.291
+  },
+  "7": {
+   "outline_iou": 0.9593,
+   "depth_err_median": 0.343,
+   "depth_err_p90": 1.549,
+   "depth_bias_median": 0.318
+  },
+  "8": {
+   "outline_iou": 0.9545,
+   "depth_err_median": 0.368,
+   "depth_err_p90": 1.17,
+   "depth_bias_median": 0.353
+  }
+ },
+ "mean_outline_iou_vs_true": 0.9572,
+ "mean_depth_err_median": 0.339
+}

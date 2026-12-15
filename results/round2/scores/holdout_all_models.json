@@ -1,0 +1,773 @@
+{
+  "cameras": [
+    {
+      "id": "holdout-1",
+      "kind": "body",
+      "azimuth_deg": 22.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        314,
+        95,
+        961,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-2",
+      "kind": "body",
+      "azimuth_deg": 67.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        -0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        488,
+        95,
+        786,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-3",
+      "kind": "body",
+      "azimuth_deg": 112.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        488,
+        95,
+        786,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-4",
+      "kind": "body",
+      "azimuth_deg": 157.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "down": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        -0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        314,
+        95,
+        961,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-5",
+      "kind": "body",
+      "azimuth_deg": 202.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        318,
+        95,
+        965,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-6",
+      "kind": "body",
+      "azimuth_deg": 247.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        -0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "toward_camera": [
+        0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        493,
+        95,
+        791,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-7",
+      "kind": "body",
+      "azimuth_deg": 292.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.3826834261417389,
+        0.0,
+        -0.9238795042037964
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        0.9238795042037964,
+        0.0,
+        0.3826834261417389
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        493,
+        95,
+        791,
+        1184
+      ]
+    },
+    {
+      "id": "holdout-8",
+      "kind": "body",
+      "azimuth_deg": 337.5,
+      "elevation_deg": 0.0,
+      "origin": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "centre_px": [
+        640.0,
+        640.0
+      ],
+      "pixels_per_unit": 1090.0,
+      "right": [
+        0.9238795042037964,
+        0.0,
+        -0.3826834261417389
+      ],
+      "down": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward_camera": [
+        0.3826834261417389,
+        0.0,
+        0.9238795042037964
+      ],
+      "cropped": false,
+      "mask": "registered depth",
+      "bounds_xyxy": [
+        318,
+        95,
+        965,
+        1184
+      ]
+    }
+  ],
+  "models": [
+    {
+      "index": 1,
+      "model": "theirs_A_image_only.obj",
+      "mean_iou": 0.917479,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.91469,
+          "missing_pixels": 72,
+          "excess_pixels": 21233,
+          "mean_abs_depth_error": 0.008613964542746544
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.91903,
+          "missing_pixels": 83,
+          "excess_pixels": 17058,
+          "mean_abs_depth_error": 0.013805664144456387
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.920551,
+          "missing_pixels": 96,
+          "excess_pixels": 16703,
+          "mean_abs_depth_error": 0.010431279428303242
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.915645,
+          "missing_pixels": 65,
+          "excess_pixels": 20975,
+          "mean_abs_depth_error": 0.008343604393303394
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.91469,
+          "missing_pixels": 72,
+          "excess_pixels": 21233,
+          "mean_abs_depth_error": 0.00831049494445324
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.91903,
+          "missing_pixels": 83,
+          "excess_pixels": 17058,
+          "mean_abs_depth_error": 0.010598755441606045
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.920551,
+          "missing_pixels": 96,
+          "excess_pixels": 16703,
+          "mean_abs_depth_error": 0.01404572743922472
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.915645,
+          "missing_pixels": 65,
+          "excess_pixels": 20975,
+          "mean_abs_depth_error": 0.008586355485022068
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.010341980727389455
+    },
+    {
+      "index": 2,
+      "model": "theirs_A_rerun_here.obj",
+      "mean_iou": 0.9202400000000001,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.91736,
+          "missing_pixels": 30,
+          "excess_pixels": 20552,
+          "mean_abs_depth_error": 0.00835750624537468
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.921981,
+          "missing_pixels": 29,
+          "excess_pixels": 16439,
+          "mean_abs_depth_error": 0.01349522266536951
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.923409,
+          "missing_pixels": 32,
+          "excess_pixels": 16118,
+          "mean_abs_depth_error": 0.01021235715597868
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.91821,
+          "missing_pixels": 23,
+          "excess_pixels": 20324,
+          "mean_abs_depth_error": 0.008091632276773453
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.91736,
+          "missing_pixels": 30,
+          "excess_pixels": 20552,
+          "mean_abs_depth_error": 0.008055457845330238
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.921981,
+          "missing_pixels": 29,
+          "excess_pixels": 16439,
+          "mean_abs_depth_error": 0.01036933995783329
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.923409,
+          "missing_pixels": 32,
+          "excess_pixels": 16118,
+          "mean_abs_depth_error": 0.0137595534324646
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.91821,
+          "missing_pixels": 23,
+          "excess_pixels": 20324,
+          "mean_abs_depth_error": 0.008326559327542782
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.010083453613333404
+    },
+    {
+      "index": 3,
+      "model": "theirs_B_eight_depth.obj",
+      "mean_iou": 0.984489,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.984245,
+          "missing_pixels": 2981,
+          "excess_pixels": 629,
+          "mean_abs_depth_error": 0.0009309552842751145
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.984961,
+          "missing_pixels": 2478,
+          "excess_pixels": 456,
+          "mean_abs_depth_error": 0.0012538374867290258
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.984483,
+          "missing_pixels": 2572,
+          "excess_pixels": 457,
+          "mean_abs_depth_error": 0.0009982847841456532
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.984267,
+          "missing_pixels": 2977,
+          "excess_pixels": 627,
+          "mean_abs_depth_error": 0.0008822536328807473
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.984245,
+          "missing_pixels": 2981,
+          "excess_pixels": 629,
+          "mean_abs_depth_error": 0.0008816462941467762
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.984961,
+          "missing_pixels": 2478,
+          "excess_pixels": 456,
+          "mean_abs_depth_error": 0.0010247724130749702
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.984483,
+          "missing_pixels": 2572,
+          "excess_pixels": 457,
+          "mean_abs_depth_error": 0.0012770695611834526
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.984267,
+          "missing_pixels": 2977,
+          "excess_pixels": 627,
+          "mean_abs_depth_error": 0.0009197245817631483
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.001021068004774861
+    },
+    {
+      "index": 4,
+      "model": "theirs_C_full_depth.obj",
+      "mean_iou": 0.984604,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.984658,
+          "missing_pixels": 1247,
+          "excess_pixels": 2294,
+          "mean_abs_depth_error": 0.0011173976818099618
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.984706,
+          "missing_pixels": 1421,
+          "excess_pixels": 1580,
+          "mean_abs_depth_error": 0.001459250575862825
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.984342,
+          "missing_pixels": 1491,
+          "excess_pixels": 1583,
+          "mean_abs_depth_error": 0.0012591369450092316
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.98471,
+          "missing_pixels": 1239,
+          "excess_pixels": 2289,
+          "mean_abs_depth_error": 0.0011014025658369064
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.984658,
+          "missing_pixels": 1247,
+          "excess_pixels": 2294,
+          "mean_abs_depth_error": 0.0011024923296645284
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.984706,
+          "missing_pixels": 1421,
+          "excess_pixels": 1580,
+          "mean_abs_depth_error": 0.0012647391995415092
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.984342,
+          "missing_pixels": 1491,
+          "excess_pixels": 1583,
+          "mean_abs_depth_error": 0.001491294358856976
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.98471,
+          "missing_pixels": 1239,
+          "excess_pixels": 2289,
+          "mean_abs_depth_error": 0.00111380813177675
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.001238690223544836
+    },
+    {
+      "index": 5,
+      "model": "ours_round1kit_imageonly.obj",
+      "mean_iou": 0.8833565000000001,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.865179,
+          "missing_pixels": 744,
+          "excess_pixels": 34748,
+          "mean_abs_depth_error": 0.01267873216420412
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.897858,
+          "missing_pixels": 565,
+          "excess_pixels": 21513,
+          "mean_abs_depth_error": 0.018924538046121597
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.90296,
+          "missing_pixels": 638,
+          "excess_pixels": 20222,
+          "mean_abs_depth_error": 0.01391315646469593
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.867429,
+          "missing_pixels": 512,
+          "excess_pixels": 34324,
+          "mean_abs_depth_error": 0.010778401978313923
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.865179,
+          "missing_pixels": 744,
+          "excess_pixels": 34748,
+          "mean_abs_depth_error": 0.010920110158622265
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.897858,
+          "missing_pixels": 565,
+          "excess_pixels": 21513,
+          "mean_abs_depth_error": 0.01425604522228241
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.90296,
+          "missing_pixels": 638,
+          "excess_pixels": 20222,
+          "mean_abs_depth_error": 0.019552433863282204
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.867429,
+          "missing_pixels": 512,
+          "excess_pixels": 34324,
+          "mean_abs_depth_error": 0.012931173667311668
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.014244323945604265
+    },
+    {
+      "index": 6,
+      "model": "ours_calibrated_8level_only.obj",
+      "mean_iou": 0.9000975,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.894915,
+          "missing_pixels": 1,
+          "excess_pixels": 26831,
+          "mean_abs_depth_error": 0.010245759040117264
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.904298,
+          "missing_pixels": 4,
+          "excess_pixels": 20594,
+          "mean_abs_depth_error": 0.016092590987682343
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.905756,
+          "missing_pixels": 8,
+          "excess_pixels": 20254,
+          "mean_abs_depth_error": 0.012848400510847569
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.895421,
+          "missing_pixels": 2,
+          "excess_pixels": 26679,
+          "mean_abs_depth_error": 0.010134964250028133
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.894915,
+          "missing_pixels": 1,
+          "excess_pixels": 26831,
+          "mean_abs_depth_error": 0.010093528777360916
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.904298,
+          "missing_pixels": 4,
+          "excess_pixels": 20594,
+          "mean_abs_depth_error": 0.012981611303985119
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.905756,
+          "missing_pixels": 8,
+          "excess_pixels": 20254,
+          "mean_abs_depth_error": 0.01636345125734806
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.895421,
+          "missing_pixels": 2,
+          "excess_pixels": 26679,
+          "mean_abs_depth_error": 0.010216085240244865
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.012372048920951784
+    },
+    {
+      "index": 7,
+      "model": "ours_final_calibrated.obj",
+      "mean_iou": 0.962439,
+      "views": [
+        {
+          "view": "holdout-1",
+          "iou": 0.959628,
+          "missing_pixels": 4570,
+          "excess_pixels": 4851,
+          "mean_abs_depth_error": 0.0039361887611448765
+        },
+        {
+          "view": "holdout-2",
+          "iou": 0.962468,
+          "missing_pixels": 4847,
+          "excess_pixels": 2554,
+          "mean_abs_depth_error": 0.005645832046866417
+        },
+        {
+          "view": "holdout-3",
+          "iou": 0.96532,
+          "missing_pixels": 4543,
+          "excess_pixels": 2290,
+          "mean_abs_depth_error": 0.004520798102021217
+        },
+        {
+          "view": "holdout-4",
+          "iou": 0.96234,
+          "missing_pixels": 3836,
+          "excess_pixels": 4954,
+          "mean_abs_depth_error": 0.003552862210199237
+        },
+        {
+          "view": "holdout-5",
+          "iou": 0.959628,
+          "missing_pixels": 4570,
+          "excess_pixels": 4851,
+          "mean_abs_depth_error": 0.0033997870050370693
+        },
+        {
+          "view": "holdout-6",
+          "iou": 0.962468,
+          "missing_pixels": 4847,
+          "excess_pixels": 2554,
+          "mean_abs_depth_error": 0.004263058304786682
+        },
+        {
+          "view": "holdout-7",
+          "iou": 0.96532,
+          "missing_pixels": 4543,
+          "excess_pixels": 2290,
+          "mean_abs_depth_error": 0.0057566165924072266
+        },
+        {
+          "view": "holdout-8",
+          "iou": 0.96234,
+          "missing_pixels": 3836,
+          "excess_pixels": 4954,
+          "mean_abs_depth_error": 0.00405493751168251
+        }
+      ],
+      "depth_overlap_views": 8,
+      "mean_abs_depth_error": 0.0043912600667681545
+    }
+  ]
+}

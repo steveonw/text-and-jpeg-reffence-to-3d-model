@@ -4,4 +4,4 @@ scikit-image
 pillow
 onnxruntime
 rembg
-# Node.js 18+ is also needed for rendering with cpu3d (see tools/setup.sh)
+# The default renderer uses Node.js 18+. The optional Python renderer needs a native build.

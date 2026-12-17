@@ -6,6 +6,35 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+## Render the saved models with Python
+
+Node remains the default. A second renderer uses Python and the native CPU preview from [cpu3d-phyon](https://github.com/steveonw/cpu3d-phyon). It can replay the published meshes without Node, the carving pipeline or the depth network. Start in this repository with a C compiler and Python 3.12.
+
+```sh
+git clone https://github.com/steveonw/cpu3d-phyon.git ../cpu3d-phyon
+python -m pip install -r ../cpu3d-phyon/requirements.txt
+python ../cpu3d-phyon/build_native.py
+python kit/kai_view.py replay --archive results/round1/kai_round1.obj.gz --renderer python
+python kit/r2_shots.py results/round2/kai_r2_final.obj.gz out/demo 1,10,18 --renderer python --buffers
+python kit/render.py mug --renderer python
+```
+
+The scripts look for a sibling checkout named `cpu3d-phyon`. Set `CPU3D_PYTHON` to its root if it lives elsewhere. The existing `CPU3D` variable still selects the JavaScript checkout. Omit `--renderer python` and `--buffers` for the original Node path.
+
+| Input | Output |
+|---|---|
+| Round 1 | Eight level views, two additional angles and 72 turntable frames in `out/round1/render_replay`. See `out/round1/replay_compare.png` and `replay_face.png`. |
+| Round 2 | `out/demo/R2-01.png`, `R2-10.png` and `R2-18.png` plus the model and job files. Add `--turn 72` for a full turntable. |
+| Mug | `out/mug/gt` contains the same 12 view names, depth files, camera list and OBJ layout as `kit/gt.mjs`. Both paths write here. |
+
+For a new reconstruction, append `--renderer python` to the existing `kai_view.py` or `r2_shots.py` command. A kit NPZ exports triangles with corners 2 and 3 swapped once. The saved colored OBJ archives already have that winding. Archive replay uses their published precision. It does not recreate the original unrounded NPZ.
+
+To reuse an existing JSON job, run `python kit/render.py round2 out/demo/job.json --renderer python` from the directory where it was made. Relative model and output paths use the working directory. For a Round 1 model, use `python kit/render.py round1 MODEL.json OUTDIR --renderer python`.
+
+**Optional buffers.** Add `--buffers` to a Python render to write a column-major view and projection matrix per shot in `matrices.json`, a white foreground mask in `NAME.mask.png` and raw little-endian float32 reciprocal view depth in `NAME.depth`. The mug always writes depth. Each buffer has image dimensions and rows run from the top down. Zero is background. For a foreground pixel, divide one by its value to recover positive camera-space depth. The separate 1280 × 1280 Round 2 reference PNGs encode signed depth along the orthographic camera axis. For nonzero samples use `(float(q) - 32768) / 54500`. Keep the original PNGs for scoring.
+
+**Checks.** [The 290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 models and the mug. At one and eight Python workers, Node and Python agreed on every RGBA value, inverse depth and coverage bit. This compares the renderers on shared inputs. Reconstruction quality is measured separately by `r2_eval.py`. For the seven offline checks install NumPy, Pillow and SciPy and run `python -m unittest discover -s tests -v`.
+
 ## How it works
 
 1. **Cut-outs.** Separate Kai from the background in each picture.
@@ -48,7 +77,7 @@ On 8 held-out angles that no model was built from:
 
 ```bash
 pip install -r requirements.txt
-bash tools/setup.sh        # Depth Anything V2 Small (ONNX, 99 MB) and cpu3d at 122de8a; Node 18+ for rendering
+bash tools/setup.sh        # Depth Anything V2 Small (ONNX, 99 MB) and cpu3d at 122de8a; Node 18+ for the default renderer
 ```
 
 ## Reproduce round 2 (about 2 minutes on 2 cores)

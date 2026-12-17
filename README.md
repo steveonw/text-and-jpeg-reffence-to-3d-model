@@ -45,13 +45,34 @@ Open `out/ortho/R2-10.png` to inspect the head crop. The new job preserves each 
 - `--depth-png` selects orthographic projection and writes `R2-10.depth.png` in the reference format. Zero means background. A value of 32768 lies on the view origin plane. Larger values are nearer the camera. The optional raw `.depth` file above uses different units.
 - `--buffers` adds the masks, matrices and raw depth files. Repeat it on replay. Use a separate output directory to preserve the original reference files.
 
-[Step 08E](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/ortho) checked the projection and depth encoding against all 18 distinct camera records. Step 08F will compare triangle rendering with the existing point sampler on the same mesh and eight held-out angles. The scores below still use the original method.
+[Step 08E](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/ortho) checked the projection and depth encoding against all 18 distinct camera records.
+
+### Score Kai on eight held-out angles
+
+Run from the kit root after installing the renderer. Use a fresh output directory for each run. The first command uses the triangle renderer alone. The comparison also needs SciPy for the old point sampler.
+
+```sh
+python3 kit/r2_score.py out/check --method triangles
+python3 -m pip install scipy
+python3 kit/r2_score.py out/compare --repeat 5
+```
+
+Open `out/compare/report.html` locally. Select any angle, toggle the depth and outline maps, then click to zoom. The page works offline. The folder also contains full-resolution maps, signed depth arrays, camera records, input hashes, timings and per-view scores.
+
+| Same final mesh | Outline IoU | Mean absolute depth error | Median time per view |
+|---|---:|---:|---:|
+| Point samples | 96.35% | 0.497% | 377.4 ms |
+| Triangles | 96.24% | 0.439% | 81.4 ms |
+
+The times cover warm mask and depth generation on one host with eight workers available. Depth errors are percentages of Kai’s height. Both methods use the same 668,896 triangles. The model used 18 color views and eight paired clay pictures for estimated depth. The measured depth PNGs serve only as references. See the [08F results and reproduction checks](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/holdout).
+
+Use `--model FILE` for a kit NPZ or colored OBJ.GZ in Kai coordinates. Supply `--inputs color-only`, `--inputs paired-clay` or `--inputs true-depth` according to how the model was built. Choose `--method points` for the original sampler alone. The new command always evaluates the eight held-out cameras and never aligns the model. The older `r2_eval.py` measures 3D nearest-point distances and uses training angles 1–8 for its separate per-camera loop.
 
 ### Compatibility and checks
 
 **Optional Node comparison.** With Node 18+ installed, run `bash tools/setup.sh --node` once to fetch the pinned JavaScript renderer. Add `--renderer node` to a render command and omit `--buffers`. Both paths use the same output names. The explicit `--renderer python` option still works. Developers can set `CPU3D` for the JavaScript checkout or `CPU3D_PYTHON` for a built renderer source tree. Without an override the kit looks for the installed Python package first, then a sibling `cpu3d-phyon` checkout.
 
-**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Reconstruction quality is scored separately by `r2_eval.py`. Run the eleven offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
+**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Run the 23 offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
 
 ## How it works
 
@@ -70,11 +91,12 @@ Open `out/ortho/R2-10.png` to inspect the head crop. The new job preserves each 
 |---|---|---|
 | Mug test | cpu3d-rendered mug, 12 views | Carving works. The depth step struggles with the open top (see docs/PROGRESS.md) |
 | 1 | 8 drawn turnaround pictures | Outlines match 91%. The face is smeared, because the drawn views disagree with each other |
-| 2 | 26 pictures rendered from one 3D pose, plus camera file and true depth | Within **0.14%** of Kai's height (about 2.4 mm on a 1.7 m person) of the true surface. **97.7%** of the surface is within 1%. A real face |
+| 2 | 18 color images, eight paired clay images and cameras. True depth for scoring only | Within **0.14%** of Kai's height (about 2.4 mm on a 1.7 m person) of the true surface. **97.7%** of the surface is within 1%. A real face |
 
-On 8 held-out angles that no model was built from:
-- With the same 18 pictures, our model scores 96.2% outline match and 0.44% depth error.
-- The other AI's "Reference-to-3D Studio" tool scores 96.0% and 0.50%.
+The historical judge also scored eight angles held out of reconstruction.
+
+- Our final model scores 96.2% outline match and 0.44% depth error. Its body used estimated depth from the paired clay pictures.
+- Reference-to-3D Studio scored 96.0% and 0.50% with 18 pictures. The different inputs limit direct comparison.
 - See [docs/COMPARISON_reference_to_3d_studio.md](docs/COMPARISON_reference_to_3d_studio.md).
 
 ![Round 2 comparison](results/round2/body_compare.png)

@@ -18,14 +18,14 @@ def renderer_options(parser):
                         help="Also save depth, masks and camera matrices with the Python renderer")
 
 
-def _python_engine():
+def engine_module():
     # Prefer the installed package. Keep the explicit source override and
     # sibling checkout for developers working on both repositories.
     source = os.environ.get("CPU3D_PYTHON")
     if source is None:
         try:
-            from cpu3d.kit_render import render_kit
-            return render_kit
+            from cpu3d import kit_render
+            return kit_render
         except ModuleNotFoundError as exc:
             if exc.name != "cpu3d":
                 raise
@@ -35,10 +35,14 @@ def _python_engine():
         raise SystemExit("Install requirements-render.txt or set CPU3D_PYTHON to the renderer checkout.")
     sys.path.insert(0, str(folder))
     try:
-        from kit_render import render_kit
-        return render_kit
+        import kit_render
+        return kit_render
     finally:
         sys.path.pop(0)
+
+
+def _python_engine():
+    return engine_module().render_kit
 
 
 def run(mode, options, *args, arrays=None):
@@ -73,7 +77,7 @@ def export_npz(dest, v, f, c):
     return write_model(dest, v.round(5), f[:, [0, 2, 1]], c.round(4))
 
 
-def export_archive(source, dest):
+def read_archive(source):
     """Read only the kit's vertex-colored, triangulated OBJ exports. Winding is final."""
     import numpy as np
 
@@ -102,7 +106,11 @@ def export_archive(source, dest):
         raise ValueError("Invalid OBJ geometry")
     if v[:, 3:].min() < 0 or v[:, 3:].max() > 1:
         raise ValueError("Expected vertex colors between 0 and 1")
-    return write_model(dest, v[:, :3], f-1, v[:, 3:])
+    return v[:, :3], f-1, v[:, 3:]
+
+
+def export_archive(source, dest):
+    return write_model(dest, *read_archive(source))
 
 
 def main():

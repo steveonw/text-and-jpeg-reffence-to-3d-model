@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kai · Held-out views</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0e1722;--panel:#1a2939;--line:#2b3d50;--text:#f3f7fb;--sub:#afc1d1;--hi:#77e1cd}
+body{background:var(--bg);color:var(--text);font:15px/1.5 Arial,"DejaVu Sans",sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1320px;margin:auto;padding:26px 32px 48px}
+header,.row,.legend,.tools,.heading,.pair{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{font-size:12px;color:var(--hi);letter-spacing:2.4px;font-weight:750;border-bottom:1px solid var(--line);padding-bottom:12px}
+header span:last-child,.muted,p{color:var(--sub)}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(28px,3vw,40px);letter-spacing:-1.35px;line-height:1.25}
+h2{font-size:21px;letter-spacing:-.35px}
+.heading{margin:21px 0 16px}
+#model{font-size:14px;margin-top:5px;overflow-wrap:anywhere}
+.big{color:var(--hi);font-weight:680}
+.tools{background:var(--panel);padding:10px 13px;border-radius:10px}
+button{font:inherit;cursor:pointer;color:var(--sub);background:transparent;border:1px solid transparent;padding:7px 12px;border-radius:6px;font-weight:650;font-size:14px}
+button[aria-pressed=true]{color:#0c2928;background:var(--hi)}
+button:hover,button:focus-visible{border-color:var(--hi);color:white}
+button[aria-pressed=true]:hover,button[aria-pressed=true]:focus-visible{color:#0c2928}
+.switch{display:flex;background:#101d2b;padding:3px;border-radius:8px;gap:3px;flex-wrap:wrap}
+#panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin:16px 0 12px}
+figure{min-width:0}
+h3{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;margin:0 0 8px}
+h3 small,figcaption,.legend{font-size:13px;color:var(--sub);font-weight:500}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1;background:#122030;border-radius:9px;cursor:zoom-in;outline:1px solid var(--line)}
+figcaption{margin-top:7px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}
+.legend{justify-content:flex-start;gap:0;padding:3px 0 17px}
+.legend span{display:inline-flex;align-items:center;margin-right:13px;line-height:1.7;flex-wrap:wrap}
+i{margin-right:6px;width:11px;height:11px;border-radius:3px;display:inline-block}
+#hint{margin-left:auto;margin-right:0} #key{margin-right:0}
+#summary{border-top:1px solid var(--line);padding-top:16px}
+.scroll{overflow-x:auto;margin:12px 0 10px}
+table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line)}
+thead th{font-size:12px;color:var(--sub);background:var(--panel)}
+th:first-child{text-align:left}
+#summary p,details{font-size:14px;margin-top:9px}
+summary{font-weight:650;cursor:pointer;color:var(--hi);padding-top:8px}
+details{padding-bottom:6px}
+#selected{color:var(--hi);font-size:14px;font-weight:650}
+@media(max-width:740px){
+ main{padding:16px} .heading{margin:14px 0} .switch{justify-content:center}
+ .tools{justify-content:center;gap:7px} #selected{margin-right:9px} #angles{display:grid;grid-template-columns:repeat(4,1fr);width:100%}
+ button{padding:6px 8px;font-size:13px} #hint{margin:0} #panels{grid-template-columns:1fr 1fr;gap:12px}
+ figure:first-child{grid-column:1/-1;max-width:270px;justify-self:center;width:100%}
+ h3{font-size:14px;flex-wrap:wrap;gap:3px} figcaption{font-size:12px} .legend{gap:0}
+ header{font-size:10px} #model{font-size:12px}}
+</style>
+<main>
+<header><span>CPU3D &nbsp; / &nbsp; PYTHON</span><span>STEP 08F</span></header>
+<div class="heading"><div><h1>Kai from eight new angles</h1><p id="model"></p></div>
+<div class="switch" id="mode" aria-label="Error map"><button>Depth error</button><button>Outline</button></div></div>
+<div class="tools">
+<div class="switch" id="angles" aria-label="Camera"></div>
+<span id="selected"></span>
+<div class="switch" id="zoom" aria-label="Zoom"><button>1×</button><button>3×</button><button>8×</button></div>
+</div>
+<div id="panels"></div>
+<div class="legend">
+<span><i style="background:#ff668b"></i>Missing</span><span><i style="background:#fed555"></i>Extra</span>
+<span id="key"></span><span id="hint">Click any image to zoom all views at that spot.</span>
+</div>
+<section id="summary">
+<div class="row"><h2>All eight angles</h2><span class="muted" id="count"></span></div>
+<div class="scroll"><table id="overview"></table></div>
+<p id="paired"></p><p id="notes"></p>
+<details><summary>Per-view measurements</summary><div class="scroll"><table id="each"></table></div></details>
+<details><summary>How to read the scores</summary>
+<p>All views use the same fixed mesh. No held-out view is used for alignment or carving. Each depth map defines its own reference outline. The color picture is for orientation. Outline overlap is intersection over union. Missing pixels occur only in the reference. Extra pixels occur only in the prediction.</p>
+<p>Depth is the prediction minus reference along the axis toward the camera. Errors are percentages of Kai’s height. We calculate absolute errors and signed bias on shared foreground. The 90th percentile is the error at or below which 90% of measured pixels fall. The maps saturate at ±1%, while the scores retain every error.</p>
+<p>Summary rows average each measurement across valid views with equal weight and sum pixel counts. A dash indicates an undefined score. The full NPZ files retain signed scene depths with NaN background. These are per-view scores. The kit’s separate 3D nearest-point distances use different samples.</p>
+</details>
+</section></main>
+<script>
+"use strict";
+const {scores:s,times:t,images}=__DATA__;
+const el=id=>document.getElementById(id), names={points:"Point samples",triangles:"Triangles",reference:"Reference"};
+const methods=Object.keys(s.mean_over_views), keys=["reference",...methods], scales=[1,3,8];
+const pct=(x,n=3)=>x==null?"—":x.toFixed(n)+"%", fmt=x=>x.toLocaleString("en-US"), iou=v=>v.iou==null?"—":pct(v.iou*100,2);
+const tag={"paired-clay":"paired clay","color-only":"color only","true-depth":"true depth"};
+el("model").textContent=s.model+"  ·  "+fmt(s.triangles)+" triangles  ·  "+tag[s.inputs]+"  ·  1280 × 1280";
+let angle=0,mode=0,zoom=0,focus=[640,640],token=0;
+const figs=keys.map(k=>{
+ const f=document.createElement("figure");f.innerHTML='<h3>'+names[k]+'<small></small></h3><canvas width="900" height="900"></canvas><figcaption></figcaption>';
+ el("panels").appendChild(f);
+ const c=f.querySelector("canvas");c.setAttribute("aria-label",names[k]);c.onclick=e=>{
+   const r=c.getBoundingClientRect(),[x,y,w]=box();focus=[x+w*(e.clientX-r.left)/r.width,y+w*(e.clientY-r.top)/r.height];
+   zoom=Math.min(2,zoom+1);draw();
+ };return f;
+});
+function box(){const w=1280/scales[zoom],corner=n=>Math.min(1280-w,Math.max(0,n-w/2));return [corner(focus[0]),corner(focus[1]),w]}
+s.views.forEach(v=>{const b=document.createElement("button");b.textContent=v.azimuth_deg+"°";el("angles").appendChild(b)});
+const groups=[["angles",i=>{angle=i;zoom=0;focus=[640,640]}],["mode",i=>mode=i],["zoom",i=>zoom=i]];
+groups.forEach(([id,set])=>[...el(id).children].forEach((b,i)=>b.onclick=()=>{set(i);draw()}));
+const swatch=color=>'<i style="background:'+color+'"></i>';
+function draw(){
+ const current=++token,v=s.views[angle],[x,y,w]=box();
+ groups.forEach(([id],index)=>[...el(id).children].forEach((b,i)=>b.setAttribute("aria-pressed",[angle,mode,zoom][index]===i)));
+ el("selected").textContent="View "+(angle+1)+" / 8";
+ el("key").innerHTML=mode?swatch("#577890")+"Shared foreground":'<span>'+swatch("#4295ff")+"Farther (−1%)</span><span>"+swatch("#eaf1f6")+"Match</span><span>"+swatch("#db4717")+"Nearer (+1%)</span>";
+ keys.forEach((k,i)=>{
+  const f=figs[i],m=v[k],c=f.querySelector("canvas"),img=new Image(),ctx=c.getContext("2d");
+  f.querySelector("small").textContent=i?(mode?iou(m)+" IoU":pct(m.mae_pct)+" MAE"):v.azimuth_deg+"°";
+  f.querySelector("figcaption").innerHTML=i?'<span>'+fmt(m.missing)+' missing</span><span>'+fmt(m.excess)+' extra</span>':'<span>'+v.id+'</span><span>'+fmt(v[methods[0]].reference)+' foreground pixels</span>';
+  img.onload=()=>{if(current!==token)return;ctx.imageSmoothingEnabled=zoom===0;ctx.drawImage(img,x,y,w,w,0,0,c.width,c.height)};
+  img.src="data:image/png;base64,"+images[angle][i?k+(mode?"_outline":"_depth"):k];
+ });
+}
+function table(id,views){
+ let html="<thead><tr><th>Method</th><th>Outline IoU</th><th>Missing</th><th>Extra</th><th>Mean abs.</th><th>Median abs.</th><th>90th pct.</th><th>Mean bias</th><th>Median time</th></tr></thead><tbody>";
+ views.forEach(v=>methods.forEach(k=>{
+  const m=v[k],row=v.id,times=t[k].samples_ms;
+  const values=row?[...times[row]].sort((a,b)=>a-b):[],n=values.length;
+  const ms=row?(values[(n-1)>>1]+values[n>>1])/2:t[k].median_ms;
+  html+="<tr><th>"+(row?v.azimuth_deg+"° &nbsp; ":"")+names[k]+"</th>"+[iou(m),fmt(m.missing),fmt(m.excess),pct(m.mae_pct),pct(m.median_abs_pct),pct(m.p90_abs_pct),pct(m.mean_bias_pct),ms.toFixed(1)+" ms"].map(x=>"<td>"+x+"</td>").join("")+"</tr>";
+ }));el(id).innerHTML=html+"</tbody>";
+}
+table("overview",[s.mean_over_views]);table("each",s.views);
+const pm=s.paired_mean;
+if(pm)el("paired").textContent="On "+fmt(pm.common_pixels)+" pixels seen by both methods and the reference, mean absolute depth error was "+pct(pm.points.mae_pct)+" for points and "+pct(pm.triangles.mae_pct)+" for triangles.";
+el("count").textContent=fmt(s.mean_over_views[methods[0]].reference)+" reference pixels";
+el("notes").textContent="Depth errors use percent of height. Times cover warm depth and mask generation, excluding setup, scoring and file I/O. "+t.repeats+" timed pass"+(t.repeats===1?"":"es")+" per camera."+(t.triangles?" Triangle backend · "+t.triangles.backend+" · "+t.triangles.workers+" worker"+(t.triangles.workers===1?"":"s")+".":"");
+draw();
+</script>
+</html>

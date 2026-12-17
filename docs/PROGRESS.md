@@ -73,14 +73,12 @@ render it with cpu3d. Everything runs on a CPU.
 
 See `COMPARISON_reference_to_3d_studio.md`.
 
+## Step 08G · 17 December 2026
+
+[Signed outline distances, matched trials and sealed exports](round2/STEP_08G.md) are available. The correction still helped the padded signed surface. Results depended on the view set, so the original voxel method remains the default. Ground-truth depths and the eight published test views stay outside fitting and tuning.
+
 ## Next
 
-1. Rebuild the carving on signed distances (the other AI's idea, written in our own code). That removes the
-   puffiness without a hand-made correction.
-2. Keep our head pass, depth step and true-depth scoring, and add held-out-view scoring as a standard step.
-3. Export one sealed GLB.
-4. Package it as a skill.
-5. Rig Kai: embed the cue-3d-video robot skeleton inside the mesh and tie each skin point to its nearest bones.
-   - Kai is already in an A-pose with his legs apart, which suits rigging.
-   - Slim the mesh first (670k triangles is too many to bend each frame).
-   - Watch the hair (it follows the head) and the backpack (it follows the upper back).
+- Compare render cost for the original and compact Kai. Validate any new correction on separate views.
+- Retain the close-up head pass. Check the glove, nose and collar before adopting another mesh.
+- Package the workflow and test weighted bones on the 50k model. Attach the hair to the head and the backpack to the upper back. The current GLB is static.

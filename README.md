@@ -68,11 +68,17 @@ The times cover warm mask and depth generation on one host with eight workers av
 
 Use `--model FILE` for a kit NPZ or colored OBJ.GZ in Kai coordinates. Supply `--inputs color-only`, `--inputs paired-clay` or `--inputs true-depth` according to how the model was built. Choose `--method points` for the original sampler alone. The new command always evaluates the eight held-out cameras and never aligns the model. The older `r2_eval.py` measures 3D nearest-point distances and uses training angles 1–8 for its separate per-camera loop.
 
+### Compare two carving methods
+
+[Step 08G](docs/round2/STEP_08G.md) adds `--method signed`. Voxel carving remains the default. With eight colors and no padding, outline overlap rose from 91.49% to 91.85%. With the older padding and correction, voxels won that comparison. In the more detailed clay-assisted trial, the corrected signed model scored 96.48% but still had open edges.
+
+Download the [offline comparison](results/round2/08g/study.html) and open it in a browser. The separate [50,000-triangle GLB](results/round2/08g/kai-compact.glb) and [compressed OBJ](results/round2/08g/kai-compact.obj.gz) contain one closed shell with vertex colors. The compact model scored 94.85% overlap and 0.488% mean depth error. It has no skeleton yet.
+
 ### Compatibility and checks
 
 **Optional Node comparison.** With Node 18+ installed, run `bash tools/setup.sh --node` once to fetch the pinned JavaScript renderer. Add `--renderer node` to a render command and omit `--buffers`. Both paths use the same output names. The explicit `--renderer python` option still works. Developers can set `CPU3D` for the JavaScript checkout or `CPU3D_PYTHON` for a built renderer source tree. Without an override the kit looks for the installed Python package first, then a sibling `cpu3d-phyon` checkout.
 
-**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Run the 23 offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
+**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Run the 35 offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
 
 ## How it works
 
@@ -153,7 +159,6 @@ python3 kit/kai_carve.py --indir data/round2/images --outdir out/round2_kit1 \
 
 ## Next steps
 
-See [docs/PROGRESS.md](docs/PROGRESS.md). The plan:
-1. Merge in the distance-based carving idea from the other AI's tool, in our own code.
-2. Make the kit a reusable skill.
-3. "Sneak the robot inside": embed the cue-3d-video robot skeleton in the mesh, so Kai can be posed and animated.
+1. [Measure](docs/round2/STEP_08G.md) how the compact mesh renders and preserve the original model for comparison.
+2. Test correction and seam repair on a separate validation set. Inspect the nose, glove and collar.
+3. Package the workflow and try a weighted skeleton on the smaller mesh. See [progress](docs/PROGRESS.md).

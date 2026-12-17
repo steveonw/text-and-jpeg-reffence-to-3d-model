@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kai · Carving study</title>
+<style>
+:root{color-scheme:dark;--ink:#f2f6fa;--sub:#a7bbcc;--panel:#172638;--line:#2d4055;--accent:#7ee1ca}
+*{box-sizing:border-box}body{margin:0;background:#0d1723;color:var(--ink);font:15px/1.48 Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1392px;margin:auto;padding:26px 42px 44px}header,.spread,.buttons,.tools,h3,.bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{letter-spacing:2px;font-size:12px;color:var(--accent);font-weight:700;border-bottom:1px solid var(--line);padding-bottom:14px}
+h1,h2,h3,p,figure{margin:0}h1{letter-spacing:-1.4px;font-size:clamp(32px,3vw,43px);line-height:1.24}h2{font-size:21px;letter-spacing:-.35px}
+h3{font-size:17px;margin:0 0 10px}h3 span,header span:last-child,p,.bottom,small{color:var(--sub)}h3 span{font-weight:500;font-size:13px}
+.spread{margin:22px 0 18px}p{margin-top:5px}button,select{font:inherit;font-size:14px;color:var(--sub);background:#0e1a28;border:1px solid var(--line);border-radius:6px;padding:8px 12px;cursor:pointer}
+button:hover,select:hover{border-color:var(--accent)}button:focus-visible,select:focus-visible{outline:2px solid var(--accent)}
+button[aria-pressed=true]{color:#092821;font-weight:650;background:var(--accent)}
+.buttons{gap:5px;justify-content:flex-start}.tools{background:var(--panel);border-radius:12px;padding:12px 14px;gap:12px;margin-bottom:18px}
+.tools label{font-size:13px;color:var(--sub)}select{margin-left:5px;color:var(--ink)}[hidden]{display:none!important}
+#panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}img{display:block;width:100%;aspect-ratio:1;border-radius:10px;background:#e6e6e6}
+.bottom{font-size:13px;margin-top:8px}#legend{color:var(--sub);font-size:14px;margin-top:10px}
+#legend b,td b,summary{color:var(--accent)}#stats{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;margin-top:11px;font-size:14px}td,th{padding:10px 14px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+th{background:var(--panel);font-size:12px;color:var(--sub)}
+#caption{font-size:15px;color:var(--ink);margin:12px 0 0}details{margin-top:15px}summary{cursor:pointer;font-weight:650}
+@media(max-width:900px){main{padding:16px}#panels{gap:10px}h3{font-size:14px;gap:4px}.bottom{gap:4px}.tools{padding:10px}button,select{padding:7px;font-size:13px}.spread{margin:16px 0}}
+@media(max-width:660px){#panels{grid-template-columns:1fr 1fr}#panels figure:first-child{grid-column:1/-1;width:63%;justify-self:center}.bottom,h3 span{font-size:12px}.tools{gap:9px}.buttons{gap:4px}header{font-size:10px}table{font-size:13px}td,th{padding:8px}h3{align-items:start;flex-direction:column}}
+</style>
+<main>
+<header><span>CPU3D &nbsp; / &nbsp; PYTHON</span><span>STEP 08G</span></header>
+<div class="spread"><div><h1>Carving Kai</h1><p id="description"></p></div>
+<div id="groups" class="buttons"><button>8 colors</button><button>18 colors + clay</button><button>Mesh reduction</button></div></div>
+<section class="tools"><div id="detail" class="buttons"><button>Body</button><button>Head</button><button>Nose</button><button>Hand</button><button>Collar</button><button>Backpack</button><button>Depth error</button><button>Outline</button></div>
+<label id="variantLabel">Settings<select id="variant"><option value="slack-bias">1.5 px + correction</option><option value="slack">1.5 px only</option><option value="zero">No padding</option></select></label>
+<label id="angleLabel" hidden>View<select id="angle"></select></label></section>
+<div id="panels"></div><div id="legend"></div>
+<section id="stats"><div class="spread" style="margin:0"><h2>Eight held-out views</h2><small>Depth error in % of height</small></div>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Outline IoU</th><th>Mean abs.</th><th>90th pct.</th><th>Missing</th><th>Extra</th><th>Components</th><th>Open edges</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="caption"></p></section>
+<details><summary>How to read this comparison</summary>
+<p>Both methods use the same cutouts and grid. Voxels use binary mask votes. Signed carving interpolates distances from the outlines. The correction pulls the surface in by the original fixed amount. Clay views supply estimated depth for the body only. All true depth maps are reserved for measurement.</p>
+<p>The reference and unlit crops use the original calibrated cameras. Crops are for checking local detail. Colors are painted onto vertices and can blur. The hand crop shows the outer shape of the glove, including fingers that still touch.</p>
+<p>Depth and outline maps use eight other angles. Overlap is intersection divided by union. Each depth score uses the foreground shared by that prediction and the reference. Each view has equal weight in its method’s score. Pixel counts are totals. Map thumbnails are compressed. The numeric results use the full 1280 × 1280 arrays.</p>
+<p>The two exports came from the signed, unpadded trial. The master joins the two solids across the collar. The compact model preserves one closed shell. These are static meshes with vertex colors.</p>
+</details>
+</main>
+<script>
+const data=__STUDY__;
+const get=id=>document.getElementById(id),types=["body","head","nose","hand","collar","pack","depth","outline"];
+let group=1,detail=1;
+function controls(id,set){
+ [...get(id).children].forEach((b,i)=>{b.onclick=()=>{set(i);update()}});
+}
+controls("groups",i=>group=i);controls("detail",i=>detail=i);
+for(let i=0;i<8;i++)get("angle").add(new Option((22.5+45*i)+"°",i));
+get("angle").onchange=get("variant").onchange=update;
+const commas=n=>n.toLocaleString("en-US"),pct=n=>n.toFixed(3)+"%";
+function update(){
+ const g=group===0?"eight":"paired",exp=group===2,layer=types[detail],mapped=detail>=6;
+ const pair=exp?["sealed","compact"]:["voxel-"+get("variant").value,"signed-"+get("variant").value];
+ const panels=pair.map(key=>data[g][key]),labels=exp?["Sealed master","Compact mesh"]:["Voxel carving","Signed distances"];
+ const v=+get("angle").value;
+ for(let [id,current] of [["groups",group],["detail",detail]])[...get(id).children].forEach((b,i)=>b.setAttribute("aria-pressed",i===current));
+ get("angleLabel").hidden=!mapped;get("variantLabel").hidden=exp;
+ get("description").textContent=["Eight level views with no depth step.","Detailed head and estimated body depth from eight clay images.","One sealed shell at two triangle counts. Signed carving with no padding."][group];
+ get("panels").textContent="";get("rows").textContent="";
+ for(let i=-1;i<2;i++){
+  const label=i===-1?"Reference":labels[i],p=i===-1?data.ref:panels[i],s=p.stats;
+  const img=mapped?(i===-1?p.angles[v]:p[layer][v]):p[layer];
+  const f=document.createElement("figure");
+  let note=i===-1?(mapped?(22.5+45*v)+"°":"Source image"):commas(s.triangles)+" triangles";
+  f.innerHTML="<h3>"+label+"<span>"+note+"</span></h3>";
+  const im=new Image();im.alt=label+" · "+layer;im.src="data:image/webp;base64,"+img;f.appendChild(im);
+  const cap=document.createElement("div");cap.className="bottom";cap.innerHTML=i===-1?(mapped?"Held-out camera "+(v+1):"Calibrated crop"):"<span>"+(100*s.iou).toFixed(2)+"% overlap</span><span>"+pct(s.mae_pct)+" depth error</span>";
+  f.appendChild(cap);get("panels").appendChild(f);
+  if(i>=0){
+   const row=document.createElement("tr");
+   [label,(100*s.iou).toFixed(2)+"%",pct(s.mae_pct),pct(s.p90_abs_pct),commas(s.missing),commas(s.excess),s.components,s.open_edges].forEach(x=>{const td=document.createElement("td");td.textContent=x;row.appendChild(td)});
+   get("rows").appendChild(row);
+  }
+ }
+ get("legend").innerHTML=mapped?'<span style="color:#ff91ae">Pink · missing</span> &nbsp; <span style="color:#ffde73">Yellow · extra</span> &nbsp; '+(detail===6?"Blue · farther &nbsp; Orange · nearer &nbsp; Color scale clips at ±1%":"Slate · shared foreground"):"";
+ const a=panels[0].stats,b=panels[1].stats;
+ get("caption").textContent=exp?"The compact version uses "+(100*(1-b.triangles/a.triangles)).toFixed(1)+"% fewer triangles. Both passed the edge and self-intersection checks.":"Signed distances "+(b.iou>a.iou?"raise":"lower")+" overlap by "+Math.abs((b.iou-a.iou)*100).toFixed(2)+" percentage points and "+(b.mae_pct<a.mae_pct?"lower":"raise")+" mean absolute depth error by "+Math.abs(b.mae_pct-a.mae_pct).toFixed(3)+" percentage points of height.";
+}
+update();
+</script>
+</html>

@@ -14,6 +14,8 @@ from scipy import ndimage
 from skimage import measure
 
 ap = argparse.ArgumentParser()
+ap.add_argument("--method", choices=("voxel", "signed"), default="voxel",
+                help="Original binary votes or interpolated outline distances")
 ap.add_argument("--imgs", default=f"{ROOT}/data/round2/images")
 ap.add_argument("--cams", default=f"{ROOT}/data/round2/cameras.json")
 ap.add_argument("--outdir", default=f"{ROOT}/out/round2")
@@ -68,12 +70,12 @@ xs = np.arange(x0, x1, A.vs, dtype=np.float32); ys = np.arange(y0, y1, A.vs, dty
 shape = (len(xs), len(ys), len(zs)); print("grid", shape, f"{np.prod(shape)/1e6:.1f} M voxels")
 
 
-def proj(k, pts=None):
+def proj(k, pts=None, *, slab=slice(None)):
     """Pixel column, row and depth (bigger = nearer) of the grid (or of points Nx3) in camera k."""
     c = CAM[k]; o = np.array(c["origin"], np.float32); r, d, t = (np.array(c[n], np.float32) for n in ("right", "down", "toward_camera"))
     cx, cy = c["centre_px"]; s = c["pixels_per_unit"]
     if pts is None:
-        X, Y, Z = (xs - o[0])[:, None, None], (ys - o[1])[None, :, None], (zs - o[2])[None, None, :]
+        X, Y, Z = (xs[slab] - o[0])[:, None, None], (ys - o[1])[None, :, None], (zs - o[2])[None, None, :]
         f = lambda v: X * v[0] + Y * v[1] + Z * v[2]
     else:
         f = lambda v: (pts - o) @ v
@@ -86,14 +88,23 @@ for k in sorted(set(ids(A.carve) + ids(A.colour))):
 t_cut = time.time() - T0
 
 # ---- carve
-miss = np.zeros(shape, np.int8); seen = np.zeros(shape, np.int8)
-for k in ids(A.carve):
-    m = MASK[k]; mm = ndimage.distance_transform_edt(~m) <= A.tol
-    u, v, _ = proj(k); u = np.round(u).astype(np.int32); v = np.round(v).astype(np.int32)
-    inframe = (u >= 0) & (v >= 0) & (u < m.shape[1]) & (v < m.shape[0])
-    inside = np.zeros(shape, bool); inside[inframe] = mm[v[inframe], u[inframe]]
-    miss += inframe & ~inside; seen += inframe
-occ = miss <= A.miss
+field = None
+if A.method == "signed":
+    from r2_field import fuse, surface_volume
+    views = [(k, MASK[k], CAM[k]["pixels_per_unit"]) for k in ids(A.carve)]
+    field = fuse(shape, views, proj, A.vs, A.tol, A.miss)
+    occ = field >= 0
+    if not np.any(occ):
+        raise ValueError("No occupied samples in the observed region")
+else:
+    miss = np.zeros(shape, np.int8); seen = np.zeros(shape, np.int8)
+    for k in ids(A.carve):
+        m = MASK[k]; mm = ndimage.distance_transform_edt(~m) <= A.tol
+        u, v, _ = proj(k); u = np.round(u).astype(np.int32); v = np.round(v).astype(np.int32)
+        inframe = (u >= 0) & (v >= 0) & (u < m.shape[1]) & (v < m.shape[0])
+        inside = np.zeros(shape, bool); inside[inframe] = mm[v[inframe], u[inframe]]
+        miss += inframe & ~inside; seen += inframe
+    occ = miss <= A.miss
 if A.keep == "largest":
     lab, n = ndimage.label(occ); occ = lab == 1 + int(np.argmax(ndimage.sum(occ, lab, range(1, n + 1))))
 t_carve = time.time() - T0 - t_cut
@@ -171,8 +182,14 @@ if A.depth:
 t_depth = time.time() - T0 - t_cut - t_carve
 
 # ---- mesh + colour
-vol = ndimage.gaussian_filter(np.pad(occ, 2).astype(np.float32), 0.9)
-Vt, F, Nrm, _ = measure.marching_cubes(vol, 0.5)
+if field is None:
+    vol = ndimage.gaussian_filter(np.pad(occ, 2).astype(np.float32), 0.9)
+    Vt, F, Nrm, _ = measure.marching_cubes(vol, 0.5)
+else:
+    vol = ndimage.gaussian_filter(surface_volume(field, occ, A.vs), 0.9)
+    Vt, F, Nrm, _ = measure.marching_cubes(vol, 0.)
+    del field
+del vol
 sv = ndimage.gaussian_filter(np.pad(occ, 2).astype(np.float32), A.nsmooth)
 G = np.stack([ndimage.map_coordinates(np.gradient(sv, axis=a), Vt.T, order=1) for a in range(3)], 1)
 Ns = -G / (np.linalg.norm(G, axis=1, keepdims=True) + 1e-9)

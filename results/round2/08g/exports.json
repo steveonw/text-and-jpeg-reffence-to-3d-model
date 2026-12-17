@@ -1,0 +1,59 @@
+{
+  "sealed": {
+    "vertices": 219146,
+    "triangles": 438352,
+    "components": 1,
+    "largest_faces": 438352,
+    "open_edges": 0,
+    "collar_open_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "split_fans": 0,
+    "degenerate_faces": 0,
+    "duplicate_positions": 0,
+    "area": 0.7145376932381238,
+    "oriented_volume": 0.016572680989475362,
+    "self_intersecting_faces": 0,
+    "files": {
+      "kai-sealed.glb": {
+        "bytes": 11397520,
+        "sha256": "fb6f3ac1e5fcd41db0902ec8077d2a2c6739a966d9996cfbd45ca6248f4c5081"
+      },
+      "kai-sealed.obj.gz": {
+        "bytes": 6498238,
+        "sha256": "fe2046a92acdf3d1d1ef83608b624e461c98e47ec5743e5d4ebf68c7241b7d97"
+      }
+    }
+  },
+  "compact": {
+    "vertices": 24970,
+    "triangles": 50000,
+    "components": 1,
+    "largest_faces": 50000,
+    "open_edges": 0,
+    "collar_open_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "split_fans": 0,
+    "degenerate_faces": 0,
+    "duplicate_positions": 0,
+    "area": 0.7147840139699166,
+    "oriented_volume": 0.016568685933696828,
+    "self_intersecting_faces": 0,
+    "files": {
+      "kai-compact.glb": {
+        "bytes": 1300416,
+        "sha256": "c4531b5be55feeabd45c59200f1e477304ae5679159b69dcb6d491a8bf694ac4"
+      },
+      "kai-compact.obj.gz": {
+        "bytes": 912848,
+        "sha256": "e9df608c849c33e1eb44d3e6561198a2900343e4a182b3c6c74b456b7562371d"
+      }
+    }
+  },
+  "timing_seconds": {
+    "join": 3.391011155999877,
+    "simplify": 14.069867327000338,
+    "total": 24.1508338499998
+  }
+}

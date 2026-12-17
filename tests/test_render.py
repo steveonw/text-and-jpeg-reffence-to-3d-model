@@ -106,6 +106,24 @@ class RenderTest(unittest.TestCase):
         self.assertEqual([s["name"] for s in job["shots"]], ["R2-18", "R2-09", "turn_000", "turn_001"])
         self.assertNotEqual(job["shots"][0]["pos"][2], job["shots"][0]["target"][2])
 
+    def test_calibrated_shots(self):
+        args, job = self.shots("1,10,18", "--unlit", "--depth-png", "--turn", "2")
+        self.assertEqual((job["W"], job["H"]), (1280, 1280))
+        self.assertTrue(job["unlit"] and job["depth_png"])
+        self.assertEqual(job["shots"][1]["calibration"]["centre_px"], [640, 560])
+        self.assertEqual(job["shots"][2]["calibration"]["pixels_per_unit"], 1090)
+        self.assertTrue(all("calibration" in s and "fov" not in s for s in job["shots"]))
+        _, job = self.shots("18", "--orthographic")
+        self.assertNotIn("unlit", job)
+        self.assertNotIn("depth_png", job)
+
+    def test_node_cannot_replay_calibrated_job(self):
+        self.shots("18", "--orthographic")
+        opts = argparse.Namespace(renderer="node", buffers=False)
+        with patch.object(render.subprocess, "run") as spawn, self.assertRaisesRegex(SystemExit, "Python"):
+            render.run("round2", opts, self.root/"shots/job.json")
+        spawn.assert_not_called()
+
     def test_npz_round1_fill(self):
         folder = self.root/"out/round1"
         folder.mkdir(parents=True)

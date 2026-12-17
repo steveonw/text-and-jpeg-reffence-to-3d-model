@@ -30,9 +30,28 @@ New reconstructions pass the same rounded arrays to Python and the saved JSON. N
 
 **Optional buffers.** Add `--buffers` to a Python render to write a column-major view and projection matrix per shot in `matrices.json`, a white foreground mask in `NAME.mask.png` and raw little-endian float32 reciprocal view depth in `NAME.depth`. The mug always writes depth. Each buffer has image dimensions and rows run from the top down. Zero is background. For a foreground pixel, divide one by its value to recover positive camera-space depth. The separate 1280 × 1280 Round 2 reference PNGs encode signed depth along the orthographic camera axis. For nonzero samples use `(float(q) - 32768) / 54500`. Keep the original PNGs for scoring.
 
+### Match the Round 2 cameras
+
+Use Python 3.10 or newer. On Linux the command is usually `python3`. If GitHub archive downloads are blocked, install the matching [cpu3d-phyon](https://github.com/steveonw/cpu3d-phyon) checkout next to this folder with `python3 -m pip install ../cpu3d-phyon`. Use the revision in `requirements-render.txt` for reproducible results.
+
+```sh
+python3 kit/r2_shots.py results/round2/kai_r2_final.obj.gz out/ortho 1,10,14,18 --orthographic --unlit --depth-png --buffers
+python3 kit/render.py round2 out/ortho/job.json --buffers
+```
+
+Open `out/ortho/R2-10.png` to inspect the head crop. The new job preserves each calibrated camera at 1280 × 1280, including its scale, orientation and crop offset. The older narrow-lens jobs still default to 640 × 640. Calibrated views use the Python renderer.
+
+- `--unlit` skips added lighting. Colors painted onto the model keep any shading already in them. Omit this flag for a lit preview.
+- `--depth-png` selects orthographic projection and writes `R2-10.depth.png` in the reference format. Zero means background. A value of 32768 lies on the view origin plane. Larger values are nearer the camera. The optional raw `.depth` file above uses different units.
+- `--buffers` adds the masks, matrices and raw depth files. Repeat it on replay. Use a separate output directory to preserve the original reference files.
+
+[Step 08E](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/ortho) checked the projection and depth encoding against all 18 distinct camera records. Step 08F will compare triangle rendering with the existing point sampler on the same mesh and eight held-out angles. The scores below still use the original method.
+
+### Compatibility and checks
+
 **Optional Node comparison.** With Node 18+ installed, run `bash tools/setup.sh --node` once to fetch the pinned JavaScript renderer. Add `--renderer node` to a render command and omit `--buffers`. Both paths use the same output names. The explicit `--renderer python` option still works. Developers can set `CPU3D` for the JavaScript checkout or `CPU3D_PYTHON` for a built renderer source tree. Without an override the kit looks for the installed Python package first, then a sibling `cpu3d-phyon` checkout.
 
-**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Reconstruction quality is scored separately by `r2_eval.py`. Run the nine offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
+**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Reconstruction quality is scored separately by `r2_eval.py`. Run the eleven offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
 
 ## How it works
 

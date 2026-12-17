@@ -45,6 +45,10 @@ def run(mode, options, *args, arrays=None):
     if options.renderer == "node":
         if options.buffers:
             raise SystemExit("--buffers requires the Python renderer")
+        if mode == "round2" and Path(args[0]).is_file():
+            job = json.loads(Path(args[0]).read_bytes())
+            if job.get("unlit") or job.get("depth_png") or any("calibration" in shot for shot in job["shots"]):
+                raise SystemExit("Orthographic and unlit jobs require the Python renderer")
         subprocess.run(["node", str(ROOT/"kit"/SCRIPTS[mode]), *args], check=True)
         return
     if options.renderer != "python":

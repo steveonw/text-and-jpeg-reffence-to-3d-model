@@ -1,7 +1,7 @@
+-r requirements-render.txt
 numpy
 scipy
 scikit-image
 pillow
 onnxruntime
 rembg
-# The default renderer uses Node.js 18+. The optional Python renderer needs a native build.

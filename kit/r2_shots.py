@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from render import ROOT, export_archive, renderer_options, run
+from render import ROOT, export_archive, export_npz, renderer_options, run
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("model", type=Path)
@@ -23,14 +23,11 @@ if turn < 0 or any(k not in CAM for k in views):
 out.mkdir(exist_ok=True, parents=True)
 if model.name.endswith(".obj.gz"):
     mj = out/"model.json"
-    export_archive(model, mj)
+    arrays = export_archive(model, mj)
 elif model.suffix == ".npz":
     mj = model.with_name(model.stem + "_model.json")
-    with np.load(model) as d, mj.open("w") as stream:
-        V, F, C = d["V"], d["F"], d["C"]
-        json.dump({"positions": V.ravel().round(5).tolist(),
-                   "indices": F[:, [0, 2, 1]].ravel().tolist(),
-                   "colors": C.ravel().round(4).tolist()}, stream)
+    with np.load(model) as d:
+        arrays = export_npz(mj, d["V"], d["F"], d["C"])
 else:
     parser.error("Expected a kit .npz or .obj.gz model")
 W = H = 640; D = 30.0; shots = []
@@ -47,4 +44,4 @@ if turn:
         tgt = np.array([0, 0.5, 0]); shots.append({'name': f'turn_{i:03d}', 'target': tgt.tolist(), 'pos': (tgt + t * D).tolist(), 'fov': fov})
 job = out/"job.json"
 job.write_text(json.dumps({"model": str(mj), "out": str(out), "W": W, "H": H, "shots": shots}))
-run("round2", args, str(job))
+run("round2", args, str(job), arrays=arrays)

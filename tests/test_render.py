@@ -1,4 +1,5 @@
 """Offline checks for renderer selection, model winding and camera jobs."""
+import argparse
 import gzip
 import json
 import os
@@ -29,22 +30,43 @@ class RenderTest(unittest.TestCase):
         self.c = np.full_like(self.v, .321098)
         np.savez(self.file, V=self.v, F=self.f, C=self.c)
 
-    def test_node_is_default(self):
-        for mode, script in render.SCRIPTS.items():
-            args = {"round1": ["in", "out"], "round2": ["job"], "mug": []}[mode]
-            self.assertEqual(render.command(mode, args), ["node", str(ROOT/"kit"/script), *args])
-        with self.assertRaises(ValueError):
-            render.command("round2", ["job"], buffers=True)
+    def test_python_is_default(self):
+        parser = argparse.ArgumentParser()
+        render.renderer_options(parser)
+        opts = parser.parse_args([])
+        self.assertEqual((opts.renderer, opts.buffers), ("python", False))
+        with patch.object(render, "_python_engine") as engine, patch.object(render.subprocess, "run") as spawn:
+            render.run("mug", opts)
+            engine.return_value.assert_called_once_with("mug", (ROOT/"out/mug/gt",),
+                                                        buffers=False, arrays=None)
+            spawn.assert_not_called()
 
-    def test_explicit_python(self):
-        runner = self.root/"kit_render.py"
+    def test_explicit_node(self):
+        opts = argparse.Namespace(renderer="node", buffers=False)
+        with patch.object(render.subprocess, "run") as spawn, patch.object(render, "_python_engine") as engine:
+            for mode, script in render.SCRIPTS.items():
+                args = {"round1": ["in", "out"], "round2": ["job"], "mug": []}[mode]
+                render.run(mode, opts, *args)
+                spawn.assert_called_with(["node", str(ROOT/"kit"/script), *args], check=True)
+            engine.assert_not_called()
+        opts.buffers = True
+        with self.assertRaisesRegex(SystemExit, "Python"):
+            render.run("round2", opts, "job")
+
+    def test_invalid_override(self):
         with patch.dict(os.environ, CPU3D_PYTHON=str(self.root)):
-            with self.assertRaisesRegex(ValueError, "CPU3D_PYTHON"):
-                render.command("round2", ["job"], renderer="python")
-            runner.touch()
-            self.assertEqual(render.command("round2", ["job"], renderer="python", buffers=True),
-                             [sys.executable, str(runner), "round2", "job", "--buffers"])
-            self.assertEqual(render.command("mug", [], renderer="python")[-1], str(ROOT/"out/mug/gt"))
+            with self.assertRaisesRegex(SystemExit, "CPU3D_PYTHON"):
+                render._python_engine()
+
+    def test_exported_arrays_match_json(self):
+        model = self.root/"model.json"
+        arrays = render.export_npz(model, self.v, self.f, self.c)
+        raw = json.loads(model.read_text())
+        for a, k in zip(arrays, ("positions", "indices", "colors")):
+            self.assertEqual(a.ravel().tolist(), raw[k])
+        with patch.object(render, "_python_engine") as engine:
+            render.run("round2", argparse.Namespace(renderer="python", buffers=True), "job", arrays=arrays)
+            self.assertIs(engine.return_value.call_args.kwargs["arrays"], arrays)
 
     def test_colored_obj(self):
         archive, dest = self.root/"a.obj.gz", self.root/"model.json"
@@ -54,7 +76,7 @@ class RenderTest(unittest.TestCase):
         self.assertEqual(json.loads(dest.read_text())["indices"], [0, 2, 1])
 
     def test_malformed_archive(self):
-        for suffix in ("f 1 1 2", "f 0 1 1", "f 1/1 1 1", "vt 1 1"):
+        for suffix in ("f 1 1 2", "f 0 1 1", "f 1 1 1.1", "f 1/1 1 1", "vt 1 1"):
             with gzip.open(self.root/"a.gz", "wt") as f:
                 f.write("v 0 0 0 1 0 1\n"+suffix)
             with self.assertRaises(ValueError):
@@ -71,7 +93,7 @@ class RenderTest(unittest.TestCase):
 
     def test_npz_defaults(self):
         opts, job = self.shots()
-        self.assertEqual(opts.renderer, "node")
+        self.assertEqual(opts.renderer, "python")
         self.assertEqual((job["W"], job["H"]), (640, 640))
         self.assertEqual([s["name"] for s in job["shots"]], [f"R2-{i:02d}" for i in range(1, 9)])
         m = json.loads(Path(job["model"]).read_text())
@@ -90,8 +112,8 @@ class RenderTest(unittest.TestCase):
         self.c[0] = 0
         np.savez(folder/"sample.npz", V=self.v, F=self.f, C=self.c)
 
-        def fake_render(mode, options, model, out):
-            self.assertEqual((mode, options.renderer), ("round1", "node"))
+        def fake_render(mode, options, model, out, *, arrays):
+            self.assertEqual((mode, options.renderer), ("round1", "python"))
             self.assertEqual(json.loads(Path(model).read_text())["indices"], [0, 2, 1, 1, 4, 2])
             Path(out).mkdir()
             for a in range(0, 360, 45):

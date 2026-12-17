@@ -8,32 +8,31 @@ anime-style character.
 
 ## Render the saved models with Python
 
-Node remains the default. A second renderer uses Python and the native CPU preview from [cpu3d-phyon](https://github.com/steveonw/cpu3d-phyon). It can replay the published meshes without Node, the carving pipeline or the depth network. Start in this repository with a C compiler and Python 3.12.
+Python is the default renderer. Start in this folder with Python 3.10 or newer and a GCC-compatible C compiler. Pip installs [cpu3d-phyon](https://github.com/steveonw/cpu3d-phyon), NumPy and Pillow and builds the native renderer. OpenMP is optional. Rendering saved models requires no Node installation, separate engine checkout or depth network.
 
 ```sh
-git clone https://github.com/steveonw/cpu3d-phyon.git ../cpu3d-phyon
-python -m pip install -r ../cpu3d-phyon/requirements.txt
-python ../cpu3d-phyon/build_native.py
-python kit/kai_view.py replay --archive results/round1/kai_round1.obj.gz --renderer python
-python kit/r2_shots.py results/round2/kai_r2_final.obj.gz out/demo 1,10,18 --renderer python --buffers
-python kit/render.py mug --renderer python
+python -m pip install -r requirements-render.txt
+python kit/render.py mug --buffers
 ```
 
-The scripts look for a sibling checkout named `cpu3d-phyon`. Set `CPU3D_PYTHON` to its root if it lives elsewhere. The existing `CPU3D` variable still selects the JavaScript checkout. Omit `--renderer python` and `--buffers` for the original Node path.
+Open `out/mug/gt/views/00.png`. The mug includes 12 views, depth files, a camera list and an OBJ file. To try the two published Kai reconstructions, run either command below.
 
-| Input | Output |
-|---|---|
-| Round 1 | Eight level views, two additional angles and 72 turntable frames in `out/round1/render_replay`. See `out/round1/replay_compare.png` and `replay_face.png`. |
-| Round 2 | `out/demo/R2-01.png`, `R2-10.png` and `R2-18.png` plus the model and job files. Add `--turn 72` for a full turntable. |
-| Mug | `out/mug/gt` contains the same 12 view names, depth files, camera list and OBJ layout as `kit/gt.mjs`. Both paths write here. |
+```sh
+python kit/kai_view.py replay --archive results/round1/kai_round1.obj.gz
+python kit/r2_shots.py results/round2/kai_r2_final.obj.gz out/demo 1,10,18 --buffers
+```
 
-For a new reconstruction, append `--renderer python` to the existing `kai_view.py` or `r2_shots.py` command. A kit NPZ exports triangles with corners 2 and 3 swapped once. The saved colored OBJ archives already have that winding. Archive replay uses their published precision. It does not recreate the original unrounded NPZ.
+- Round 1 writes 82 views in `out/round1/render_replay` plus `out/round1/replay_compare.png` and `out/round1/replay_face.png`.
+- Round 2 writes `out/demo/R2-01.png`, `R2-10.png` and `R2-18.png` with the model and job files. Add `--turn 72` for a full turntable.
+- To replay existing files run `python kit/render.py round2 out/demo/job.json` or `python kit/render.py round1 MODEL.json OUTDIR` in the original working directory. Relative paths in a job resolve from there.
 
-To reuse an existing JSON job, run `python kit/render.py round2 out/demo/job.json --renderer python` from the directory where it was made. Relative model and output paths use the working directory. For a Round 1 model, use `python kit/render.py round1 MODEL.json OUTDIR --renderer python`.
+New reconstructions pass the same rounded arrays to Python and the saved JSON. NPZ export swaps triangle corners 2 and 3 once. The archived colored OBJ files already use render order and retain their published precision.
 
 **Optional buffers.** Add `--buffers` to a Python render to write a column-major view and projection matrix per shot in `matrices.json`, a white foreground mask in `NAME.mask.png` and raw little-endian float32 reciprocal view depth in `NAME.depth`. The mug always writes depth. Each buffer has image dimensions and rows run from the top down. Zero is background. For a foreground pixel, divide one by its value to recover positive camera-space depth. The separate 1280 × 1280 Round 2 reference PNGs encode signed depth along the orthographic camera axis. For nonzero samples use `(float(q) - 32768) / 54500`. Keep the original PNGs for scoring.
 
-**Checks.** [The 290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 models and the mug. At one and eight Python workers, Node and Python agreed on every RGBA value, inverse depth and coverage bit. This compares the renderers on shared inputs. Reconstruction quality is measured separately by `r2_eval.py`. For the seven offline checks install NumPy, Pillow and SciPy and run `python -m unittest discover -s tests -v`.
+**Optional Node comparison.** With Node 18+ installed, run `bash tools/setup.sh --node` once to fetch the pinned JavaScript renderer. Add `--renderer node` to a render command and omit `--buffers`. Both paths use the same output names. The explicit `--renderer python` option still works. Developers can set `CPU3D` for the JavaScript checkout or `CPU3D_PYTHON` for a built renderer source tree. Without an override the kit looks for the installed Python package first, then a sibling `cpu3d-phyon` checkout.
+
+**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Reconstruction quality is scored separately by `r2_eval.py`. Run the nine offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
 
 ## How it works
 
@@ -71,13 +70,13 @@ On 8 held-out angles that no model was built from:
 - `results/`: comparison sheets, error maps, turntables, scores (JSON) and the final models (`.obj.gz`, vertex
   colours, units where Kai = 1 tall).
 - `docs/`: progress log, the feedback and requests sent to the image AI, round-2 report, comparison notes.
-- `tools/setup.sh`: downloads the depth model and cpu3d.
+- `tools/setup.sh`: downloads the depth model for carving. Use `--node` for the optional JavaScript checkout only.
 
-## Setup
+## Setup for a new reconstruction
 
 ```bash
-pip install -r requirements.txt
-bash tools/setup.sh        # Depth Anything V2 Small (ONNX, 99 MB) and cpu3d at 122de8a; Node 18+ for the default renderer
+python -m pip install -r requirements.txt
+bash tools/setup.sh        # Depth Anything V2 Small (ONNX, 99 MB)
 ```
 
 ## Reproduce round 2 (about 2 minutes on 2 cores)

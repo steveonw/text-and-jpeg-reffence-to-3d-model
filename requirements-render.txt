@@ -1,1 +1,1 @@
-cpu3d-phyon @ https://github.com/steveonw/cpu3d-phyon/archive/dba82e202a00ead2c2b4fd604a4adc87351966bd.zip
+cpu3d-phyon @ https://github.com/steveonw/cpu3d-phyon/archive/ac55091a6bf1dbc4b60b71b596abaa78ca27c765.zip

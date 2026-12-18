@@ -1,0 +1,279 @@
+{
+  "export": {
+    "bytes": 30292,
+    "clips": {
+      "hinge_15": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 2.3210810828899753e-08,
+        "min_adjacent_quaternion_dot": 0.9914448857307434,
+        "start_seconds": 0.0
+      },
+      "hinge_30": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 1.3484983907297021e-08,
+        "min_adjacent_quaternion_dot": 0.9659258127212524,
+        "start_seconds": 0.0
+      },
+      "hinge_60": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 1.34611736202217e-08,
+        "min_adjacent_quaternion_dot": 0.8660253882408142,
+        "start_seconds": 0.0
+      },
+      "hinge_90": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 1.711427100037355e-08,
+        "min_adjacent_quaternion_dot": 0.7071067690849304,
+        "start_seconds": 0.0
+      }
+    },
+    "faces": 672,
+    "indices": 2016,
+    "joint_count": 2,
+    "joint_names": [
+      "root",
+      "hinge"
+    ],
+    "max_bind_error": 0.0,
+    "max_nonzero_influences": 2,
+    "max_quaternion_norm_error": 2.3210810828899753e-08,
+    "max_weight_sum_error": 2.9802322387695312e-08,
+    "min_adjacent_quaternion_dot": 0.7071067690849304,
+    "original_bin_bytes": 17528,
+    "original_bin_sha256": "9079be7f9645234da4e6a9136b57e5c144e57afda133ba7141c9a173956075d9",
+    "parents": [
+      -1,
+      0
+    ],
+    "rest_joint_centers": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.0
+      ]
+    ],
+    "sha256": "8a4c86b624a324784cee6dc187d18cbfcea6e67f88d35564188a2e6edffe0364",
+    "source_bin_prefix_preserved": true,
+    "source_sha256": "dc297ffab2b9449cfd08bbb39bb5c4d632d7740fb6dd22c0a0b5d97b90b8e6ac",
+    "vertices": 338
+  },
+  "poses": {
+    "0": {
+      "area_ratio_p01": 1.0,
+      "area_ratio_p99": 1.0,
+      "distal_rigid_error": 0.0,
+      "edge_ratio_p01": 1.0,
+      "edge_ratio_p99": 1.0,
+      "edges": 1008,
+      "edges_severe": 0,
+      "finite": true,
+      "max_displacement": 0.0,
+      "moved_vertices": 0,
+      "normal_flip_proxy": 0,
+      "proximal_error": 0.0,
+      "triangles": 672,
+      "triangles_collapsed": 0,
+      "triangles_severely_stretched": 0
+    },
+    "15": {
+      "area_ratio_p01": 0.8989136546227939,
+      "area_ratio_p99": 1.085743595609262,
+      "distal_rigid_error": 1.1102230246251565e-16,
+      "edge_ratio_p01": 0.9236558997749843,
+      "edge_ratio_p99": 1.0748113136009123,
+      "edges": 1008,
+      "edges_severe": 0,
+      "finite": true,
+      "max_displacement": 0.1321863694163221,
+      "moved_vertices": 207,
+      "normal_flip_proxy": 0,
+      "proximal_error": 0.0,
+      "triangles": 672,
+      "triangles_collapsed": 0,
+      "triangles_severely_stretched": 0
+    },
+    "30": {
+      "area_ratio_p01": 0.7851721262218566,
+      "area_ratio_p99": 1.1615509999501712,
+      "distal_rigid_error": 1.1102230246251565e-16,
+      "edge_ratio_p01": 0.8423245000022908,
+      "edge_ratio_p99": 1.151911841302013,
+      "edges": 1008,
+      "edges_severe": 0,
+      "finite": true,
+      "max_displacement": 0.2621109934029455,
+      "moved_vertices": 207,
+      "normal_flip_proxy": 0,
+      "proximal_error": 0.0,
+      "triangles": 672,
+      "triangles_collapsed": 0,
+      "triangles_severely_stretched": 0
+    },
+    "60": {
+      "area_ratio_p01": 0.5450613661275397,
+      "area_ratio_p99": 1.287567437347031,
+      "distal_rigid_error": 1.1102230246251565e-16,
+      "edge_ratio_p01": 0.670844787858687,
+      "edge_ratio_p99": 1.245380023658751,
+      "edges": 1008,
+      "edges_severe": 0,
+      "finite": true,
+      "max_displacement": 0.5063595557643774,
+      "moved_vertices": 207,
+      "normal_flip_proxy": 0,
+      "proximal_error": 0.0,
+      "triangles": 672,
+      "triangles_collapsed": 0,
+      "triangles_severely_stretched": 0
+    },
+    "90": {
+      "area_ratio_p01": 0.3653319103054092,
+      "area_ratio_p99": 1.383357825609598,
+      "distal_rigid_error": 5.551115123125783e-17,
+      "edge_ratio_p01": 0.5157380383417055,
+      "edge_ratio_p99": 1.310409505426378,
+      "edges": 1008,
+      "edges_severe": 0,
+      "finite": true,
+      "max_displacement": 0.7161005511991981,
+      "moved_vertices": 207,
+      "normal_flip_proxy": 0,
+      "proximal_error": 0.0,
+      "triangles": 672,
+      "triangles_collapsed": 0,
+      "triangles_severely_stretched": 0
+    }
+  },
+  "protocol": "procedural tube two joint closed mesh; analytical rigid anchors and sampled deformation proxies only",
+  "readback": {
+    "bytes": 30292,
+    "clips": {
+      "hinge_15": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 2.3210810828899753e-08,
+        "min_adjacent_quaternion_dot": 0.9914448857307434,
+        "start_seconds": 0.0
+      },
+      "hinge_30": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 1.3484983907297021e-08,
+        "min_adjacent_quaternion_dot": 0.9659258127212524,
+        "start_seconds": 0.0
+      },
+      "hinge_60": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 1.34611736202217e-08,
+        "min_adjacent_quaternion_dot": 0.8660253882408142,
+        "start_seconds": 0.0
+      },
+      "hinge_90": {
+        "channels": 2,
+        "duration_seconds": 1.600000023841858,
+        "end_seconds": 1.600000023841858,
+        "frames": 3,
+        "max_quaternion_norm_error": 1.711427100037355e-08,
+        "min_adjacent_quaternion_dot": 0.7071067690849304,
+        "start_seconds": 0.0
+      }
+    },
+    "faces": 672,
+    "indices": 2016,
+    "joint_count": 2,
+    "joint_names": [
+      "root",
+      "hinge"
+    ],
+    "max_bind_error": 0.0,
+    "max_nonzero_influences": 2,
+    "max_quaternion_norm_error": 2.3210810828899753e-08,
+    "max_weight_sum_error": 2.9802322387695312e-08,
+    "min_adjacent_quaternion_dot": 0.7071067690849304,
+    "parents": [
+      -1,
+      0
+    ],
+    "rest_joint_centers": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.0
+      ]
+    ],
+    "sha256": "8a4c86b624a324784cee6dc187d18cbfcea6e67f88d35564188a2e6edffe0364",
+    "vertices": 338
+  },
+  "source": {
+    "area": 0.5386180281639099,
+    "boundary": 0,
+    "components": 1,
+    "duplicate": 0,
+    "edges": 1008,
+    "euler": 2,
+    "nonmanifold": 0,
+    "triangles": 672,
+    "vertices": 338,
+    "volume": 0.019593389704823494,
+    "winding": 0,
+    "zero_area": 0
+  },
+  "weights": {
+    "finite": true,
+    "invalid_row_indices": [],
+    "invalid_rows": 0,
+    "joints": 2,
+    "max_influences": 2,
+    "max_row_sum_error": 0.0,
+    "max_weight": 1.0,
+    "min_influences": 1,
+    "min_weight": 0.0,
+    "negative_row_indices": [],
+    "negative_rows": 0,
+    "nonfinite_row_indices": [],
+    "nonfinite_rows": 0,
+    "nonnegative": true,
+    "normalization_atol": 1e-06,
+    "normalized": true,
+    "per_joint_influences": [
+      209,
+      209
+    ],
+    "unnormalized_row_indices": [],
+    "unnormalized_rows": 0,
+    "unused_joint_indices": [],
+    "valid": true,
+    "vertices": 338,
+    "zero_row_indices": [],
+    "zero_rows": 0
+  }
+}

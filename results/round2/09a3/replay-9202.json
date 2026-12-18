@@ -1,0 +1,1859 @@
+{
+  "cases": {
+    "08c32f13905eb3bb": {
+      "candidate": "blind",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "through",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 32,
+      "input_sha256": "f276fad3947580c52e36e6ecce1edc0c317ac45472329191ce7ca0e5b69958d4",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "c72ffd1a22dd0583e7792f2b8866d02e5255900efd38a33158ff1cfa1926a7fb",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 10,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 1248,
+      "true_missing_cells": 0
+    },
+    "1fcb7497f45aefb7": {
+      "candidate": "blind",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": true,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "blind",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 32,
+      "input_sha256": "f276fad3947580c52e36e6ecce1edc0c317ac45472329191ce7ca0e5b69958d4",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "c72ffd1a22dd0583e7792f2b8866d02e5255900efd38a33158ff1cfa1926a7fb",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 0,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 0
+    },
+    "2e4e2c59f193eec4": {
+      "candidate": "solid",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "through",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 80,
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625,
+          -0.0234375,
+          -0.0078125,
+          0.0078125,
+          0.0234375,
+          0.0390625,
+          0.0546875,
+          0.0703125,
+          0.0859375,
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "735afd61cf660bd0bf3887d6757f91f5ec7a61dfc886054986a53ef2c8116949",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 10,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 3120,
+      "true_missing_cells": 0
+    },
+    "3488af5d14153392": {
+      "candidate": "missing-thumb",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 4320,
+        "observed_empty": 4320,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "intact",
+      "extra_rays": 0,
+      "family": "hand",
+      "first_failing_blocker_cells": 120,
+      "input_sha256": "bf679b56e072f940e821dad71151b7d0c464864da32d6bfe8c8c835dadddbe83",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 746,
+      "losses_on_shared_rays": 16,
+      "measurement": {
+        "axial_range": [
+          38,
+          53
+        ],
+        "axis": "y",
+        "bottleneck_indices": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "bottleneck_world_centers": [
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375,
+          0.1640625,
+          0.1796875,
+          0.1953125,
+          0.2109375,
+          0.2265625,
+          0.2421875,
+          0.2578125,
+          0.2734375,
+          0.2890625,
+          0.3046875,
+          0.3203125
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          33,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            21,
+            45
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "transverse_axes": [
+          "x",
+          "z"
+        ],
+        "width_cells": 4,
+        "width_world": 0.0625
+      },
+      "missing_rays": 114,
+      "output_sha256": "5e71158f93f3bbb778e9a66821662195774eff437ec0cc0c3cd8830e666e095e",
+      "possible_missing_cells": 7296,
+      "relief_rays": 20,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 4,
+      "status": "silhouette_disagreement",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 762
+    },
+    "35f0f1a785a92f88": {
+      "candidate": "intact",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": true,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 4320,
+        "observed_empty": 4320,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "intact",
+      "extra_rays": 0,
+      "family": "hand",
+      "first_failing_blocker_cells": 120,
+      "input_sha256": "e6114b40470e54f72563b925264d7e830674ac5b15110037b199648e50e79e92",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          38,
+          53
+        ],
+        "axis": "y",
+        "bottleneck_indices": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "bottleneck_world_centers": [
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375,
+          0.1640625,
+          0.1796875,
+          0.1953125,
+          0.2109375,
+          0.2265625,
+          0.2421875,
+          0.2578125,
+          0.2734375,
+          0.2890625,
+          0.3046875,
+          0.3203125
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          33,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            21,
+            45
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "transverse_axes": [
+          "x",
+          "z"
+        ],
+        "width_cells": 4,
+        "width_world": 0.0625
+      },
+      "missing_rays": 0,
+      "output_sha256": "1daf178d35c812d1077fc3fd4d62bf469fa6a0a03b1a6ac7b455d89080d20fa2",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 4,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 0
+    },
+    "5a4bb089f80b4f23": {
+      "candidate": "through",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "solid",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 240,
+      "input_sha256": "5151e8bf13e15e41e39aef035598083c84b80ad5054d97ddc0b011e758f5760d",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 3120,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625,
+          -0.0234375,
+          -0.0078125,
+          0.0078125,
+          0.0234375,
+          0.0390625,
+          0.0546875,
+          0.0703125,
+          0.0859375,
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 10,
+        "width_world": 0.15625
+      },
+      "missing_rays": 0,
+      "output_sha256": "9997c63c49890a1dce1c06190509b9aa89d03614d8368df999bbfee6db1a070f",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 0,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 3120
+    },
+    "5f04759110f742b7": {
+      "candidate": "offset-open",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": true,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 3456,
+        "observed_empty": 288,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "offset-open",
+      "extra_rays": 0,
+      "family": "offset",
+      "first_failing_blocker_cells": 864,
+      "input_sha256": "383ff4345fc5f50ad8e7e19c0bdd33d59cbd84f2587100080724cef589d17b32",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          19,
+          45
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "bottleneck_world_centers": [
+          -0.1796875,
+          -0.1640625,
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625,
+          -0.0234375,
+          -0.0078125,
+          0.0078125,
+          0.0234375,
+          0.0390625,
+          0.0546875,
+          0.0703125,
+          0.0859375,
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375,
+          0.1640625,
+          0.1796875
+        ],
+        "cap_cells": 12,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          42,
+          25
+        ],
+        "corridor_bounds": [
+          [
+            36,
+            48
+          ],
+          [
+            19,
+            31
+          ]
+        ],
+        "profile_cells": [
+          12,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          12
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 8,
+        "width_world": 0.125
+      },
+      "missing_rays": 0,
+      "output_sha256": "aa31889fda327fec06c3d33d543eb59037696faacbea1dd62bc92e83ad1051ff",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 8,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 0
+    },
+    "74b426420bb68aa0": {
+      "candidate": "through",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": true,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "through",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 240,
+      "input_sha256": "5151e8bf13e15e41e39aef035598083c84b80ad5054d97ddc0b011e758f5760d",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625,
+          -0.0234375,
+          -0.0078125,
+          0.0078125,
+          0.0234375,
+          0.0390625,
+          0.0546875,
+          0.0703125,
+          0.0859375,
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 10,
+        "width_world": 0.15625
+      },
+      "missing_rays": 0,
+      "output_sha256": "9997c63c49890a1dce1c06190509b9aa89d03614d8368df999bbfee6db1a070f",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 10,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 0
+    },
+    "8723f8ede22e0658": {
+      "candidate": "blind",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "solid",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 32,
+      "input_sha256": "f276fad3947580c52e36e6ecce1edc0c317ac45472329191ce7ca0e5b69958d4",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 1872,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "c72ffd1a22dd0583e7792f2b8866d02e5255900efd38a33158ff1cfa1926a7fb",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 0,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 1872
+    },
+    "887a4519630b8999": {
+      "candidate": "solid",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "blind",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 80,
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625,
+          -0.0234375,
+          -0.0078125,
+          0.0078125,
+          0.0234375,
+          0.0390625,
+          0.0546875,
+          0.0703125,
+          0.0859375,
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "735afd61cf660bd0bf3887d6757f91f5ec7a61dfc886054986a53ef2c8116949",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 0,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 1872,
+      "true_missing_cells": 0
+    },
+    "935cfbe2f6cf58df": {
+      "candidate": "through",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "blind",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 240,
+      "input_sha256": "5151e8bf13e15e41e39aef035598083c84b80ad5054d97ddc0b011e758f5760d",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 1248,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625,
+          -0.0234375,
+          -0.0078125,
+          0.0078125,
+          0.0234375,
+          0.0390625,
+          0.0546875,
+          0.0703125,
+          0.0859375,
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 10,
+        "width_world": 0.15625
+      },
+      "missing_rays": 0,
+      "output_sha256": "9997c63c49890a1dce1c06190509b9aa89d03614d8368df999bbfee6db1a070f",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 0,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 1248
+    },
+    "9529f4c65a391546": {
+      "candidate": "bridge",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 64,
+        "foreground_unknown": 4320,
+        "observed_empty": 4256,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "intact",
+      "extra_rays": 16,
+      "family": "hand",
+      "first_failing_blocker_cells": 16,
+      "input_sha256": "da9ba8dbae33ce82a0d172316901b5def38355ba84bb697c99c04100d26eb446",
+      "linked_excess_blockers": 16,
+      "linked_findings": 24,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          38,
+          53
+        ],
+        "axis": "y",
+        "bottleneck_indices": [
+          43,
+          44,
+          45,
+          46
+        ],
+        "bottleneck_world_centers": [
+          0.1796875,
+          0.1953125,
+          0.2109375,
+          0.2265625
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          33,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            21,
+            45
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "transverse_axes": [
+          "x",
+          "z"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "9c4ceb2e39d0924c84433f955c07e6abbf5a76844ca99fb1b9693b8be2be7469",
+      "possible_missing_cells": 0,
+      "relief_rays": 8,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 4,
+      "status": "silhouette_disagreement",
+      "traced_excess_cells": 64,
+      "true_extra_cells": 64,
+      "true_missing_cells": 0
+    },
+    "b0e9b67d80ca18a1": {
+      "candidate": "offset-thin-web",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": false,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 3456,
+        "observed_empty": 288,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "offset-open",
+      "extra_rays": 0,
+      "family": "offset",
+      "first_failing_blocker_cells": 4,
+      "input_sha256": "25c73b90e196da5b4175547595261f932ea61967193f022b3c681e68e3e0f941",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          19,
+          45
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          28
+        ],
+        "bottleneck_world_centers": [
+          -0.0546875
+        ],
+        "cap_cells": 12,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          42,
+          25
+        ],
+        "corridor_bounds": [
+          [
+            36,
+            48
+          ],
+          [
+            19,
+            31
+          ]
+        ],
+        "profile_cells": [
+          12,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          0,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          12
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "c341e5202550457ed48d07d67b6e1f004e7a889f8ebd6cd55330cba62e9c2710",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 8,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 64,
+      "true_missing_cells": 0
+    },
+    "d1a5780864b58d83": {
+      "candidate": "solid",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": true,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 11520,
+        "observed_empty": 1152,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "solid",
+      "extra_rays": 0,
+      "family": "plate",
+      "first_failing_blocker_cells": 80,
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          21,
+          43
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "bottleneck_world_centers": [
+          -0.1484375,
+          -0.1328125,
+          -0.1171875,
+          -0.1015625,
+          -0.0859375,
+          -0.0703125,
+          -0.0546875,
+          -0.0390625,
+          -0.0234375,
+          -0.0078125,
+          0.0078125,
+          0.0234375,
+          0.0390625,
+          0.0546875,
+          0.0703125,
+          0.0859375,
+          0.1015625,
+          0.1171875,
+          0.1328125,
+          0.1484375
+        ],
+        "cap_cells": 24,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          32,
+          32
+        ],
+        "corridor_bounds": [
+          [
+            20,
+            44
+          ],
+          [
+            20,
+            44
+          ]
+        ],
+        "profile_cells": [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 0,
+        "width_world": 0.0
+      },
+      "missing_rays": 0,
+      "output_sha256": "735afd61cf660bd0bf3887d6757f91f5ec7a61dfc886054986a53ef2c8116949",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 0,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 0
+    },
+    "ed7fd217097e6699": {
+      "candidate": "offset-throat",
+      "candidate_topology": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "clean": true,
+      "corridor_evidence_cells": {
+        "conflict": 0,
+        "excess": 0,
+        "foreground_unknown": 3456,
+        "observed_empty": 288,
+        "possible_missing": 0,
+        "unobserved": 0
+      },
+      "design": "offset-throat",
+      "extra_rays": 0,
+      "family": "offset",
+      "first_failing_blocker_cells": 40,
+      "input_sha256": "86104ac5e49f876c0f08fe443a6748b0cdbe4295a36c7ff2381fa4c6e1bdd29c",
+      "linked_excess_blockers": 0,
+      "linked_findings": 0,
+      "losses_inside_corridors": 0,
+      "losses_on_shared_rays": 0,
+      "measurement": {
+        "axial_range": [
+          19,
+          45
+        ],
+        "axis": "z",
+        "bottleneck_indices": [
+          28,
+          29
+        ],
+        "bottleneck_world_centers": [
+          -0.0546875,
+          -0.0390625
+        ],
+        "cap_cells": 12,
+        "capped": false,
+        "cell_size_world": 0.015625,
+        "center_boundaries": [
+          42,
+          25
+        ],
+        "corridor_bounds": [
+          [
+            36,
+            48
+          ],
+          [
+            19,
+            31
+          ]
+        ],
+        "profile_cells": [
+          12,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4,
+          4,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          12
+        ],
+        "transverse_axes": [
+          "x",
+          "y"
+        ],
+        "width_cells": 4,
+        "width_world": 0.0625
+      },
+      "missing_rays": 0,
+      "output_sha256": "a7349e182ec0f1dfe07a94ce60293f1ab888647dc50e7199b1b45196ce889700",
+      "possible_missing_cells": 0,
+      "relief_rays": 0,
+      "source_topology_evaluator_only": {
+        "components_6": 1,
+        "enclosed_air_26": 0
+      },
+      "source_width_cells_evaluator_only": 4,
+      "status": "compatible_unresolved",
+      "traced_excess_cells": 0,
+      "true_extra_cells": 0,
+      "true_missing_cells": 0
+    }
+  },
+  "freeze_sha256": "e123b0ce98860ada8943676244c0eb0ba1566bc372982868fb68733c9a2fe50e",
+  "seed": 9202,
+  "summary": {
+    "atlas_values_checked": 12168000,
+    "cases": 15,
+    "clean_controls": 6,
+    "identical_groups": 3,
+    "measured_profiles_matching": 15,
+    "private_profile_positions_checked": 321,
+    "section_records_checked": 2880,
+    "unresolved_errors": 7,
+    "visible": 2
+  },
+  "version": 1
+}

@@ -1,0 +1,22 @@
+{
+  "available_tests_passed": 91,
+  "blocked_module": "test_fixture_score.py: missing scikit-image; pip fetch timed out",
+  "fresh_seed_repeats": 2,
+  "identical_fresh_receipts": true,
+  "identical_fresh_reports": true,
+  "new_tests_passed": 9,
+  "numpy": "2.3.5",
+  "offline_viewer_test": "Node script interaction harness; no Chromium test",
+  "pillow": "13.0.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "prior_archived_regressions_passed": 23,
+  "python": "3.12.16",
+  "renderer_ci_run": 50200800095,
+  "renderer_previous_ci": "numpy, serial, openmp-1, openmp-8 success",
+  "scipy": "1.17.0",
+  "seeds": [
+    901,
+    9202,
+    9303
+  ]
+}

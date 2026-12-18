@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**Step 09A.0** keeps each depth paired with the surface evidence that produced it. All 64 point-order checks passed. The standard padded voxel model is unchanged. [Results, limitations and reproduction](docs/round2/STEP_09A_0.md) · [Tests](tests/test_depth_support.py) · [Raw measurements](results/round2/09a0/measurements.json)
+
 ## Render the saved models with Python
 
 Python is the default renderer. Start in this folder with Python 3.10 or newer and a GCC-compatible C compiler. Pip installs [cpu3d-phyon](https://github.com/steveonw/cpu3d-phyon), NumPy and Pillow and builds the native renderer. OpenMP is optional. Rendering saved models requires no Node installation, separate engine checkout or depth network.
@@ -159,6 +161,6 @@ python3 kit/kai_carve.py --indir data/round2/images --outdir out/round2_kit1 \
 
 ## Next steps
 
-1. [Measure](docs/round2/STEP_08G.md) how the compact mesh renders and preserve the original model for comparison.
+1. In Step 09A.1, build known defects and clean controls for a mechanical part and a simplified hand. Include ambiguous views and keep the answers hidden from the inspector.
 2. Test correction and seam repair on a separate validation set. Inspect the nose, glove and collar.
 3. Package the workflow and try a weighted skeleton on the smaller mesh. See [progress](docs/PROGRESS.md).

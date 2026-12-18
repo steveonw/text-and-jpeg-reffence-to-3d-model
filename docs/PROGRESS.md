@@ -1,5 +1,9 @@
 # Progress log
 
+## Step 09A.0 · 17 December 2026
+
+The optional depth fit now uses only the closest samples. Mixed support at tied depths abstains. The standard padded voxel trial was byte-identical. Three other body grids changed by 435 to 648 cells each. Regional and held-out results were mixed. Keep the published models and replay the historical recipe when comparing to 08G. [Method, order checks and all six trials](round2/STEP_09A_0.md).
+
 ## The idea
 
 Use pictures from an image AI (or drawings) of a character from several angles. Carve a 3D model from their

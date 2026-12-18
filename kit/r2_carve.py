@@ -28,6 +28,9 @@ ap.add_argument("--box", default="-0.36,0.36,-0.01,1.01,-0.2,0.2", help="x0,x1,y
 ap.add_argument("--vs", type=float, default=1 / 400, help="voxel size (world units; Kai = 1)")
 ap.add_argument("--tol", type=float, default=1.5, help="cut-out slack in pixels")
 ap.add_argument("--miss", type=int, default=1)
+ap.add_argument("--depth-support", choices=("paired", "legacy"), default="paired",
+                help="keep outline support with front depth, or replay the Step 08G index rule")
+ap.add_argument("--audit-support", action="store_true", help="compare both policies before each depth fit")
 ap.add_argument("--votes", type=int, default=2)
 ap.add_argument("--margin", type=float, default=1.5)
 ap.add_argument("--cap", type=float, default=10)
@@ -128,6 +131,8 @@ ag = agreement(occ, ids(A.carve)); print("outline match after carving", ag, "mea
 # ---- optional depth step (Depth Anything, fitted per view to trusted hull points)
 if A.depth:
     import onnxruntime as ort
+    from r2_depth import fit_samples
+    ort.disable_telemetry_events()
     so = ort.SessionOptions(); so.intra_op_num_threads = 2
     DA = ort.InferenceSession(f"{ROOT}/models/depth_anything_v2_small.onnx", so, providers=["CPUExecutionProvider"])
     MEAN, STD = np.array([0.485, 0.456, 0.406]), np.array([0.229, 0.224, 0.225])
@@ -155,16 +160,12 @@ if A.depth:
         m = MASK[k]; H, W = m.shape
         dep = guess_depth(load(src), cutout(load(src)))
         u, v, d = proj(k, P); u = np.round(u).astype(int); v = np.round(v).astype(int)
-        ok = (u >= 0) & (v >= 0) & (u < W) & (v < H)
-        order = np.argsort(d); order = order[ok[order]]
-        zb = np.full((H, W), -np.inf, np.float32); vid = np.full((H, W), -1)
-        zb[v[order], u[order]] = d[order]; vid[v[order], u[order]] = order
-        # voxels are sparser than pixels: spread each surface sample over its voxel footprint
         r = max(1, int(round(A.vs * CAM[k]["pixels_per_unit"] / 2)))
-        zb = ndimage.maximum_filter(zb, 2 * r + 1); vid_f = ndimage.maximum_filter(np.where(vid >= 0, vid, -1), 2 * r + 1)
-        core = ndimage.binary_erosion(m, iterations=3) & np.isfinite(zb)
-        own = onrim.get(k, np.zeros(len(P), bool))
-        trusted = core.copy(); vv = vid_f[core]; trusted[core] = (vv >= 0) & ((rim[np.maximum(vv, 0)] - own[np.maximum(vv, 0)]) > 0)
+        supported = rim > onrim[k] if k in onrim else rim > 0
+        audit = {"camera": k} if A.audit_support else None
+        zb, core, trusted = fit_samples(m, u, v, d, supported, r, A.depth_support, audit=audit)
+        if audit is not None:
+            print("support", json.dumps(audit))
         sig = 30 * max(1, r)
         w = trusted.astype(np.float32); zt = np.where(trusted, zb, 0).astype(np.float32); g = lambda a: ndimage.gaussian_filter(a, sig)
         Sw, Sx, Sy, Sxx, Sxy = g(w), g(w * dep), g(w * zt), g(w * dep * dep), g(w * dep * zt)
@@ -220,6 +221,6 @@ np.save(f"{A.outdir}/{A.out}_occ.npy", np.packbits(occ)); json.dump({"box": A.bo
 with open(f"{A.outdir}/{A.out}.obj", "w") as f:
     for v, c in zip(P, col): f.write("v %.5f %.5f %.5f %.4f %.4f %.4f\n" % (*v, *c))
     for t in F: f.write("f %d %d %d\n" % (t[0] + 1, t[2] + 1, t[1] + 1))
-print(json.dumps({"out": A.out, "voxels": int(occ.sum()), "triangles": len(F), "uncoloured_filled": int(unc.sum()),
+print(json.dumps({"out": A.out, "depth_support": A.depth_support if A.depth else None, "voxels": int(occ.sum()), "triangles": len(F), "uncoloured_filled": int(unc.sum()),
                   "outline_match": ag, "s_cutout": round(t_cut, 1), "s_carve": round(t_carve, 1), "s_depth": round(t_depth, 1),
                   "s_total": round(time.time() - T0, 1)}))

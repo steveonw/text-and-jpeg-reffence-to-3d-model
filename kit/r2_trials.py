@@ -75,7 +75,7 @@ def shrink(v, f, is_head):
     return (v-n*offset[:,None]).astype("f4")
 
 
-def build(out, group):
+def build(out, group, depth_support="legacy"):
     paired = group == "paired"
     images = ROOT/"data/round2/images"
     files = [images.parent/"cameras.json"] + [images/f"R2-{i:02d}.png" for i in range(1, 27 if paired else 9)]
@@ -95,6 +95,10 @@ def build(out, group):
             for part in (["body","head"] if paired else ["eight"]):
                 key = part+"-"+name
                 args = ["--method",method,"--tol",tol,"--miss","0",*RECIPES[part]]
+                if part == "body":
+                    args += ["--depth-support", depth_support]
+                    if depth_support == "paired":
+                        args.append("--audit-support")
                 manifest["runs"][key] = run(out,key,args)
             if paired:
                 with np.load(out/f"body-{name}.npz") as data:
@@ -128,9 +132,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("phase", choices=["eight","paired","score"])
     parser.add_argument("folder", type=Path)
+    parser.add_argument("--depth-support", choices=["legacy", "paired"],
+                        help="paired group only. Default reproduces the frozen 08G index rule")
     a = parser.parse_args()
+    if a.depth_support and a.phase != "paired":
+        parser.error("--depth-support requires the paired group")
     if a.phase == "score":
         info = json.loads((a.folder/"build.json").read_bytes())
         evaluate(a.folder,info["models"],"paired-clay" if info["group"]=="paired" else "color-only")
     else:
-        build(a.folder,a.phase)
+        build(a.folder,a.phase,a.depth_support or "legacy")

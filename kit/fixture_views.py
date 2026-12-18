@@ -80,32 +80,54 @@ def digest(folder):
     return h.hexdigest()
 
 
-def observe(folder):
-    """Only compare what is supplied. An exact match does not certify correctness."""
-    folder = Path(folder)
+def packet_axis(folder):
+    """Validate the full set of filenames before reading or hashing any bytes."""
     files = list(folder.iterdir())
-    if len(files) != 6 or any(p.is_symlink() or not p.is_file() for p in files):
+    if folder.is_symlink() or len(files) != 6 or any(p.is_symlink() or not p.is_file() for p in files):
         raise ValueError('Inspector input must contain exactly six regular files')
-    cameras = json.loads((folder/'cameras.json').read_bytes())
-    axis = next((axis for axis in 'xyz' if cameras == manifest(axis)), None)
-    if axis is None:
+    names = {p.name for p in files}
+    for axis in 'xyz':
+        expected = {'candidate.npy', 'cameras.json'} | {
+            f'{v}-{k}.png' for v in pair(axis) for k in ('mask', 'clay')}
+        if names == expected:
+            return axis
+    raise ValueError('Unexpected observation files')
+
+
+def packet_digest(folder):
+    packet_axis(folder)
+    return digest(folder)
+
+
+def read_packet(folder, *, allow_unknown=False):
+    """Read one public packet. Optionally reserve mask value 128 for unavailable rays."""
+    folder = Path(folder)
+    axis = packet_axis(folder)
+    if json.loads((folder/'cameras.json').read_bytes()) != manifest(axis):
         raise ValueError('Invalid calibration or incomplete camera group')
-    expected = {'candidate.npy', 'cameras.json'} | {
-        f'{v}-{k}.png' for v in pair(axis) for k in ('mask', 'clay')}
-    if {p.name for p in files} != expected:
-        raise ValueError('Unexpected observation files')
     a = grid(folder/'candidate.npy')
-    rows = {}
+    observations = {}
     for view in pair(axis):
-        prediction = images(project(a, view))
         source = {}
-        for k in prediction:
+        for k in ('mask', 'clay'):
             with Image.open(folder/f'{view}-{k}.png') as im:
                 if im.format != 'PNG' or im.mode != 'L' or im.size != (N, N):
                     raise ValueError('Invalid fixture observation')
                 source[k] = np.array(im)
-        if not np.array_equal(source['mask'], (source['clay'] > 0)*255):
+        valid = (0, 128, 255) if allow_unknown else (0, 255)
+        if not np.isin(source['mask'], valid).all() or not np.array_equal(
+                source['mask'] == 255, source['clay'] > 0):
             raise ValueError('Inconsistent mask and clay support')
+        observations[view] = source
+    return axis, a, observations
+
+
+def observe(folder):
+    """Only compare what is supplied. An exact match does not certify correctness."""
+    axis, a, observations = read_packet(folder)
+    rows = {}
+    for view, source in observations.items():
+        prediction = images(project(a, view))
         rows[view] = {k: int(np.count_nonzero(source[k] != prediction[k])) for k in source}
     different = any(n for r in rows.values() for n in r.values())
     return dict(status='disagreement' if different else 'compatible', changed_pixels=rows)

@@ -1,5 +1,9 @@
 # Progress log
 
+## Step 09A.2 · 17 December 2026
+
+[Ray tracing for inspection](round2/STEP_09A_2.md) linked the bridge to 64 candidate cells. For the thumb, 114 rays showed possible missing material without fixing a depth. Four controls matched and six plate errors remained unresolved. Three runs reproduced the fresh frozen predictions. [Viewer](../results/round2/09a2/inspect.html) · [Results](../results/round2/09a2/measurements.json). Next, measure cross-sections and local clearance.
+
 ## Step 09A.1 · 17 December 2026
 
 [Six controlled models](round2/STEP_09A_1.md) produced 12 comparisons. All four clean controls matched. Both hand changes were visible. Six plate errors shared the same inputs as clean cases. One independent front relief image separated the plate designs. Three runs reproduced the same 218 files with scores. Both CPU3D backends agreed with the grid projections. [Results](../results/round2/09a1/measurements.json) · [Timings](../results/round2/09a1/benchmark.json). Next, trace evidence without editing.

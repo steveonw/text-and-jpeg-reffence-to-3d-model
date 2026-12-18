@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>CPU3D · Ray inspector</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f5;color:#142f3d;margin:0;font:16px/1.45 system-ui,Arial,sans-serif}
+main{max-width:1100px;margin:auto;padding:30px 24px}header,.row,.toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #bccfce;padding-bottom:12px;font:700 13px monospace;letter-spacing:.08em;color:#05665e}
+h1{font-size:clamp(29px,4vw,42px);letter-spacing:-.04em;margin:14px 0 4px}p{margin:0 0 16px}
+button,select{background:white;color:#163747;font:600 15px system-ui,Arial,sans-serif;border:1px solid #a7bfc4;border-radius:7px;padding:10px;cursor:pointer}
+button:hover,select:hover{background:#e4f2f0}select{max-width:100%}.toolbar{margin:16px 0 6px;gap:0;justify-content:flex-start}
+.toolbar>*{margin:0 10px 10px 0}.toolbar button:last-child{margin-left:auto;margin-right:0}#examples{color:white;background:#075e58;border-color:#075e58}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+figure{margin:0;min-width:0}figcaption{font-size:16px;font-weight:700;margin:0 0 6px}
+canvas{width:100%;aspect-ratio:1;display:block;cursor:crosshair;outline-offset:2px;border:1px solid #cadae0;border-radius:8px}
+.legend{display:flex;flex-wrap:wrap;gap:0;font-size:14px;padding:12px 0 16px}
+.legend span{margin:0 18px 5px 0}.legend span:before{content:"";display:inline-block;width:11px;height:11px;background:var(--color);margin-right:6px}
+section{background:#fff;padding:20px;border-radius:10px;border:1px solid #cadada}
+h2{margin:0;font-size:22px}#coord,small,.mono{font:14px/1.4 monospace;color:#45616e}
+#explain{margin:8px 0 14px;max-width:900px}#strip{display:grid;grid-template-columns:repeat(64,1fr);gap:2px;margin-top:7px}
+#strip i{height:25px;border-radius:2px;background:#e2ebed}#strip i.filled{background:#295767}
+#strip i.extra{background:#00756b}#strip i.possible{background:#fce2d7;border:1px dashed #ca4617}
+footer{margin-top:16px;color:#496371;font-size:14px}#hash{overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:14px}.grid{gap:7px}figcaption{font-size:13px}.toolbar{gap:0}
+button,select{font-size:13px}.legend{font-size:12px;gap:0}.legend span{margin-right:11px}section{padding:13px}#strip{gap:1px}
+#strip i{height:17px}h2{font-size:19px}.row{gap:5px}header{font-size:11px}#coord,small,.mono{font-size:12px}
+.toolbar button:last-child{margin-left:0}#examples{width:100%;margin-right:0}}
+</style></head>
+<body><main>
+<header><span>CPU3D / RECONSTRUCTION</span><span>09A.2 &nbsp;·&nbsp; EVIDENCE</span></header>
+<h1>Follow a camera ray</h1>
+<p>Pick a pixel in any image. Switch cameras to see the same line of sight from the other end.</p>
+<div class="toolbar"><select id="examples" aria-label="Example"></select>
+<button id="flip">Switch camera</button><button id="reset">Reset point</button></div>
+<div class="grid">
+<figure><figcaption>Source</figcaption><canvas tabindex="0" aria-label="Source relief" width="512" height="512"></canvas></figure>
+<figure><figcaption>Candidate</figcaption><canvas tabindex="0" aria-label="Candidate relief" width="512" height="512"></canvas></figure>
+<figure><figcaption>Evidence</figcaption><canvas tabindex="0" aria-label="Evidence overlay" width="512" height="512"></canvas></figure></div>
+<div class="legend" id="legend"></div>
+<section aria-live="polite">
+<div class="row"><h2 id="title"></h2><span id="coord"></span></div>
+<p id="explain"></p>
+<div class="row"><b id="axis"></b><span class="mono" id="spans"></span></div>
+<div id="strip" aria-label="64 candidate cells along the ray"></div>
+<div class="row"><small>0</small><small id="origin"></small><small>63</small></div>
+</section>
+<footer>
+<p>Each opposing pair counts once. Dark cells belong to the candidate. Teal marks excess. Peach shows possible depths for a missing hit. Violet indicates a shading difference on shared foreground.</p>
+<p>Keyboard users can focus an image and move with the arrow keys. The candidate remains unchanged.</p>
+<div class="mono" id="hash"></div>
+</footer></main>
+<script>
+const data=/*PACKETS*/;
+const el=id=>document.getElementById(id), canvases=[...document.querySelectorAll('canvas')];
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+let item,side,x,y;
+const labels=['Unknown depth','Observed empty','Excess material','Possible missing material','Conflicting masks','No observation'];
+const messages=['Both silhouettes can agree while the interior differs. A foreground hit cannot locate a particular occupied cell.',
+'The available mask evidence says the ray is empty. The candidate agrees.',
+'The source shows empty space. The highlighted candidate cells cross this ray.',
+'The source shows foreground on an empty candidate ray. Any of the 64 depths could supply a hit.',
+'The two masks disagree about the same ray. This line cannot support a geometry decision.',
+'Neither camera supplies usable evidence here. Leave all cell positions unresolved.'];
+function camera(){return item.axis+side}
+function mirror(){if(item.axis==='y')y=63-y;else x=63-x}
+function activate(){
+ item=data[+el('examples').value];side='+';[x,y]=item.point;
+ el('legend').textContent='';
+ for(const [name,n,color] of [['Excess',item.rays.excess,'#00756b'],['Possible loss',item.rays.possible_missing,'#ca4617'],
+ ['Conflict',item.rays.conflict,'#a12167'],['No observation',item.rays.unobserved,'#d9b660'],['Relief',item.relief,'#5943ae']]){
+ const s=document.createElement('span');s.style.setProperty('--color',color);s.textContent=name+' · '+n;el('legend').append(s)}
+ el('hash').textContent='Candidate SHA-256   '+item.sha; draw()
+}
+function draw(){
+ const v=item.views[camera()],idx=y*64+x,state=v.state[idx],ax='xyz'.indexOf(item.axis);
+ canvases.forEach((canvas,i)=>{
+ const ctx=canvas.getContext('2d');ctx.drawImage(v.pics[i],0,0);
+ const u=x*8+4,w=y*8+4;
+ for(const [stroke,width] of [['white',5],['#122f3d',2]]){
+ ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.beginPath();ctx.arc(u,w,13,0,2*Math.PI);ctx.stroke()}
+ ctx.fillStyle='#102c39';ctx.fillRect(u-2,w-2,4,4)
+ });
+ el('title').textContent=labels[state];
+ el('explain').textContent=messages[state]+(v.relief[idx]?' Relief also differs at this pixel.':'')+
+ (v.mask[idx]===128 && state!==5?' Only the opposite view supplies a mask.':'');
+ const vx=item.axis==='y'?x:63-x,vy=item.axis==='y'?63-y:y;
+ const one=(s,a,b)=>item.axis+s+' ('+a+', '+b+')';
+ el('coord').textContent=one(side,x,y)+' ↔ '+one(side==='+'?'-':'+',vx,vy);
+ el('flip').textContent='Camera '+camera()+'  ·  Switch';
+ const coords=[...v.coordinates.slice(2*idx,2*idx+2)];coords.splice(ax,0,'t');
+ el('origin').textContent='XYZ = ('+coords.join(', ')+')';
+ el('axis').textContent='Along +'+item.axis.toUpperCase();
+ const strip=el('strip');strip.textContent='';let spans=[],start=-1;
+ for(let k=0;k<=64;k++){
+ const occupied=k<64&&Boolean(v.spans[idx*8+(k>>3)]&(128>>(k%8)));
+ if(occupied&&start<0)start=k;
+ if(!occupied&&start>=0){spans.push(start===k-1?start:start+'–'+(k-1));start=-1}
+ if(k===64)break;
+ const bar=document.createElement('i');bar.className=occupied?(state===2?'extra':'filled'):(state===3?'possible':'');
+ bar.title='Cell '+k+(occupied?' occupied':' empty')+' in candidate';strip.append(bar)
+ }
+ el('spans').textContent=spans.length?'Occupied cells '+spans.join(', '):'No occupied cells';
+}
+data.forEach((d,i)=>{
+ const option=document.createElement('option');option.value=i;
+ option.textContent=(i+1)+'  /  '+(d.rays.conflict?'Conflicting masks':d.rays.excess?'Extra material':d.rays.possible_missing?'Possible missing material':d.rays.unobserved?'Incomplete evidence':d.relief?'Relief difference':'Matching observations');
+ el('examples').append(option);
+ for(const view of Object.values(d.views)){
+ for(const key of ['coordinates','spans','state','mask','relief'])view[key]=bytes(view[key]);
+ view.pics=view.pics.map(s=>{
+ const c=document.createElement('canvas');c.width=c.height=512;const ctx=c.getContext('2d'),a=bytes(s);
+ for(let j=0;j<4096;j++){ctx.fillStyle='rgb('+a.slice(j*3,j*3+3).join(',')+')';ctx.fillRect(j%64*8,(j>>6)*8,8,8)}
+ return c})
+ }
+});
+el('examples').onchange=activate;el('reset').onclick=activate;
+el('flip').onclick=()=>{mirror();side=side==='+'?'-':'+';draw()};
+const clamp=n=>Math.max(0,Math.min(63,n));
+for(const canvas of canvases){
+ canvas.onclick=e=>{const r=canvas.getBoundingClientRect();x=clamp(Math.floor((e.clientX-r.left)*64/r.width));y=clamp(Math.floor((e.clientY-r.top)*64/r.height));draw()};
+ canvas.onkeydown=e=>{const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowDown:[0,1],ArrowUp:[0,-1]}[e.key];if(d){e.preventDefault();x=clamp(x+d[0]);y=clamp(y+d[1]);draw()}}
+}
+activate();
+</script></body></html>

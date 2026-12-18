@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**Step 09A.2** traces a suspected defect to source pixels and candidate cells. The [bridge](results/round2/09a2/overlay.png) is localized exactly. The [missing thumb](results/round2/09a2/missing.png) has uncertain depth. [Try the offline viewer](results/round2/09a2/inspect.html) · [Guide and tests](docs/round2/STEP_09A_2.md) · [Frozen results](results/round2/09a2/measurements.json)
+
 **Step 09A.1** adds [12 controlled comparisons](docs/round2/STEP_09A_1.md). Three plate designs have identical side views. A 16-pixel bridge closes a finger gap. [Try the fixtures](docs/round2/STEP_09A_1.md#reproduce) · [Measurements](results/round2/09a1/measurements.json) · [CPU3D verification](results/round2/09a1/benchmark.json)
 
 **Step 09A.0** keeps each depth paired with the surface evidence that produced it. All 64 point-order checks passed. The standard padded voxel model is unchanged. [Results, limitations and reproduction](docs/round2/STEP_09A_0.md) · [Tests](tests/test_depth_support.py) · [Raw measurements](results/round2/09a0/measurements.json)
@@ -163,6 +165,6 @@ python3 kit/kai_carve.py --indir data/round2/images --outdir out/round2_kit1 \
 
 ## Next steps
 
-1. In Step 09A.2, trace the evidence for each suspected change. Distinguish disagreement, insufficient information and conflicting views. Keep the [09A.1 scoring data](docs/round2/STEP_09A_1.md#separate-inspection-from-scoring) outside the inspector workspace.
+1. In Step 09A.3, measure sections and clearance on the candidate. Keep measured geometry separate from [what the source images can establish](docs/round2/STEP_09A_2.md).
 2. Test correction and seam repair on a separate validation set. Inspect the nose, glove and collar.
 3. Package the workflow and try a weighted skeleton on the smaller mesh. See [progress](docs/PROGRESS.md).

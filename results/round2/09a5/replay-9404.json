@@ -1,0 +1,4195 @@
+{
+  "cases": {
+    "0017fce4ce86fd87": {
+      "after_truth_error": 0,
+      "before_truth_error": 0,
+      "case": "offset-open",
+      "clean": true,
+      "committed": false,
+      "design": "offset-open",
+      "extra_removed": 0,
+      "family": "offset",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "ac914f8b22aa6f5bdcb6575b6b1d81c50ef48942911306a67586fe954792e8c4",
+      "missing_restored": 0,
+      "output_sha256": "c35a5018f0e5df9a529d3fbd79cb61ea92419e3bf82875bcd6ff66fd7c67e7d4",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 3456,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3456
+        },
+        {
+          "added_cells": 2592,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 2592
+        },
+        {
+          "added_cells": 864,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 864
+        },
+        {
+          "added_cells": 1536,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1536
+        },
+        {
+          "added_cells": 1152,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1152
+        },
+        {
+          "added_cells": 384,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 384
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 48
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1
+        }
+      ]
+    },
+    "02d2cf3125229de9": {
+      "after_truth_error": 0,
+      "before_truth_error": 30,
+      "case": "missing-boss-measured",
+      "clean": false,
+      "committed": true,
+      "design": "boss",
+      "extra_removed": 0,
+      "family": "mechanical",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 6
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 5
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "bfa3b5b9e688b8e383d780e6c027f2762bfa64b750bfccc22dc368b2c9ea7ba3",
+      "missing_restored": 30,
+      "output_sha256": "fc05c600ebf553152068d7f6e4c670d7978203171c785dad0d818cc36434f094",
+      "range_samples": 30,
+      "range_sha256": "23a104bc8f8f0ae67dc7a771680c2798c8fb3ab9450c90e8a5e3b8709eddd19a",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 30,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "committed": true,
+          "eligible": true,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 1744,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1744,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1774
+        },
+        {
+          "added_cells": 1308,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1308,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1338
+        },
+        {
+          "added_cells": 436,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 436,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 466
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 16,
+          "truth_error_cells": 46
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 31
+        }
+      ]
+    },
+    "21e4835af17a274c": {
+      "after_truth_error": 5120,
+      "before_truth_error": 5120,
+      "case": "through",
+      "clean": false,
+      "committed": false,
+      "design": "solid",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 256,
+          "before_extra": 0,
+          "before_missing": 256
+        }
+      },
+      "input_sha256": "ea52501a8ae70ca9fd35fe5049132e767c91735b17afcb4c2998fa75c4ec7793",
+      "missing_restored": 0,
+      "output_sha256": "60bba6173362446a5d683fefb355f24681e41375726b27e929e918791b340f1c",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 5120
+        },
+        {
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": false,
+          "reasons": [
+            "patch_cell_budget_exceeded"
+          ]
+        },
+        {
+          "added_cells": 3840,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1280
+        },
+        {
+          "added_cells": 1280,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3840
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 5168
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 5121
+        }
+      ]
+    },
+    "445e6f297332e3f9": {
+      "after_truth_error": 0,
+      "before_truth_error": 64,
+      "case": "bridge",
+      "clean": false,
+      "committed": true,
+      "design": "intact",
+      "extra_removed": 64,
+      "family": "hand",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 16,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "69906473b096f8d47aea0e89dcf454efa6afccc4cdfb12a69b54f3e55f275b07",
+      "missing_restored": 0,
+      "output_sha256": "51f396c9948695cf0c1000b9492f0965163755aae2588b5636b4c55c4e095de8",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 16,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 64,
+            "range_mismatches": 0
+          },
+          "committed": true,
+          "eligible": true,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 64,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 16,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 64,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": true,
+          "id": "09a4:remove_observed_excess",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 64,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 16,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 64,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 16,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 64,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 4,
+          "truth_error_cells": 68
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 17,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 65,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 16,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 64,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 65
+        }
+      ]
+    },
+    "669a6e424d3b1bdf": {
+      "after_truth_error": 5120,
+      "before_truth_error": 5120,
+      "case": "solid",
+      "clean": false,
+      "committed": false,
+      "design": "through",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 256,
+          "after_missing": 0,
+          "before_extra": 256,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "missing_restored": 0,
+      "output_sha256": "2eb2c304d86fa6e55d90dd2f6dba1670fbd7e7faf0944441fb77352afbd30585",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 5120
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 780,
+          "truth_error_cells": 4340
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 2340,
+          "truth_error_cells": 2780
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 3120,
+          "truth_error_cells": 2000
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 5168
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 5121
+        }
+      ]
+    },
+    "6d392fb76c02a54f": {
+      "after_truth_error": 762,
+      "before_truth_error": 762,
+      "case": "missing-thumb",
+      "clean": false,
+      "committed": false,
+      "design": "intact",
+      "extra_removed": 0,
+      "family": "hand",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 2,
+          "before_extra": 0,
+          "before_missing": 2
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 84,
+          "before_extra": 0,
+          "before_missing": 84
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 114,
+          "before_extra": 0,
+          "before_missing": 114
+        }
+      },
+      "input_sha256": "bf679b56e072f940e821dad71151b7d0c464864da32d6bfe8c8c835dadddbe83",
+      "missing_restored": 0,
+      "output_sha256": "4324d9e6276a5312af4aa74e0b5ab23a538d41422af601a3153fb30b0a171d6a",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 114,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 114,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": false,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 762
+        },
+        {
+          "added_cells": 114,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 114,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:near_low_depth",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "new_disconnected_component_or_empty_model"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 754
+        },
+        {
+          "added_cells": 114,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 114,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:near_high_depth",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "new_disconnected_component_or_empty_model"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 754
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 115,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 114,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 4,
+          "truth_error_cells": 766
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 114,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 114,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 763
+        }
+      ]
+    },
+    "6f0fcda18fbd6080": {
+      "after_truth_error": 2048,
+      "before_truth_error": 2048,
+      "case": "through",
+      "clean": false,
+      "committed": false,
+      "design": "blind",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 256,
+          "before_extra": 0,
+          "before_missing": 256
+        }
+      },
+      "input_sha256": "ea52501a8ae70ca9fd35fe5049132e767c91735b17afcb4c2998fa75c4ec7793",
+      "missing_restored": 0,
+      "output_sha256": "60bba6173362446a5d683fefb355f24681e41375726b27e929e918791b340f1c",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 2048
+        },
+        {
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": false,
+          "reasons": [
+            "patch_cell_budget_exceeded"
+          ]
+        },
+        {
+          "added_cells": 3840,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1792
+        },
+        {
+          "added_cells": 1280,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 768
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 2096
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 2049
+        }
+      ]
+    },
+    "70641629f6f2253c": {
+      "after_truth_error": 64,
+      "before_truth_error": 64,
+      "case": "offset-thin-web",
+      "clean": false,
+      "committed": false,
+      "design": "offset-open",
+      "extra_removed": 0,
+      "family": "offset",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 64,
+          "after_missing": 0,
+          "before_extra": 64,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "822fbe33d2a399614b3dc4760e6263145d522b91253e8a0600b8d4a357e5e673",
+      "missing_restored": 0,
+      "output_sha256": "88eb21a696ea215e7afdfde5caa0c753fc044ffdb01187d72db0e2a0c7b75362",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 64
+        },
+        {
+          "added_cells": 3456,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3520
+        },
+        {
+          "added_cells": 2592,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 2656
+        },
+        {
+          "added_cells": 864,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 928
+        },
+        {
+          "added_cells": 1472,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1536
+        },
+        {
+          "added_cells": 1088,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1152
+        },
+        {
+          "added_cells": 384,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 64,
+          "truth_error_cells": 384
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 64,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 112
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 65
+        }
+      ]
+    },
+    "77c5fe96c18a45fc": {
+      "after_truth_error": 0,
+      "before_truth_error": 0,
+      "case": "solid",
+      "clean": true,
+      "committed": false,
+      "design": "solid",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "missing_restored": 0,
+      "output_sha256": "2eb2c304d86fa6e55d90dd2f6dba1670fbd7e7faf0944441fb77352afbd30585",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 780,
+          "truth_error_cells": 780
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 2340,
+          "truth_error_cells": 2340
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 3120,
+          "truth_error_cells": 3120
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 48
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1
+        }
+      ]
+    },
+    "7aa4af579159c258": {
+      "after_truth_error": 0,
+      "before_truth_error": 0,
+      "case": "blind",
+      "clean": true,
+      "committed": false,
+      "design": "blind",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "0f748f65f94d01365d6c282372720c67927e84ee0b92603ac352e3deb07ace70",
+      "missing_restored": 0,
+      "output_sha256": "80193a042a62cf2c56dcd0c1487f7cf4a5ee05987438038559a0b4be281f5f43",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 3072,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3072
+        },
+        {
+          "added_cells": 1792,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1792
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 768,
+          "truth_error_cells": 768
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 2048,
+          "truth_error_cells": 2048
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 48
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1
+        }
+      ]
+    },
+    "a02831901260f1c2": {
+      "after_truth_error": 3072,
+      "before_truth_error": 3072,
+      "case": "solid",
+      "clean": false,
+      "committed": false,
+      "design": "blind",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "missing_restored": 0,
+      "output_sha256": "2eb2c304d86fa6e55d90dd2f6dba1670fbd7e7faf0944441fb77352afbd30585",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3072
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 780,
+          "truth_error_cells": 2292
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 2340,
+          "truth_error_cells": 1668
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 3120,
+          "truth_error_cells": 2448
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 3120
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3073
+        }
+      ]
+    },
+    "a16a139dabaa0aa3": {
+      "after_truth_error": 0,
+      "before_truth_error": 109,
+      "case": "web",
+      "clean": false,
+      "committed": true,
+      "design": "visible-bore",
+      "extra_removed": 109,
+      "family": "mechanical",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 109,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "b3d0866fceb22330b714a5a64532d87dcd8cd7910a1e85cf47b48d3cc3bde1ed",
+      "missing_restored": 0,
+      "output_sha256": "302987dc56184dd74b68583bb7ab52296f2f28b843579e665e890636097a488d",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 0
+          },
+          "committed": true,
+          "eligible": true,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 109,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": true,
+          "id": "09a4:remove_observed_excess",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 109,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 16,
+          "truth_error_cells": 125
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 110,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 110,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 110
+        }
+      ]
+    },
+    "ab72989b52febf87": {
+      "after_truth_error": 0,
+      "before_truth_error": 0,
+      "case": "through",
+      "clean": true,
+      "committed": false,
+      "design": "through",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "ea52501a8ae70ca9fd35fe5049132e767c91735b17afcb4c2998fa75c4ec7793",
+      "missing_restored": 0,
+      "output_sha256": "60bba6173362446a5d683fefb355f24681e41375726b27e929e918791b340f1c",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": false,
+          "reasons": [
+            "patch_cell_budget_exceeded"
+          ]
+        },
+        {
+          "added_cells": 3840,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3840
+        },
+        {
+          "added_cells": 1280,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1280
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 48
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1
+        }
+      ]
+    },
+    "afa465420c1421cf": {
+      "after_truth_error": 30,
+      "before_truth_error": 30,
+      "case": "missing-boss-unmeasured",
+      "clean": false,
+      "committed": false,
+      "design": "boss",
+      "extra_removed": 0,
+      "family": "mechanical",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 6,
+          "before_extra": 0,
+          "before_missing": 6
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 5,
+          "before_extra": 0,
+          "before_missing": 5
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "bfa3b5b9e688b8e383d780e6c027f2762bfa64b750bfccc22dc368b2c9ea7ba3",
+      "missing_restored": 0,
+      "output_sha256": "ffa913370e8efdeb045371c043c1caf0bc9bd7183fc387c0eefaa58f5e088b33",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 30
+        },
+        {
+          "added_cells": 1744,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1744,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1774
+        },
+        {
+          "added_cells": 1308,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1308,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1338
+        },
+        {
+          "added_cells": 436,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 436,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 466
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 16,
+          "truth_error_cells": 46
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 31
+        }
+      ]
+    },
+    "b11e202dccd9bdfd": {
+      "after_truth_error": 2048,
+      "before_truth_error": 2048,
+      "case": "blind",
+      "clean": false,
+      "committed": false,
+      "design": "through",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 256,
+          "after_missing": 0,
+          "before_extra": 256,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "0f748f65f94d01365d6c282372720c67927e84ee0b92603ac352e3deb07ace70",
+      "missing_restored": 0,
+      "output_sha256": "80193a042a62cf2c56dcd0c1487f7cf4a5ee05987438038559a0b4be281f5f43",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 2048
+        },
+        {
+          "added_cells": 3072,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 5120
+        },
+        {
+          "added_cells": 1792,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3840
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 768,
+          "truth_error_cells": 1280
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 2048,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 2096
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 2049
+        }
+      ]
+    },
+    "b2c4cc0f5c77d864": {
+      "after_truth_error": 0,
+      "before_truth_error": 139,
+      "case": "mixed-measured",
+      "clean": false,
+      "committed": true,
+      "design": "boss-and-bore",
+      "extra_removed": 109,
+      "family": "mechanical",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 6
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 5
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 109,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "6c30b314a0b1022aff87587cfa99d1113ec6bf23e8d0a4b29090bb9de5df7840",
+      "missing_restored": 30,
+      "output_sha256": "4a31ec2fdd01dcd12bb31d58145aa41f17c7ee4eadc8f10c02ffdaaf89686c4d",
+      "range_samples": 30,
+      "range_sha256": "23a104bc8f8f0ae67dc7a771680c2798c8fb3ab9450c90e8a5e3b8709eddd19a",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 30,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 30
+          },
+          "committed": true,
+          "eligible": true,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 109,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": true,
+          "id": "09a4:remove_observed_excess",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 109,
+          "truth_error_cells": 30
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 16,
+          "truth_error_cells": 155
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 110,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 110,
+            "range_mismatches": 30
+          },
+          "before": {
+            "absent_measured_hit_cells": 30,
+            "extra_rays": 109,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 109,
+            "range_mismatches": 30
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 140
+        }
+      ]
+    },
+    "d4159219a90c08b2": {
+      "after_truth_error": 3072,
+      "before_truth_error": 3072,
+      "case": "blind",
+      "clean": false,
+      "committed": false,
+      "design": "solid",
+      "extra_removed": 0,
+      "family": "plate",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "0f748f65f94d01365d6c282372720c67927e84ee0b92603ac352e3deb07ace70",
+      "missing_restored": 0,
+      "output_sha256": "80193a042a62cf2c56dcd0c1487f7cf4a5ee05987438038559a0b4be281f5f43",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3072
+        },
+        {
+          "added_cells": 3072,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 1792,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1280
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 768,
+          "truth_error_cells": 3840
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 2048,
+          "truth_error_cells": 5120
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 3120
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3073
+        }
+      ]
+    },
+    "e1ca490e2a90e7a5": {
+      "after_truth_error": 0,
+      "before_truth_error": 36,
+      "case": "missing-skin-measured",
+      "clean": false,
+      "committed": true,
+      "design": "finger-surface",
+      "extra_removed": 0,
+      "family": "organic",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "9f244d1d788f08e6ceb88923bac68d6c3a5573922ae8a7efa539bdf6729cea92",
+      "missing_restored": 36,
+      "output_sha256": "6cb4cf281f0e7eb247f6fc43e2549886a8a3720c4cff7cef8ca4baa305853509",
+      "range_samples": 36,
+      "range_sha256": "535a29bc6eb7ea9625d5cbaf5331c91096646cc36e1c06381e17c19d09cb1a2f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 36,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 36,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 36
+          },
+          "committed": true,
+          "eligible": true,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 36,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 36
+          },
+          "before": {
+            "absent_measured_hit_cells": 36,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 36
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 4,
+          "truth_error_cells": 40
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 36,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 36
+          },
+          "before": {
+            "absent_measured_hit_cells": 36,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 36
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 37
+        }
+      ]
+    },
+    "e6c7310835537452": {
+      "after_truth_error": 36,
+      "before_truth_error": 36,
+      "case": "missing-skin-unmeasured",
+      "clean": false,
+      "committed": false,
+      "design": "finger-surface",
+      "extra_removed": 0,
+      "family": "organic",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "9f244d1d788f08e6ceb88923bac68d6c3a5573922ae8a7efa539bdf6729cea92",
+      "missing_restored": 0,
+      "output_sha256": "3734394cead8277f2c40fc6c49851353cfde3c984c7107dc9fb0faeaecf59186",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 36
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 4,
+          "truth_error_cells": 40
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 37
+        }
+      ]
+    },
+    "eb1ac134b460c27c": {
+      "after_truth_error": 0,
+      "before_truth_error": 0,
+      "case": "offset-throat",
+      "clean": true,
+      "committed": false,
+      "design": "offset-throat",
+      "extra_removed": 0,
+      "family": "offset",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "e5c787303c053475e4ad52e74df88e658ebe1447578f050617fae4b50f8888ee",
+      "missing_restored": 0,
+      "output_sha256": "d064028042cafb49c10910658ce1cf6ce1caa715f229c7d79142e0f67707c1e7",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 3456,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 3456
+        },
+        {
+          "added_cells": 2592,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 2592
+        },
+        {
+          "added_cells": 864,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_0_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 864
+        },
+        {
+          "added_cells": 1440,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_filled",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1440
+        },
+        {
+          "added_cells": 1056,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_shallow",
+          "mask_compatible": true,
+          "reasons": [
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1056
+        },
+        {
+          "added_cells": 384,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_deep",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "addition_without_measured_hit",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 96,
+          "truth_error_cells": 480
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "09a4:feature_1_through",
+          "mask_compatible": true,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 96,
+          "truth_error_cells": 96
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 48,
+          "truth_error_cells": 48
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1
+        }
+      ]
+    },
+    "eeef8bff744ad87c": {
+      "after_truth_error": 0,
+      "before_truth_error": 0,
+      "case": "intact",
+      "clean": true,
+      "committed": false,
+      "design": "intact",
+      "extra_removed": 0,
+      "family": "hand",
+      "held_out_axis_masks": {
+        "x": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "y": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        },
+        "z": {
+          "after_extra": 0,
+          "after_missing": 0,
+          "before_extra": 0,
+          "before_missing": 0
+        }
+      },
+      "input_sha256": "e6114b40470e54f72563b925264d7e830674ac5b15110037b199648e50e79e92",
+      "missing_restored": 0,
+      "output_sha256": "b65b23b520ad34b65fc34f8d416454da42b1a943e5c0858cfb6c11dd3e09c94f",
+      "range_samples": 0,
+      "range_sha256": "50c16aa27b08ce0de62c2fe93a8060bd7683c66bf6e16638d383c9a0fe91c72f",
+      "rollback_exact": true,
+      "trials": [
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "supported_evidence_patch",
+          "mask_compatible": true,
+          "reasons": [
+            "no_change",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 0
+        },
+        {
+          "added_cells": 0,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 1,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_remove_foreground_ray",
+          "mask_compatible": false,
+          "reasons": [
+            "subtraction_without_observed_empty_evidence",
+            "new_observation_regression",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 4,
+          "truth_error_cells": 4
+        },
+        {
+          "added_cells": 1,
+          "after": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 1,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 1,
+            "range_mismatches": 0
+          },
+          "before": {
+            "absent_measured_hit_cells": 0,
+            "extra_rays": 0,
+            "missing_rays": 0,
+            "occupied_certified_free_cells": 0,
+            "range_mismatches": 0
+          },
+          "committed": false,
+          "eligible": false,
+          "id": "adversarial_add_in_free_space",
+          "mask_compatible": false,
+          "reasons": [
+            "addition_without_measured_hit",
+            "addition_in_certified_empty_space",
+            "new_observation_regression",
+            "new_disconnected_component_or_empty_model",
+            "no_observed_improvement"
+          ],
+          "removed_cells": 0,
+          "truth_error_cells": 1
+        }
+      ]
+    }
+  },
+  "freeze_sha256": "1468fb0bc134e6dd1871b294943e5e81910303417dd5f5b04553537568340080",
+  "hypothesis_freeze_sha256": "c9abc1e79c08996129a25d8f9021b2a61e3bf4b8f099baf86ce218b54ff2312c",
+  "prior_freeze_sha256": "b8a99a23bf8335ea9e5410bd64493b014419143a5db10ae666c997334c6ce160",
+  "seed": 9404,
+  "summary": {
+    "abstained": 16,
+    "accepted_harmed_cells": 0,
+    "adversarial_rejections": 42,
+    "cases": 21,
+    "clean_changed": 0,
+    "clean_controls": 6,
+    "commits": 5,
+    "exact_corrections": 5,
+    "exact_rollbacks": 5,
+    "held_out_mask_regressions": 0,
+    "identical_input_groups": 3,
+    "private_truth_error_after": 21372,
+    "private_truth_error_before": 21750,
+    "range_samples": 96,
+    "removed_cells": 282,
+    "restored_cells": 96,
+    "silhouette_only_mimics_rejected": 2,
+    "unresolved_errors": 10
+  },
+  "version": 1
+}

@@ -1,0 +1,23 @@
+{
+  "archive_regressions_expected": 55,
+  "blocked_module": "test_fixture_score.py: scikit-image unavailable",
+  "blocked_tests": 11,
+  "edit_receipts_equal": true,
+  "fresh_seed_repeats": 2,
+  "hypothesis_receipts_equal": true,
+  "loadable_tests_passed": 114,
+  "new_tests_passed": 14,
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "prior_receipts_equal": true,
+  "private_viewer_equal": true,
+  "python": "3.12.16",
+  "replay_seeds": [
+    901,
+    9404
+  ],
+  "review_test": "Node DOM interaction harness; actual browser layout not verified",
+  "scipy": "1.17.0",
+  "score_equal": true,
+  "seed": 9505
+}

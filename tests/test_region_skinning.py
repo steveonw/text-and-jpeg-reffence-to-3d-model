@@ -1,3 +1,6 @@
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path[:0] = [str(_Path(__file__).resolve().parent), str(_Path(__file__).resolve().parents[1]/'kit')]  # run alone or via discover
 import unittest
 import numpy as np
 from region_skinning import NAMES,PARENTS,RegionConfig,region_weights,distance_weights,deformation_metrics

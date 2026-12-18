@@ -6,6 +6,12 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**Step 10A.0** fixes clean test discovery and single-module imports (442 tests passed). [Renderer maintenance verification](https://github.com/steveonw/cpu3d-phyon/blob/main/docs/MAINTENANCE_10A_0.md). The renderer pin is retained pending the remaining 98 of 290 archived buffer checks.
+ 
+**Step 10A** introduces experimental [controlled skinning and skinned GLB export](docs/round2/STEP_10A.md), including a procedural two-joint hinge fixture. No production model or renderer defaults changed. Next: compare joint-deformation alternatives.
+
+**Step 09A.17** introduces [local mesh refinement and optional image-guided color painting](docs/round2/STEP_09A_17.md), without automatically repairing or inferring geometry.
+
 **Step 09A.2** traces a suspected defect to source pixels and candidate cells. The [bridge](results/round2/09a2/overlay.png) is localized exactly. The [missing thumb](results/round2/09a2/missing.png) has uncertain depth. [Try the offline viewer](results/round2/09a2/inspect.html) · [Guide and tests](docs/round2/STEP_09A_2.md) · [Frozen results](results/round2/09a2/measurements.json)
 
 **Step 09A.1** adds [12 controlled comparisons](docs/round2/STEP_09A_1.md). Three plate designs have identical side views. A 16-pixel bridge closes a finger gap. [Try the fixtures](docs/round2/STEP_09A_1.md#reproduce) · [Measurements](results/round2/09a1/measurements.json) · [CPU3D verification](results/round2/09a1/benchmark.json)
@@ -84,7 +90,7 @@ Download the [offline comparison](results/round2/08g/study.html) and open it in 
 
 **Optional Node comparison.** With Node 18+ installed, run `bash tools/setup.sh --node` once to fetch the pinned JavaScript renderer. Add `--renderer node` to a render command and omit `--buffers`. Both paths use the same output names. The explicit `--renderer python` option still works. Developers can set `CPU3D` for the JavaScript checkout or `CPU3D_PYTHON` for a built renderer source tree. Without an override the kit looks for the installed Python package first, then a sibling `cpu3d-phyon` checkout.
 
-**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Run the 35 offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy and Pillow.
+**Checks.** The [290-view comparison](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/kit) covered Round 1, both Round 2 meshes and the mug. At one and eight Python workers every color, inverse depth and coverage bit matched Node. See the [installation tests and timings](https://github.com/steveonw/cpu3d-phyon/tree/main/tests/install). Run the offline checks with `python -m unittest discover -s tests -v` after installing NumPy, SciPy, Pillow and scikit-image (`python -m pip install numpy scipy pillow scikit-image`).
 
 ## How it works
 

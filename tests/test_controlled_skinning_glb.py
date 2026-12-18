@@ -1,4 +1,7 @@
 """Synthetic-only tests for direct skin GLB append and independent readback."""
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path[:0] = [str(_Path(__file__).resolve().parent), str(_Path(__file__).resolve().parents[1]/'kit')]  # run alone or via discover
 import copy
 import json
 from pathlib import Path

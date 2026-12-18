@@ -1,4 +1,7 @@
 """09A.16 safety and integration tests; these use only synthetic public fixtures."""
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path[:0] = [str(_Path(__file__).resolve().parent), str(_Path(__file__).resolve().parents[1]/'kit')]  # run alone or via discover
 import copy
 import hashlib
 from pathlib import Path

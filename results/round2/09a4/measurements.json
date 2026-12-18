@@ -1,0 +1,1841 @@
+{
+  "cases": {
+    "0017fce4ce86fd87": {
+      "action": "request_discriminating_source_view",
+      "candidate": "offset-open",
+      "clean": true,
+      "design": "offset-open",
+      "exact_truth_variant_indices_evaluator_only": [
+        0
+      ],
+      "family": "offset",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_1_filled",
+        "feature_1_shallow",
+        "feature_1_deep"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "initial_variant_count": 7,
+      "input_sha256": "ac914f8b22aa6f5bdcb6575b6b1d81c50ef48942911306a67586fe954792e8c4",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 6,
+          "mask_survivor_indices": [
+            0
+          ],
+          "outcome": "one_mask_compatible_not_certified",
+          "paired_controlled_relief_survivor_indices": [
+            0
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            0
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "1001bbd1144ccb79f2a729523c3c97087a2e999c5812e11ccae258d38653b540",
+      "prior_output_sha256": "069cdedf27c98aa09f539ee9074d982f7446ad7d7d46b49171182cdcabcc17d2",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 21,
+            "z-": 15
+          },
+          "controlled_relief_separated_pairs": 21,
+          "distinct_combined_signatures": 7,
+          "distinct_mask_signatures": 3,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 2496,
+          "mask_separated_pairs": 15,
+          "pairs": 21,
+          "variant_count": 7
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 7,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 21,
+          "variant_count": 7
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 6,
+        "mask_survivor_indices": [
+          0
+        ],
+        "outcome": "one_mask_compatible_not_certified",
+        "paired_controlled_relief_survivor_indices": [
+          0
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          0
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "21e4835af17a274c": {
+      "action": "request_discriminating_source_view",
+      "candidate": "through",
+      "clean": false,
+      "design": "solid",
+      "exact_truth_variant_indices_evaluator_only": [
+        1
+      ],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "initial_variant_count": 4,
+      "input_sha256": "ea52501a8ae70ca9fd35fe5049132e767c91735b17afcb4c2998fa75c4ec7793",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 1,
+          "mask_survivor_indices": [
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            1
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            1
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "71029bf077c9a04edab1afba7477a0a5c13214a774d10535ba46f110893d47af",
+      "prior_output_sha256": "d0779e70d864c2206ea015f3f044f94ccbef328735aca1435360afeaf13535c2",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 6,
+            "z-": 3
+          },
+          "controlled_relief_separated_pairs": 6,
+          "distinct_combined_signatures": 4,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 768,
+          "mask_separated_pairs": 3,
+          "pairs": 6,
+          "variant_count": 4
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 6,
+          "variant_count": 4
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 1,
+        "mask_survivor_indices": [
+          1,
+          2,
+          3
+        ],
+        "outcome": "multiple_mask_compatible",
+        "paired_controlled_relief_survivor_indices": [
+          1
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          1
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "445e6f297332e3f9": {
+      "action": "observed_contradiction_no_edit",
+      "candidate": "bridge",
+      "clean": false,
+      "design": "intact",
+      "exact_truth_variant_indices_evaluator_only": [
+        1
+      ],
+      "family": "hand",
+      "hypothesis_ids": [
+        "no_change",
+        "remove_observed_excess"
+      ],
+      "initial_compatible_indices": [
+        1
+      ],
+      "initial_variant_count": 2,
+      "input_sha256": "69906473b096f8d47aea0e89dcf454efa6afccc4cdfb12a69b54f3e55f275b07",
+      "no_change_mask_compatible": false,
+      "other_source_evaluations": {},
+      "output_sha256": "6df70a5d706385e76e7223274b6d1f7bfcdb0f2ec385a8be2da060cf29ee8945",
+      "prior_output_sha256": "41bb244ef1181dc691a40d6421c713a08ac4158f7331c788be6330cdbfa7f973",
+      "ranking": [],
+      "recommendation": null,
+      "selected_source_evaluation": null,
+      "source_status": "silhouette_disagreement"
+    },
+    "669a6e424d3b1bdf": {
+      "action": "request_discriminating_source_view",
+      "candidate": "solid",
+      "clean": false,
+      "design": "through",
+      "exact_truth_variant_indices_evaluator_only": [],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_0_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "initial_variant_count": 4,
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 4,
+          "mask_survivor_indices": [],
+          "outcome": "outside_proposed_set",
+          "paired_controlled_relief_survivor_indices": [],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "02b7b6a751049d14528fc56ebceb44fd11001dd5c5a360a5c9cff988f6eb530c",
+      "prior_output_sha256": "735afd61cf660bd0bf3887d6757f91f5ec7a61dfc886054986a53ef2c8116949",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 6,
+            "z-": 3
+          },
+          "controlled_relief_separated_pairs": 6,
+          "distinct_combined_signatures": 4,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 468,
+          "mask_separated_pairs": 3,
+          "pairs": 6,
+          "variant_count": 4
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 6,
+          "variant_count": 4
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 4,
+        "mask_survivor_indices": [],
+        "outcome": "outside_proposed_set",
+        "paired_controlled_relief_survivor_indices": [],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "6d392fb76c02a54f": {
+      "action": "request_discriminating_source_view",
+      "candidate": "missing-thumb",
+      "clean": false,
+      "design": "intact",
+      "exact_truth_variant_indices_evaluator_only": [],
+      "family": "hand",
+      "hypothesis_ids": [
+        "no_change",
+        "near_low_depth",
+        "near_high_depth"
+      ],
+      "initial_compatible_indices": [
+        1,
+        2
+      ],
+      "initial_variant_count": 3,
+      "input_sha256": "bf679b56e072f940e821dad71151b7d0c464864da32d6bfe8c8c835dadddbe83",
+      "no_change_mask_compatible": false,
+      "other_source_evaluations": {
+        "x": {
+          "axis": "x",
+          "mask_rejected": 2,
+          "mask_survivor_indices": [],
+          "outcome": "outside_proposed_set",
+          "paired_controlled_relief_survivor_indices": [],
+          "primary_camera": "x+",
+          "primary_controlled_relief_survivor_indices": [],
+          "source_group_evaluator_only": "independent"
+        },
+        "y": {
+          "axis": "y",
+          "mask_rejected": 2,
+          "mask_survivor_indices": [],
+          "outcome": "outside_proposed_set",
+          "paired_controlled_relief_survivor_indices": [],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [],
+          "source_group_evaluator_only": "sealed"
+        }
+      },
+      "output_sha256": "964b5566927b2bb9231e662573cf57ee37403c7c57b02d94e675c476753c10d1",
+      "prior_output_sha256": "5e71158f93f3bbb778e9a66821662195774eff437ec0cc0c3cd8830e666e095e",
+      "ranking": [
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 1,
+            "y-": 1
+          },
+          "controlled_relief_separated_pairs": 1,
+          "distinct_combined_signatures": 2,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 1,
+          "mask_differing_pixels_sum": 22,
+          "mask_separated_pairs": 1,
+          "pairs": 1,
+          "variant_count": 2
+        },
+        {
+          "axis": "x",
+          "cameras": [
+            "x+",
+            "x-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "x+": 1,
+            "x-": 1
+          },
+          "controlled_relief_separated_pairs": 1,
+          "distinct_combined_signatures": 2,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 1,
+          "mask_differing_pixels_sum": 6,
+          "mask_separated_pairs": 1,
+          "pairs": 1,
+          "variant_count": 2
+        }
+      ],
+      "recommendation": {
+        "axis": "y",
+        "optional_opposite": "y-",
+        "primary_camera": "y+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "y",
+        "mask_rejected": 2,
+        "mask_survivor_indices": [],
+        "outcome": "outside_proposed_set",
+        "paired_controlled_relief_survivor_indices": [],
+        "primary_camera": "y+",
+        "primary_controlled_relief_survivor_indices": [],
+        "source_group_evaluator_only": "sealed"
+      },
+      "source_status": "silhouette_disagreement"
+    },
+    "6f0fcda18fbd6080": {
+      "action": "request_discriminating_source_view",
+      "candidate": "through",
+      "clean": false,
+      "design": "blind",
+      "exact_truth_variant_indices_evaluator_only": [],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "initial_variant_count": 4,
+      "input_sha256": "ea52501a8ae70ca9fd35fe5049132e767c91735b17afcb4c2998fa75c4ec7793",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 1,
+          "mask_survivor_indices": [
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "71029bf077c9a04edab1afba7477a0a5c13214a774d10535ba46f110893d47af",
+      "prior_output_sha256": "d0779e70d864c2206ea015f3f044f94ccbef328735aca1435360afeaf13535c2",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 6,
+            "z-": 3
+          },
+          "controlled_relief_separated_pairs": 6,
+          "distinct_combined_signatures": 4,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 768,
+          "mask_separated_pairs": 3,
+          "pairs": 6,
+          "variant_count": 4
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 6,
+          "variant_count": 4
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 1,
+        "mask_survivor_indices": [
+          1,
+          2,
+          3
+        ],
+        "outcome": "multiple_mask_compatible",
+        "paired_controlled_relief_survivor_indices": [],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "70641629f6f2253c": {
+      "action": "request_discriminating_source_view",
+      "candidate": "offset-thin-web",
+      "clean": false,
+      "design": "offset-open",
+      "exact_truth_variant_indices_evaluator_only": [
+        7
+      ],
+      "family": "offset",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_1_filled",
+        "feature_1_shallow",
+        "feature_1_deep",
+        "feature_1_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "initial_variant_count": 8,
+      "input_sha256": "822fbe33d2a399614b3dc4760e6263145d522b91253e8a0600b8d4a357e5e673",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 7,
+          "mask_survivor_indices": [
+            7
+          ],
+          "outcome": "one_mask_compatible_not_certified",
+          "paired_controlled_relief_survivor_indices": [
+            7
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            7
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "c1f147a2faeeb840bca046af3c2d55ce8e069284ad55afff3f21ef5df2fca710",
+      "prior_output_sha256": "e090bfc3fa5539803f6fa56f5a16c2b94fb53e9e0b0e493216660c67a220c37c",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 28,
+            "z-": 22
+          },
+          "controlled_relief_separated_pairs": 28,
+          "distinct_combined_signatures": 8,
+          "distinct_mask_signatures": 3,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 2608,
+          "mask_separated_pairs": 19,
+          "pairs": 28,
+          "variant_count": 8
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 8,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 28,
+          "variant_count": 8
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 7,
+        "mask_survivor_indices": [
+          7
+        ],
+        "outcome": "one_mask_compatible_not_certified",
+        "paired_controlled_relief_survivor_indices": [
+          7
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          7
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "77c5fe96c18a45fc": {
+      "action": "request_discriminating_source_view",
+      "candidate": "solid",
+      "clean": true,
+      "design": "solid",
+      "exact_truth_variant_indices_evaluator_only": [
+        0
+      ],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_0_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "initial_variant_count": 4,
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 1,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            0
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "02b7b6a751049d14528fc56ebceb44fd11001dd5c5a360a5c9cff988f6eb530c",
+      "prior_output_sha256": "735afd61cf660bd0bf3887d6757f91f5ec7a61dfc886054986a53ef2c8116949",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 6,
+            "z-": 3
+          },
+          "controlled_relief_separated_pairs": 6,
+          "distinct_combined_signatures": 4,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 468,
+          "mask_separated_pairs": 3,
+          "pairs": 6,
+          "variant_count": 4
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 6,
+          "variant_count": 4
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 1,
+        "mask_survivor_indices": [
+          0,
+          1,
+          2
+        ],
+        "outcome": "multiple_mask_compatible",
+        "paired_controlled_relief_survivor_indices": [
+          0
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          0
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "7aa4af579159c258": {
+      "action": "request_discriminating_source_view",
+      "candidate": "blind",
+      "clean": true,
+      "design": "blind",
+      "exact_truth_variant_indices_evaluator_only": [
+        0
+      ],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_0_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "initial_variant_count": 5,
+      "input_sha256": "0f748f65f94d01365d6c282372720c67927e84ee0b92603ac352e3deb07ace70",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 1,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            0
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "14409ecb0a03c96df2abac0be339424a921207ec405a8beaf871503f81538a50",
+      "prior_output_sha256": "7bf50f9f07610dde8918a88a83cfd4a93d9d071745e6ffc9a020f3e25218bad3",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 10,
+            "z-": 4
+          },
+          "controlled_relief_separated_pairs": 10,
+          "distinct_combined_signatures": 5,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 1024,
+          "mask_separated_pairs": 4,
+          "pairs": 10,
+          "variant_count": 5
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 5,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 10,
+          "variant_count": 5
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 1,
+        "mask_survivor_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "outcome": "multiple_mask_compatible",
+        "paired_controlled_relief_survivor_indices": [
+          0
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          0
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "a02831901260f1c2": {
+      "action": "request_discriminating_source_view",
+      "candidate": "solid",
+      "clean": false,
+      "design": "blind",
+      "exact_truth_variant_indices_evaluator_only": [],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_0_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "initial_variant_count": 4,
+      "input_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 1,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "02b7b6a751049d14528fc56ebceb44fd11001dd5c5a360a5c9cff988f6eb530c",
+      "prior_output_sha256": "735afd61cf660bd0bf3887d6757f91f5ec7a61dfc886054986a53ef2c8116949",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 6,
+            "z-": 3
+          },
+          "controlled_relief_separated_pairs": 6,
+          "distinct_combined_signatures": 4,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 468,
+          "mask_separated_pairs": 3,
+          "pairs": 6,
+          "variant_count": 4
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 6,
+          "variant_count": 4
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 1,
+        "mask_survivor_indices": [
+          0,
+          1,
+          2
+        ],
+        "outcome": "multiple_mask_compatible",
+        "paired_controlled_relief_survivor_indices": [],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "ab72989b52febf87": {
+      "action": "request_discriminating_source_view",
+      "candidate": "through",
+      "clean": true,
+      "design": "through",
+      "exact_truth_variant_indices_evaluator_only": [
+        0
+      ],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "initial_variant_count": 4,
+      "input_sha256": "ea52501a8ae70ca9fd35fe5049132e767c91735b17afcb4c2998fa75c4ec7793",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 3,
+          "mask_survivor_indices": [
+            0
+          ],
+          "outcome": "one_mask_compatible_not_certified",
+          "paired_controlled_relief_survivor_indices": [
+            0
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            0
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "71029bf077c9a04edab1afba7477a0a5c13214a774d10535ba46f110893d47af",
+      "prior_output_sha256": "d0779e70d864c2206ea015f3f044f94ccbef328735aca1435360afeaf13535c2",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 6,
+            "z-": 3
+          },
+          "controlled_relief_separated_pairs": 6,
+          "distinct_combined_signatures": 4,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 768,
+          "mask_separated_pairs": 3,
+          "pairs": 6,
+          "variant_count": 4
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 6,
+          "variant_count": 4
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 3,
+        "mask_survivor_indices": [
+          0
+        ],
+        "outcome": "one_mask_compatible_not_certified",
+        "paired_controlled_relief_survivor_indices": [
+          0
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          0
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "b11e202dccd9bdfd": {
+      "action": "request_discriminating_source_view",
+      "candidate": "blind",
+      "clean": false,
+      "design": "through",
+      "exact_truth_variant_indices_evaluator_only": [
+        4
+      ],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_0_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "initial_variant_count": 5,
+      "input_sha256": "0f748f65f94d01365d6c282372720c67927e84ee0b92603ac352e3deb07ace70",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 4,
+          "mask_survivor_indices": [
+            4
+          ],
+          "outcome": "one_mask_compatible_not_certified",
+          "paired_controlled_relief_survivor_indices": [
+            4
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            4
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "14409ecb0a03c96df2abac0be339424a921207ec405a8beaf871503f81538a50",
+      "prior_output_sha256": "7bf50f9f07610dde8918a88a83cfd4a93d9d071745e6ffc9a020f3e25218bad3",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 10,
+            "z-": 4
+          },
+          "controlled_relief_separated_pairs": 10,
+          "distinct_combined_signatures": 5,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 1024,
+          "mask_separated_pairs": 4,
+          "pairs": 10,
+          "variant_count": 5
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 5,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 10,
+          "variant_count": 5
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 4,
+        "mask_survivor_indices": [
+          4
+        ],
+        "outcome": "one_mask_compatible_not_certified",
+        "paired_controlled_relief_survivor_indices": [
+          4
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          4
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "d4159219a90c08b2": {
+      "action": "request_discriminating_source_view",
+      "candidate": "blind",
+      "clean": false,
+      "design": "solid",
+      "exact_truth_variant_indices_evaluator_only": [
+        1
+      ],
+      "family": "plate",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_0_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "initial_variant_count": 5,
+      "input_sha256": "0f748f65f94d01365d6c282372720c67927e84ee0b92603ac352e3deb07ace70",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 1,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            1
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            1
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "14409ecb0a03c96df2abac0be339424a921207ec405a8beaf871503f81538a50",
+      "prior_output_sha256": "7bf50f9f07610dde8918a88a83cfd4a93d9d071745e6ffc9a020f3e25218bad3",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 10,
+            "z-": 4
+          },
+          "controlled_relief_separated_pairs": 10,
+          "distinct_combined_signatures": 5,
+          "distinct_mask_signatures": 2,
+          "largest_mask_group": 4,
+          "mask_differing_pixels_sum": 1024,
+          "mask_separated_pairs": 4,
+          "pairs": 10,
+          "variant_count": 5
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 5,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 10,
+          "variant_count": 5
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 1,
+        "mask_survivor_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "outcome": "multiple_mask_compatible",
+        "paired_controlled_relief_survivor_indices": [
+          1
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          1
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "eb1ac134b460c27c": {
+      "action": "request_discriminating_source_view",
+      "candidate": "offset-throat",
+      "clean": true,
+      "design": "offset-throat",
+      "exact_truth_variant_indices_evaluator_only": [
+        0
+      ],
+      "family": "offset",
+      "hypothesis_ids": [
+        "no_change",
+        "feature_0_filled",
+        "feature_0_shallow",
+        "feature_0_deep",
+        "feature_1_filled",
+        "feature_1_shallow",
+        "feature_1_deep",
+        "feature_1_through"
+      ],
+      "initial_compatible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "initial_variant_count": 8,
+      "input_sha256": "e5c787303c053475e4ad52e74df88e658ebe1447578f050617fae4b50f8888ee",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {
+        "y": {
+          "axis": "y",
+          "mask_rejected": 0,
+          "mask_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "outcome": "multiple_mask_compatible",
+          "paired_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "primary_camera": "y+",
+          "primary_controlled_relief_survivor_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_group_evaluator_only": "sealed"
+        },
+        "z": {
+          "axis": "z",
+          "mask_rejected": 7,
+          "mask_survivor_indices": [
+            0
+          ],
+          "outcome": "one_mask_compatible_not_certified",
+          "paired_controlled_relief_survivor_indices": [
+            0
+          ],
+          "primary_camera": "z+",
+          "primary_controlled_relief_survivor_indices": [
+            0
+          ],
+          "source_group_evaluator_only": "independent"
+        }
+      },
+      "output_sha256": "fe891346c47a7e8521e25324f23a1326caec23906315f68fcaf1dfb2f3cee5c3",
+      "prior_output_sha256": "2fe8c0f2cd1d8673c5ad4d94716334a534bd5cf35bc66cb4fda269353f0d69e0",
+      "ranking": [
+        {
+          "axis": "z",
+          "cameras": [
+            "z+",
+            "z-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "z+": 28,
+            "z-": 22
+          },
+          "controlled_relief_separated_pairs": 28,
+          "distinct_combined_signatures": 8,
+          "distinct_mask_signatures": 4,
+          "largest_mask_group": 3,
+          "mask_differing_pixels_sum": 2736,
+          "mask_separated_pairs": 22,
+          "pairs": 28,
+          "variant_count": 8
+        },
+        {
+          "axis": "y",
+          "cameras": [
+            "y+",
+            "y-"
+          ],
+          "controlled_relief_pairs_by_camera": {
+            "y+": 0,
+            "y-": 0
+          },
+          "controlled_relief_separated_pairs": 0,
+          "distinct_combined_signatures": 1,
+          "distinct_mask_signatures": 1,
+          "largest_mask_group": 8,
+          "mask_differing_pixels_sum": 0,
+          "mask_separated_pairs": 0,
+          "pairs": 28,
+          "variant_count": 8
+        }
+      ],
+      "recommendation": {
+        "axis": "z",
+        "optional_opposite": "z-",
+        "primary_camera": "z+",
+        "rationale": "mask_disagreement_between_compatible_counterfactuals"
+      },
+      "selected_source_evaluation": {
+        "axis": "z",
+        "mask_rejected": 7,
+        "mask_survivor_indices": [
+          0
+        ],
+        "outcome": "one_mask_compatible_not_certified",
+        "paired_controlled_relief_survivor_indices": [
+          0
+        ],
+        "primary_camera": "z+",
+        "primary_controlled_relief_survivor_indices": [
+          0
+        ],
+        "source_group_evaluator_only": "independent"
+      },
+      "source_status": "compatible_unresolved"
+    },
+    "eeef8bff744ad87c": {
+      "action": "no_demonstrated_defect_abstain",
+      "candidate": "intact",
+      "clean": true,
+      "design": "intact",
+      "exact_truth_variant_indices_evaluator_only": [
+        0
+      ],
+      "family": "hand",
+      "hypothesis_ids": [
+        "no_change"
+      ],
+      "initial_compatible_indices": [
+        0
+      ],
+      "initial_variant_count": 1,
+      "input_sha256": "e6114b40470e54f72563b925264d7e830674ac5b15110037b199648e50e79e92",
+      "no_change_mask_compatible": true,
+      "other_source_evaluations": {},
+      "output_sha256": "668f87d6d9de81972b19db2e74ecd07965a9e541178f44a1b44e4d10968f4263",
+      "prior_output_sha256": "1daf178d35c812d1077fc3fd4d62bf469fa6a0a03b1a6ac7b455d89080d20fa2",
+      "ranking": [],
+      "recommendation": null,
+      "selected_source_evaluation": null,
+      "source_status": "compatible_unresolved"
+    }
+  },
+  "freeze_sha256": "e536da0a625dfd2ed715985059b24d2d7be76f4e72fea8eed540f67b3a3d2fbc",
+  "prior_freeze_sha256": "3a7eab1219e72ba26c1979da2f724daefb2b03f858e300bc3024d47e61bf0873",
+  "seed": 9404,
+  "summary": {
+    "camera_requests": 13,
+    "cases": 15,
+    "edit_authorizations": 0,
+    "exact_truth_variant_present": 11,
+    "identical_groups": 3,
+    "initial_hypotheses": 68,
+    "no_change_compatible": 13,
+    "requests_with_mask_discrimination": 13,
+    "selected_axis_counts": {
+      "x": 0,
+      "y": 1,
+      "z": 12
+    },
+    "selected_view_multiple_mask_compatible": 6,
+    "selected_view_one_mask_compatible": 5,
+    "selected_view_outside_proposed_set": 2,
+    "selected_view_reduced_mask_set": 13
+  },
+  "version": 1
+}

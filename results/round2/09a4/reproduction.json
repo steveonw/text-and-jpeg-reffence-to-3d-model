@@ -1,0 +1,24 @@
+{
+  "available_tests_passed": 100,
+  "blocked_module": "test_fixture_score.py (scikit-image absent, package fetch blocked)",
+  "blocked_tests": 11,
+  "fresh_receipts_equal": true,
+  "fresh_score_equal": true,
+  "fresh_seed_repeats": 2,
+  "new_tests_passed": 9,
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "prior_receipts_equal": true,
+  "prior_renderer_ci_all_success": true,
+  "prior_renderer_ci_run": 50203547814,
+  "python": "3.12.16",
+  "review_test": "Node DOM harness, no real-browser layout test available",
+  "scipy": "1.17.0",
+  "seeds": [
+    901,
+    9303,
+    9404
+  ],
+  "viewer_equal": true
+}

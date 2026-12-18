@@ -1,0 +1,14 @@
+{
+  "actual_agent_inference_runs": 1,
+  "actual_case_level_source_requests": {
+    "agent": 13,
+    "deterministic": 7
+  },
+  "exact_model_token_compute_telemetry": "unavailable",
+  "historical_tests_blocked_missing_scikit_image": 11,
+  "isolation": "no conversation history; cooperative shared workspace, not OS isolation",
+  "loadable_kit_tests_passed": 123,
+  "new_tests_passed": 9,
+  "recorded_choices_replay": "both frozen receipts and numeric score matched byte for byte",
+  "reviewer": "Node DOM harness, all 18 cases and source reveal switch; not real browser layout"
+}

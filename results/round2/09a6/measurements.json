@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "agent": {
+      "abstentions": 10,
+      "cases": 18,
+      "clean_changed": 0,
+      "clean_controls": 3,
+      "commits": 8,
+      "correct_cells_harmed": 0,
+      "correct_retains_without_eligible_edit": 10,
+      "exact_corrections": 5,
+      "heldout_mask_regressions": 0,
+      "improved_cases": 8,
+      "mask_requests": 10,
+      "proposed_correct_cells_harmed": 0,
+      "range_requests": 3,
+      "rejections": 0,
+      "rollback_exact": 8,
+      "source_requests": 13,
+      "true_error_after": 1457,
+      "true_error_before": 3029,
+      "true_error_improvement": 1572,
+      "unique_edit_decisions": 16,
+      "unique_initial_decisions": 14
+    },
+    "deterministic": {
+      "abstentions": 12,
+      "cases": 18,
+      "clean_changed": 0,
+      "clean_controls": 3,
+      "commits": 6,
+      "correct_cells_harmed": 0,
+      "correct_retains_without_eligible_edit": 12,
+      "exact_corrections": 4,
+      "heldout_mask_regressions": 0,
+      "improved_cases": 6,
+      "mask_requests": 6,
+      "proposed_correct_cells_harmed": 0,
+      "range_requests": 1,
+      "rejections": 0,
+      "rollback_exact": 6,
+      "source_requests": 7,
+      "true_error_after": 1553,
+      "true_error_before": 3029,
+      "true_error_improvement": 1476,
+      "unique_edit_decisions": 15,
+      "unique_initial_decisions": 14
+    },
+    "paired": {
+      "agent_losses": 0,
+      "agent_wins": 2,
+      "ties": 16
+    }
+  },
+  "version": 1
+}

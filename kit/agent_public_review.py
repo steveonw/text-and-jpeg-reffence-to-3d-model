@@ -1,0 +1,12 @@
+"""Count-only paired-policy report; no source pixels or hidden geometry."""
+import argparse,json,html
+from pathlib import Path
+
+def build(score,out):
+    r=json.loads(Path(score).read_bytes());s=r['summary'];p=s['paired']
+    keys=['source_requests','mask_requests','range_requests','commits','exact_corrections','improved_cases','true_error_improvement','true_error_after','correct_cells_harmed','clean_changed','rejections','abstentions','correct_retains_without_eligible_edit','rollback_exact','heldout_mask_regressions']
+    rows=''.join(f'<tr><td>{html.escape(k.replace("_"," "))}</td><td>{s["deterministic"][k]}</td><td>{s["agent"][k]}</td></tr>' for k in keys)
+    Path(out).write_text('''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>09A.6 paired comparison</title><style>body{max-width:970px;margin:auto;padding:24px 16px;color:#17384b;font:16px/1.5 system-ui;background:#f6f9f9}h1{font-size:32px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}.stat{background:#e5f0ef;border-radius:8px;padding:12px}.stat strong{font-size:28px;display:block}table{border-collapse:collapse;width:100%;background:white}th,td{text-align:left;padding:10px;border-bottom:1px solid #c5d6d9;font-size:14px}th{background:#17384b;color:white}.sc{overflow:auto}small{color:#586f78}</style><h1>09A.6 · Agent versus deterministic policy</h1><p>Paired pilot with a single cooperative AI, equal observation/action counts permitted, common verifier. Actual source grids and pixels are not embedded.</p><div class="grid">'''+''.join(f'<div class="stat"><strong>{p[k]}</strong>{k.replace("_"," ")}</div>' for k in ('agent_wins','ties','agent_losses'))+'''</div><h2>Paired outcomes</h2><div class="sc"><table><thead><tr><th>Metric</th><th>Deterministic</th><th>Agent-guided</th></tr></thead><tbody>'''+rows+'''</tbody></table></div><p>Matched-observation replay produced identical final grids in all 18 cases. Case-level records remain private.</p><p><small>Win/loss from independently scored final true occupancy error, not appearance. One model and limited synthetic fixtures; cooperative separation, not an OS sandbox. Exact range is synthetic, and token/compute budgets are not equal merely because action limits are.</small></p></html>''')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('score');p.add_argument('out');a=p.parse_args();build(a.score,a.out)

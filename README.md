@@ -6,7 +6,7 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
-**Step 10A.0** fixes clean test discovery and single-module imports (442 tests passed). [Renderer maintenance verification](https://github.com/steveonw/cpu3d-phyon/blob/main/docs/MAINTENANCE_10A_0.md). The renderer pin is retained pending the remaining 98 of 290 archived buffer checks.
+**Step 10A.0** fixes clean test discovery and single-module imports (442 tests passed). [Renderer maintenance verification](https://github.com/steveonw/cpu3d-phyon/blob/main/docs/MAINTENANCE_10A_0.md). [Hosted compatibility gate](https://github.com/steveonw/text-and-jpeg-reffence-to-3d-model/actions/runs/50250400664): all 290 archived views match their frozen RGB/depth hashes, masks and coverage at one and eight workers, and the exact candidate archive installs successfully. `requirements-render.txt` now pins renderer `8f327ec`.
  
 **Step 10A** introduces experimental [controlled skinning and skinned GLB export](docs/round2/STEP_10A.md), including a procedural two-joint hinge fixture. No production model or renderer defaults changed. Next: compare joint-deformation alternatives.
 

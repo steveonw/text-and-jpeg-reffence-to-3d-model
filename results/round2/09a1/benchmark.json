@@ -1,0 +1,92 @@
+{
+  "backends": [
+    "numpy",
+    "native"
+  ],
+  "depth_tolerance": 1e-06,
+  "depths_per_backend": 39980,
+  "models": {
+    "blind": {
+      "depth_samples": 8336,
+      "edge_incidence": 2,
+      "triangles": 18336,
+      "vertices": 9170,
+      "views": 6
+    },
+    "bridge": {
+      "depth_samples": 5284,
+      "edge_incidence": 2,
+      "triangles": 12024,
+      "vertices": 6012,
+      "views": 6
+    },
+    "intact": {
+      "depth_samples": 5252,
+      "edge_incidence": 2,
+      "triangles": 11960,
+      "vertices": 5982,
+      "views": 6
+    },
+    "missing-thumb": {
+      "depth_samples": 4852,
+      "edge_incidence": 2,
+      "triangles": 11000,
+      "vertices": 5502,
+      "views": 6
+    },
+    "solid": {
+      "depth_samples": 8336,
+      "edge_incidence": 2,
+      "triangles": 16672,
+      "vertices": 8338,
+      "views": 6
+    },
+    "through": {
+      "depth_samples": 7920,
+      "edge_incidence": 2,
+      "triangles": 18400,
+      "vertices": 9200,
+      "views": 6
+    }
+  },
+  "pixels_per_backend": 147456,
+  "seed": 901,
+  "summary": {
+    "cases": 12,
+    "compatible_defects": 6,
+    "controls": 4,
+    "indistinguishable_groups": 3,
+    "visible_disagreements": 2
+  },
+  "timings_ms": [
+    {
+      "build": 151.9,
+      "evaluate": 474.37,
+      "native": 405.86,
+      "numpy": 609.26
+    },
+    {
+      "build": 110.48,
+      "evaluate": 411.66,
+      "native": 413.7,
+      "numpy": 609.98
+    },
+    {
+      "build": 129.29,
+      "evaluate": 423.84,
+      "native": 389.23,
+      "numpy": 618.03
+    }
+  ],
+  "tree": {
+    "files": 218,
+    "sha256": "447005778483ca64eff23ed6ead27e0c9f03a338560fb7e1cc7850b01658ba3f"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "skimage": "0.25.2"
+  }
+}

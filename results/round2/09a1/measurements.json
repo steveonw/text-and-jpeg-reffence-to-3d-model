@@ -1,0 +1,1238 @@
+{
+  "ambiguous": [
+    {
+      "cases": [
+        "1e8f69cc0ca056e5",
+        "5941afda4a6e20fe",
+        "fe0df5200e61be18"
+      ],
+      "comparisons": [
+        {
+          "clay": 256,
+          "designs": [
+            "solid",
+            "through"
+          ],
+          "mask": 208
+        },
+        {
+          "clay": 256,
+          "designs": [
+            "blind",
+            "through"
+          ],
+          "mask": 208
+        },
+        {
+          "clay": 92,
+          "designs": [
+            "blind",
+            "solid"
+          ],
+          "mask": 0
+        }
+      ],
+      "independent_view": "z+"
+    },
+    {
+      "cases": [
+        "95370696db4ebc8c",
+        "b348c7ef0abb481a",
+        "d81b1609a3594323"
+      ],
+      "comparisons": [
+        {
+          "clay": 256,
+          "designs": [
+            "solid",
+            "through"
+          ],
+          "mask": 208
+        },
+        {
+          "clay": 256,
+          "designs": [
+            "blind",
+            "through"
+          ],
+          "mask": 208
+        },
+        {
+          "clay": 92,
+          "designs": [
+            "blind",
+            "solid"
+          ],
+          "mask": 0
+        }
+      ],
+      "independent_view": "z+"
+    },
+    {
+      "cases": [
+        "b03af84e55feed7a",
+        "bf54ea2b9b8a6fe5",
+        "e135175a95c4765e"
+      ],
+      "comparisons": [
+        {
+          "clay": 256,
+          "designs": [
+            "blind",
+            "through"
+          ],
+          "mask": 208
+        },
+        {
+          "clay": 92,
+          "designs": [
+            "blind",
+            "solid"
+          ],
+          "mask": 0
+        },
+        {
+          "clay": 256,
+          "designs": [
+            "solid",
+            "through"
+          ],
+          "mask": 208
+        }
+      ],
+      "independent_view": "z+"
+    }
+  ],
+  "cases": {
+    "1e8f69cc0ca056e5": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "blind",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 42256,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": false,
+      "design": "through",
+      "extra_cells": 1456,
+      "family": "plate",
+      "missing_cells": 0,
+      "observed": "compatible",
+      "packet_sha256": "b98e995f9b4f9cddcbba73986f1b6372d73450293edda031b36d571782c4c35b",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 40800,
+        "clearance": 12,
+        "components": 1,
+        "euler": 0,
+        "tunnels": 1
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 208,
+            "mask": 208,
+            "missing": 0,
+            "shared": 2040,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 208,
+            "mask": 208,
+            "missing": 0,
+            "shared": 2040,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "2db51e23c4df1d24": {
+      "axes": {
+        "independent": "x",
+        "inspect": "z",
+        "sealed": "y"
+      },
+      "candidate": "missing-thumb",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 12708,
+        "clearance": 4,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": false,
+      "design": "intact",
+      "extra_cells": 0,
+      "family": "hand",
+      "missing_cells": 762,
+      "observed": "disagreement",
+      "packet_sha256": "bf679b56e072f940e821dad71151b7d0c464864da32d6bfe8c8c835dadddbe83",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 13470,
+        "clearance": 4,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "x+": {
+            "clay": 4,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 2,
+            "missing": 2,
+            "shared": 524,
+            "union": 526
+          },
+          "x-": {
+            "clay": 162,
+            "depth_changed": 124,
+            "excess": 0,
+            "mask": 2,
+            "missing": 2,
+            "shared": 524,
+            "union": 526
+          }
+        },
+        "inspect": {
+          "z+": {
+            "clay": 134,
+            "depth_changed": 8,
+            "excess": 0,
+            "mask": 114,
+            "missing": 114,
+            "shared": 1478,
+            "union": 1592
+          },
+          "z-": {
+            "clay": 134,
+            "depth_changed": 8,
+            "excess": 0,
+            "mask": 114,
+            "missing": 114,
+            "shared": 1478,
+            "union": 1592
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 92,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 84,
+            "missing": 84,
+            "shared": 424,
+            "union": 508
+          },
+          "y-": {
+            "clay": 92,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 84,
+            "missing": 84,
+            "shared": 424,
+            "union": 508
+          }
+        }
+      }
+    },
+    "5941afda4a6e20fe": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "blind",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 42256,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": false,
+      "design": "solid",
+      "extra_cells": 0,
+      "family": "plate",
+      "missing_cells": 2704,
+      "observed": "compatible",
+      "packet_sha256": "b98e995f9b4f9cddcbba73986f1b6372d73450293edda031b36d571782c4c35b",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 44960,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 92,
+            "depth_changed": 208,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "908ad3cc5675bd59": {
+      "axes": {
+        "independent": "x",
+        "inspect": "z",
+        "sealed": "y"
+      },
+      "candidate": "bridge",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 13534,
+        "clearance": 0,
+        "components": 1,
+        "euler": 0,
+        "tunnels": 1
+      },
+      "clean": false,
+      "design": "intact",
+      "extra_cells": 64,
+      "family": "hand",
+      "missing_cells": 0,
+      "observed": "disagreement",
+      "packet_sha256": "27b71ba61be38483bd005ff04d94d95d8d062b0780dd748d7f25da98306fe095",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 13470,
+        "clearance": 4,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 526,
+            "union": 526
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 526,
+            "union": 526
+          }
+        },
+        "inspect": {
+          "z+": {
+            "clay": 24,
+            "depth_changed": 0,
+            "excess": 16,
+            "mask": 16,
+            "missing": 0,
+            "shared": 1592,
+            "union": 1608
+          },
+          "z-": {
+            "clay": 24,
+            "depth_changed": 0,
+            "excess": 16,
+            "mask": 16,
+            "missing": 0,
+            "shared": 1592,
+            "union": 1608
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 28,
+            "depth_changed": 16,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 508,
+            "union": 508
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 508,
+            "union": 508
+          }
+        }
+      }
+    },
+    "95370696db4ebc8c": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "solid",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 44960,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": false,
+      "design": "through",
+      "extra_cells": 4160,
+      "family": "plate",
+      "missing_cells": 0,
+      "observed": "compatible",
+      "packet_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 40800,
+        "clearance": 12,
+        "components": 1,
+        "euler": 0,
+        "tunnels": 1
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 208,
+            "mask": 208,
+            "missing": 0,
+            "shared": 2040,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 208,
+            "mask": 208,
+            "missing": 0,
+            "shared": 2040,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "b03af84e55feed7a": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "through",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 40800,
+        "clearance": 12,
+        "components": 1,
+        "euler": 0,
+        "tunnels": 1
+      },
+      "clean": false,
+      "design": "blind",
+      "extra_cells": 0,
+      "family": "plate",
+      "missing_cells": 1456,
+      "observed": "compatible",
+      "packet_sha256": "ca8cebfa0eb6c3d9cce095797abc4a082aae65f8822e4d9d12bd28086d2e9b77",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 42256,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 208,
+            "missing": 208,
+            "shared": 2040,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 208,
+            "missing": 208,
+            "shared": 2040,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "b348c7ef0abb481a": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "solid",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 44960,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": true,
+      "design": "solid",
+      "extra_cells": 0,
+      "family": "plate",
+      "missing_cells": 0,
+      "observed": "compatible",
+      "packet_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 44960,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "bf54ea2b9b8a6fe5": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "through",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 40800,
+        "clearance": 12,
+        "components": 1,
+        "euler": 0,
+        "tunnels": 1
+      },
+      "clean": true,
+      "design": "through",
+      "extra_cells": 0,
+      "family": "plate",
+      "missing_cells": 0,
+      "observed": "compatible",
+      "packet_sha256": "ca8cebfa0eb6c3d9cce095797abc4a082aae65f8822e4d9d12bd28086d2e9b77",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 40800,
+        "clearance": 12,
+        "components": 1,
+        "euler": 0,
+        "tunnels": 1
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2040,
+            "union": 2040
+          },
+          "z-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2040,
+            "union": 2040
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "d81b1609a3594323": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "solid",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 44960,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": false,
+      "design": "blind",
+      "extra_cells": 2704,
+      "family": "plate",
+      "missing_cells": 0,
+      "observed": "compatible",
+      "packet_sha256": "251b7cd7891ff5027832a4a9f68b41868632bb5e9eac1d37115b7e8322f92106",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 42256,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 92,
+            "depth_changed": 208,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "df741abebb089387": {
+      "axes": {
+        "independent": "x",
+        "inspect": "z",
+        "sealed": "y"
+      },
+      "candidate": "intact",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 13470,
+        "clearance": 4,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": true,
+      "design": "intact",
+      "extra_cells": 0,
+      "family": "hand",
+      "missing_cells": 0,
+      "observed": "compatible",
+      "packet_sha256": "e6114b40470e54f72563b925264d7e830674ac5b15110037b199648e50e79e92",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 13470,
+        "clearance": 4,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 526,
+            "union": 526
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 526,
+            "union": 526
+          }
+        },
+        "inspect": {
+          "z+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1592,
+            "union": 1592
+          },
+          "z-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1592,
+            "union": 1592
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 508,
+            "union": 508
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 508,
+            "union": 508
+          }
+        }
+      }
+    },
+    "e135175a95c4765e": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "through",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 40800,
+        "clearance": 12,
+        "components": 1,
+        "euler": 0,
+        "tunnels": 1
+      },
+      "clean": false,
+      "design": "solid",
+      "extra_cells": 0,
+      "family": "plate",
+      "missing_cells": 4160,
+      "observed": "compatible",
+      "packet_sha256": "ca8cebfa0eb6c3d9cce095797abc4a082aae65f8822e4d9d12bd28086d2e9b77",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 44960,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 208,
+            "missing": 208,
+            "shared": 2040,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 256,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 208,
+            "missing": 208,
+            "shared": 2040,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    },
+    "fe0df5200e61be18": {
+      "axes": {
+        "independent": "z",
+        "inspect": "x",
+        "sealed": "y"
+      },
+      "candidate": "blind",
+      "candidate_metrics": {
+        "cavities": 0,
+        "cells": 42256,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "clean": true,
+      "design": "blind",
+      "extra_cells": 0,
+      "family": "plate",
+      "missing_cells": 0,
+      "observed": "compatible",
+      "packet_sha256": "b98e995f9b4f9cddcbba73986f1b6372d73450293edda031b36d571782c4c35b",
+      "truth_metrics": {
+        "cavities": 0,
+        "cells": 42256,
+        "clearance": 0,
+        "components": 1,
+        "euler": 1,
+        "tunnels": 0
+      },
+      "views": {
+        "independent": {
+          "z+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          },
+          "z-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 2248,
+            "union": 2248
+          }
+        },
+        "inspect": {
+          "x+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          },
+          "x-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 840,
+            "union": 840
+          }
+        },
+        "sealed": {
+          "y+": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          },
+          "y-": {
+            "clay": 0,
+            "depth_changed": 0,
+            "excess": 0,
+            "mask": 0,
+            "missing": 0,
+            "shared": 1080,
+            "union": 1080
+          }
+        }
+      }
+    }
+  },
+  "parameters": {
+    "floor": 7,
+    "radius": 8,
+    "web_y": 14
+  },
+  "seed": 901,
+  "summary": {
+    "cases": 12,
+    "compatible_defects": 6,
+    "controls": 4,
+    "indistinguishable_groups": 3,
+    "visible_disagreements": 2
+  },
+  "version": 1
+}

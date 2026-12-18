@@ -1,5 +1,9 @@
 # Progress log
 
+## Step 09A.1 · 17 December 2026
+
+[Six controlled models](round2/STEP_09A_1.md) produced 12 comparisons. All four clean controls matched. Both hand changes were visible. Six plate errors shared the same inputs as clean cases. One independent front relief image separated the plate designs. Three runs reproduced the same 218 files with scores. Both CPU3D backends agreed with the grid projections. [Results](../results/round2/09a1/measurements.json) · [Timings](../results/round2/09a1/benchmark.json). Next, trace evidence without editing.
+
 ## Step 09A.0 · 17 December 2026
 
 The optional depth fit now uses only the closest samples. Mixed support at tied depths abstains. The standard padded voxel trial was byte-identical. Three other body grids changed by 435 to 648 cells each. Regional and held-out results were mixed. Keep the published models and replay the historical recipe when comparing to 08G. [Method, order checks and all six trials](round2/STEP_09A_0.md).

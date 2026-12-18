@@ -1,0 +1,73 @@
+name: Renderer pin compatibility
+
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/renderer-pin-compatibility.yml']
+  workflow_dispatch:
+
+# Verification only. Updating requirements-render.txt is a separate reviewed commit.
+permissions:
+  contents: read
+
+jobs:
+  archived-views:
+    name: frozen-290-omp-${{ matrix.workers }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        workers: [1, 8]
+    env:
+      OMP_NUM_THREADS: ${{ matrix.workers }}
+      OMP_DYNAMIC: 'FALSE'
+      OMP_WAIT_POLICY: PASSIVE
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          path: kit
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: steveonw/cpu3d-phyon
+          # Exact candidate whose four renderer CI configurations passed.
+          ref: 8f327ecf19c47a3672a51563b19d1a5c681c5651
+          path: renderer
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install comparison dependencies
+        run: python -m pip install numpy==2.3.5 Pillow==13.0.0 scipy==1.17.0
+      - name: Verify exact candidate and build native renderer
+        working-directory: renderer
+        run: |
+          test "$(git rev-parse HEAD)" = 8f327ecf19c47a3672a51563b19d1a5c681c5651
+          python build_native.py
+          python -c 'import cpu3d, os; assert cpu3d.native.threads() == int(os.environ["OMP_NUM_THREADS"])'
+      - name: Check every archived view against frozen references
+        working-directory: renderer
+        run: |
+          python tests/kit/check_frozen.py ../kit --output frozen-views.json
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          result = json.loads(Path("frozen-views.json").read_text())
+          print(json.dumps(result, indent=2))
+          assert result["workers"] == int(os.environ["OMP_NUM_THREADS"])
+          assert result["total_views"] == result["total_matches"] == 290
+          assert result["all_290"] is True
+          assert {k: v["views"] for k, v in result["cases"].items()} == {
+              "round1": 82, "small": 98, "full": 98, "mug": 12}
+          assert all(not v["failures"] for v in result["cases"].values())
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write("## Frozen view compatibility\n\n")
+              summary.write(f"All **{result['total_matches']}/290** archived RGBA/depth hashes, masks and coverage checks passed at {result['workers']} workers.\n")
+              summary.write("This validates stored references; it is not a new live Node or camera matrix comparison.\n")
+          PY
+      - name: Check candidate archive installs and exposes the native package
+        run: |
+          python -m pip install --no-deps 'cpu3d-phyon @ https://github.com/steveonw/cpu3d-phyon/archive/8f327ecf19c47a3672a51563b19d1a5c681c5651.zip'
+          python -I -c 'from cpu3d import native, kit_render; import os; assert native.threads() == int(os.environ["OMP_NUM_THREADS"]); assert callable(kit_render.render_kit)'

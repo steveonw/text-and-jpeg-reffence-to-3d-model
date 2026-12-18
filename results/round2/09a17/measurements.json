@@ -1,0 +1,152 @@
+{
+  "cases": [
+    {
+      "case": "rings",
+      "heldout_rgb_mae_coarse_paint": 0.19308903803131988,
+      "heldout_rgb_mae_original": 0.19308903803131988,
+      "heldout_rgb_mae_refined_paint": 0.050123635179432975,
+      "mask_iou": 1.0,
+      "paint": {
+        "accepted": 961,
+        "changed": 625,
+        "conflict_threshold": 0.12,
+        "conflicts": 0,
+        "depth_tolerance": 1e-07,
+        "geometry_unchanged": true,
+        "guides": {
+          "rings": {
+            "grazing": 63,
+            "guide_hash": "0f707276aa576b307dacf4350b538165374daa81cbccc95d1212fbaa59ef94c2",
+            "invalid": 65,
+            "occluded_or_unresolved": 0,
+            "outside": 0,
+            "visible": 961
+          }
+        },
+        "meaning": "art-directed RGB only; candidate visibility is not measured reference geometry",
+        "min_facing": 0.2,
+        "operation": "image_guided_rgb",
+        "selected": 1089,
+        "selection_hash": "a0fd811619dd31d8913508b8ddbcfb05dda4de44f543d77903293a6dbaae5f1e",
+        "strength": 1.0,
+        "unobserved": 128
+      },
+      "refined_hash": "99c37318ca8cca142a4dd137891fdd51306d674aec67a502b1222f7a3b500822",
+      "refined_triangles": 2182,
+      "rollback_exact": true,
+      "source_triangles": 12
+    },
+    {
+      "case": "bands",
+      "heldout_rgb_mae_coarse_paint": 0.19316107382550335,
+      "heldout_rgb_mae_original": 0.19316107382550335,
+      "heldout_rgb_mae_refined_paint": 0.05660497134777107,
+      "mask_iou": 1.0,
+      "paint": {
+        "accepted": 961,
+        "changed": 625,
+        "conflict_threshold": 0.12,
+        "conflicts": 0,
+        "depth_tolerance": 1e-07,
+        "geometry_unchanged": true,
+        "guides": {
+          "bands": {
+            "grazing": 63,
+            "guide_hash": "939c387f8a307a1e4296025fa133c0904b40ad46df268fac8d2d5e13894c0ed0",
+            "invalid": 65,
+            "occluded_or_unresolved": 0,
+            "outside": 0,
+            "visible": 961
+          }
+        },
+        "meaning": "art-directed RGB only; candidate visibility is not measured reference geometry",
+        "min_facing": 0.2,
+        "operation": "image_guided_rgb",
+        "selected": 1089,
+        "selection_hash": "a0fd811619dd31d8913508b8ddbcfb05dda4de44f543d77903293a6dbaae5f1e",
+        "strength": 1.0,
+        "unobserved": 128
+      },
+      "refined_hash": "82dedb5fe5c93687820f490673dd9043f71a789fa28f075147e96a01df504995",
+      "refined_triangles": 2182,
+      "rollback_exact": true,
+      "source_triangles": 12
+    },
+    {
+      "case": "checker",
+      "heldout_rgb_mae_coarse_paint": 0.19341163310961967,
+      "heldout_rgb_mae_original": 0.19341163310961967,
+      "heldout_rgb_mae_refined_paint": 0.06516090979879757,
+      "mask_iou": 1.0,
+      "paint": {
+        "accepted": 961,
+        "changed": 625,
+        "conflict_threshold": 0.12,
+        "conflicts": 0,
+        "depth_tolerance": 1e-07,
+        "geometry_unchanged": true,
+        "guides": {
+          "checker": {
+            "grazing": 63,
+            "guide_hash": "b715e65c7411d723e8a890d1bb08d7f85cf4d87b1166fea17d8e06f071776031",
+            "invalid": 65,
+            "occluded_or_unresolved": 0,
+            "outside": 0,
+            "visible": 961
+          }
+        },
+        "meaning": "art-directed RGB only; candidate visibility is not measured reference geometry",
+        "min_facing": 0.2,
+        "operation": "image_guided_rgb",
+        "selected": 1089,
+        "selection_hash": "a0fd811619dd31d8913508b8ddbcfb05dda4de44f543d77903293a6dbaae5f1e",
+        "strength": 1.0,
+        "unobserved": 128
+      },
+      "refined_hash": "308c4a4c6764d8e1cea880978fb9d8d9e10aa04f36c41a1c61549abd3e008bee",
+      "refined_triangles": 2182,
+      "rollback_exact": true,
+      "source_triangles": 12
+    }
+  ],
+  "protocol": "three procedural color fields, independently sampled front-plane grid; not novel-angle or natural image validation",
+  "refinement": {
+    "after": {
+      "area": 4.0,
+      "boundary": 0,
+      "components": 1,
+      "duplicate": 0,
+      "edges": 3273,
+      "euler": 2,
+      "nonmanifold": 0,
+      "triangles": 2182,
+      "vertices": 1093,
+      "volume": 0.5,
+      "winding": 0,
+      "zero_area": 0
+    },
+    "before": {
+      "area": 4.0,
+      "boundary": 0,
+      "components": 1,
+      "duplicate": 0,
+      "edges": 18,
+      "euler": 2,
+      "nonmanifold": 0,
+      "triangles": 12,
+      "vertices": 8,
+      "volume": 0.5,
+      "winding": 0,
+      "zero_area": 0
+    },
+    "face_budget": 30000,
+    "max_edge": 0.045,
+    "new_triangles": 2170,
+    "new_vertices": 1085,
+    "operation": "conforming_refine",
+    "pass_limit": 8,
+    "passes": 5,
+    "selection_hash": "97e9c75458a93443e9774c65a85c4ad9053abd88ed9adc8d6f52420fa01f41e4"
+  },
+  "source_hash": "eedd10f4387a1afba0df837523fa409f6c0eaf470bfcd8769f29de371aeed78e"
+}

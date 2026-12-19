@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**NS.7** tests [source-family provenance and calibration](docs/round2/STEP_NS7.md) · [94-case measurements](results/round2/ns7/measurements.json) · [NS.6 source exchange](results/round2/ns7/ns6-replay.json). New truthful simulated external review retains 319 correct and zero wrong cells in the two previous shared-error controls (367 wrong before). Fresh two-family confirmation stops wrong cuts when just A/B share an error, but 172 survive when A/B/C share it; coverage is lower. No production edits; next NS.8 conflict-aware acquisition and source-trust verification.
+
 **NS.6** tests [coverage-aware independent review](docs/round2/STEP_NS6.md) · [86-case measurements](results/round2/ns6/measurements.json) · [66-case NS.5 replay](results/round2/ns6/ns5-replay.json). Selective confirmation fixes all 26 previous false cuts using the same rays; fresh independent-review controls retain zero wrong cuts in selective arms. Adaptive-48 salvages 530 correct cells in mixed-error cases with coverage review vs zero whole veto, but 367 wrong cells survive deliberately shared erroneous sources. No production repairs; next NS.7 source provenance and calibration.
 
 **NS.5** tests [sparse targeted range and matched-cost independent review](docs/round2/STEP_NS5.md) · [66-case measurements](results/round2/ns5/measurements.json). At 144 total rays per case, spread/static/adaptive recovered 495/4,791/4,941 intended cells. Adaptive gained modestly over strong static targeting. At 72 rays the spread baseline retained 26 wrong cuts despite sparse review; no policy resolved blocked cavities. No production edits; next NS.6 coverage-aware review.

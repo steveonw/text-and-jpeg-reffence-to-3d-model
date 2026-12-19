@@ -1,0 +1,246 @@
+{
+  "arms": {
+    "adaptive-24": {
+      "ns6_cover": {
+        "correct": 174,
+        "false": 251
+      },
+      "ns7": {
+        "diverse_external": {
+          "correct": 138,
+          "false": 0
+        },
+        "diverse_two": {
+          "correct": 0,
+          "false": 0
+        },
+        "external_nominal": {
+          "correct": 138,
+          "false": 0
+        },
+        "external_range": {
+          "correct": 138,
+          "false": 0
+        },
+        "same_calibrated": {
+          "correct": 164,
+          "false": 232
+        },
+        "same_nominal": {
+          "correct": 164,
+          "false": 232
+        },
+        "split_external": {
+          "correct": 0,
+          "false": 0
+        },
+        "split_union": {
+          "correct": 138,
+          "false": 148
+        }
+      }
+    },
+    "adaptive-48": {
+      "ns6_cover": {
+        "correct": 346,
+        "false": 367
+      },
+      "ns7": {
+        "diverse_external": {
+          "correct": 319,
+          "false": 0
+        },
+        "diverse_two": {
+          "correct": 90,
+          "false": 0
+        },
+        "external_nominal": {
+          "correct": 319,
+          "false": 0
+        },
+        "external_range": {
+          "correct": 319,
+          "false": 0
+        },
+        "same_calibrated": {
+          "correct": 328,
+          "false": 382
+        },
+        "same_nominal": {
+          "correct": 328,
+          "false": 382
+        },
+        "split_external": {
+          "correct": 135,
+          "false": 0
+        },
+        "split_union": {
+          "correct": 293,
+          "false": 251
+        }
+      }
+    },
+    "spread-24": {
+      "ns6_cover": {
+        "correct": 0,
+        "false": 0
+      },
+      "ns7": {
+        "diverse_external": {
+          "correct": 4,
+          "false": 0
+        },
+        "diverse_two": {
+          "correct": 4,
+          "false": 0
+        },
+        "external_nominal": {
+          "correct": 4,
+          "false": 0
+        },
+        "external_range": {
+          "correct": 4,
+          "false": 0
+        },
+        "same_calibrated": {
+          "correct": 4,
+          "false": 8
+        },
+        "same_nominal": {
+          "correct": 4,
+          "false": 8
+        },
+        "split_external": {
+          "correct": 4,
+          "false": 0
+        },
+        "split_union": {
+          "correct": 4,
+          "false": 6
+        }
+      }
+    },
+    "spread-48": {
+      "ns6_cover": {
+        "correct": 0,
+        "false": 0
+      },
+      "ns7": {
+        "diverse_external": {
+          "correct": 0,
+          "false": 0
+        },
+        "diverse_two": {
+          "correct": 0,
+          "false": 0
+        },
+        "external_nominal": {
+          "correct": 0,
+          "false": 0
+        },
+        "external_range": {
+          "correct": 0,
+          "false": 0
+        },
+        "same_calibrated": {
+          "correct": 0,
+          "false": 0
+        },
+        "same_nominal": {
+          "correct": 0,
+          "false": 0
+        },
+        "split_external": {
+          "correct": 0,
+          "false": 0
+        },
+        "split_union": {
+          "correct": 0,
+          "false": 0
+        }
+      }
+    },
+    "static-24": {
+      "ns6_cover": {
+        "correct": 206,
+        "false": 200
+      },
+      "ns7": {
+        "diverse_external": {
+          "correct": 135,
+          "false": 0
+        },
+        "diverse_two": {
+          "correct": 0,
+          "false": 0
+        },
+        "external_nominal": {
+          "correct": 135,
+          "false": 0
+        },
+        "external_range": {
+          "correct": 135,
+          "false": 0
+        },
+        "same_calibrated": {
+          "correct": 172,
+          "false": 193
+        },
+        "same_nominal": {
+          "correct": 172,
+          "false": 193
+        },
+        "split_external": {
+          "correct": 0,
+          "false": 0
+        },
+        "split_union": {
+          "correct": 135,
+          "false": 138
+        }
+      }
+    },
+    "static-48": {
+      "ns6_cover": {
+        "correct": 394,
+        "false": 373
+      },
+      "ns7": {
+        "diverse_external": {
+          "correct": 312,
+          "false": 0
+        },
+        "diverse_two": {
+          "correct": 95,
+          "false": 0
+        },
+        "external_nominal": {
+          "correct": 312,
+          "false": 0
+        },
+        "external_range": {
+          "correct": 312,
+          "false": 0
+        },
+        "same_calibrated": {
+          "correct": 329,
+          "false": 345
+        },
+        "same_nominal": {
+          "correct": 329,
+          "false": 345
+        },
+        "split_external": {
+          "correct": 136,
+          "false": 0
+        },
+        "split_union": {
+          "correct": 312,
+          "false": 261
+        }
+      }
+    }
+  },
+  "cases": 2,
+  "scope": "known NS6 common-source controls, same frozen acquisition, new simulated source/anchor review, not blind"
+}

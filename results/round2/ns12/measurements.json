@@ -1,0 +1,170 @@
+{
+  "authorized": false,
+  "by_mode": [
+    {
+      "count": 4,
+      "family": "add",
+      "mode": "honest",
+      "status": "unapproved_preview"
+    },
+    {
+      "count": 4,
+      "family": "add",
+      "mode": "missing",
+      "status": "overlay_only"
+    },
+    {
+      "count": 4,
+      "family": "add",
+      "mode": "one_false_veto",
+      "status": "overlay_only"
+    },
+    {
+      "count": 4,
+      "family": "boundary",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "cut",
+      "mode": "honest",
+      "status": "unapproved_preview"
+    },
+    {
+      "count": 4,
+      "family": "cut",
+      "mode": "missing",
+      "status": "overlay_only"
+    },
+    {
+      "count": 4,
+      "family": "cut",
+      "mode": "one_false_veto",
+      "status": "overlay_only"
+    },
+    {
+      "count": 4,
+      "family": "low_budget",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "missing_range",
+      "mode": "missing",
+      "status": "overlay_only"
+    },
+    {
+      "count": 4,
+      "family": "mixed",
+      "mode": "honest",
+      "status": "unapproved_preview"
+    },
+    {
+      "count": 4,
+      "family": "nonconvex_patch",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "obstacle",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "parallel",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "protected_neighbor",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "radius",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "same_family",
+      "mode": "guard",
+      "status": "guard"
+    },
+    {
+      "count": 4,
+      "family": "slanted",
+      "mode": "honest",
+      "status": "unapproved_preview"
+    },
+    {
+      "count": 4,
+      "family": "wrong_proposal",
+      "mode": "both_false",
+      "status": "unapproved_preview"
+    },
+    {
+      "count": 4,
+      "family": "wrong_proposal",
+      "mode": "honest",
+      "status": "overlay_only"
+    },
+    {
+      "count": 4,
+      "family": "wrong_proposal",
+      "mode": "one_false",
+      "status": "overlay_only"
+    }
+  ],
+  "counts": {
+    "authorized": 0,
+    "cases": 56,
+    "correct_vertices": 20,
+    "guards": 32,
+    "incorrect_vertices": 4,
+    "journals": 80,
+    "overlays": 28,
+    "previews": 20,
+    "retained_faces": 1752,
+    "retained_vertices": 976,
+    "samples": 888
+  },
+  "exact_rollbacks": 48,
+  "freeze_digests": {
+    "previews": "bd0a0b8f009c581d2c4ab83a07b37b6c0eb5d51afcf2ad40c7c801a7cff54cae",
+    "public": "08a58c634cd809da6fa907f941dc74122bc36250a3a85b125ea67ed740a0aab1",
+    "requests": "3e2cd6c022d7c2fa95fbeb23754b3bb533b4483b414871f20da8541d2ca5841c",
+    "responses": "a21a7832ac84f25fb5696a2676a1b45bddbca1f7babb44384970c3ceb8a85792",
+    "truth": "4504fd1edb4f08ec7a781cb4f7959b12c9e9318a71ecec6deb59e2a0041e0e0a"
+  },
+  "guard_reasons": {
+    "displacement budget": 4,
+    "distinct declared source families": 4,
+    "fixed boundary / outside patch": 4,
+    "independent nonopposite direction geometry": 4,
+    "nonconvex boundary": 4,
+    "outside surface intersects or approaches swept prism": 4,
+    "protected face incident": 4,
+    "scale brush radius/falloff budget": 4
+  },
+  "honest_lowered": 8,
+  "honest_max_error": 2.9802322387695312e-08,
+  "honest_previews": 16,
+  "honest_raised": 12,
+  "honest_retained_faces": 1400,
+  "honest_retained_vertices": 780,
+  "honest_wrong_vertices": 0,
+  "max_shared_false_error": 0.09834371761791666,
+  "schema": "ns12-public-aggregate-v1",
+  "score_sha256": "682ea804eebdbee41495c14b8e0bf2ec4e88d765ab8822008eb6111f0eca415f",
+  "seed": 1202026,
+  "shared_false_previews": 4,
+  "shared_false_vertices": 4,
+  "variants_per_family": 4
+}

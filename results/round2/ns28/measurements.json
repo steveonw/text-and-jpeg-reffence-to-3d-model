@@ -1,0 +1,102 @@
+{
+  "authorization": false,
+  "fit_contrast": {
+    "0.0": {
+      "colors": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          154,
+          154,
+          154
+        ],
+        [
+          130,
+          130,
+          130
+        ]
+      ],
+      "line_contrast": 94,
+      "protected_unchanged": true
+    },
+    "3.0": {
+      "colors": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          50,
+          50,
+          50
+        ],
+        [
+          165,
+          165,
+          165
+        ],
+        [
+          130,
+          130,
+          130
+        ]
+      ],
+      "line_contrast": 115,
+      "protected_unchanged": true
+    }
+  },
+  "offset_vs_blur": {
+    "line": {
+      "base": 2.842170943040401e-14,
+      "candidate": 100.0,
+      "count": 18,
+      "delta": 99.99999999999997,
+      "gain": null,
+      "worst_view_regression": 99.99999999999997
+    },
+    "line_sign": {
+      "base": 0.0,
+      "candidate": 0.0,
+      "count": 18,
+      "delta": 0.0,
+      "gain": null,
+      "worst_view_regression": 0.0
+    },
+    "quiet": {
+      "base": 0.0,
+      "candidate": 6.0,
+      "count": 300,
+      "delta": 6.0,
+      "gain": null,
+      "worst_view_regression": 6.0
+    },
+    "rgb": {
+      "base": 20.0,
+      "candidate": 9.523809523809524,
+      "count": 189,
+      "delta": -10.476190476190476,
+      "gain": 0.5238095238095238,
+      "worst_view_regression": -10.476190476190476
+    }
+  },
+  "schema": "ns28-synthetic-v1"
+}

@@ -133,9 +133,12 @@ def role(result,m):
 def distinct(a,b):
     return a['state']!=b['state'] or (a['state']=='hit' and abs(a['value']-b['value'])>4*TOL)
 
-def request(s,p,model=None):
+def request(s,p,model=None,*,scan_z=None):
     c,models=build(s,p) if model is None else model
     poly=c['poly'];lo=poly.min(0);hi=poly.max(0);mid=(c['q'][c['used'],2].min()+c['q'][c['lower_used'],2].max())/2
+    if scan_z is not None:
+        need(type(scan_z) in (int,float) and np.isfinite(scan_z) and c['q'][c['lower_used'],2].max()+MARGIN<scan_z<c['q'][c['used'],2].min()-MARGIN,'scan slice bounds')
+        mid=scan_z
     # Fixed candidate-neutral 9x9 scan across footprint, non-lattice offsets.
     # Additional side-wall coverage is required instead of presuming darkness.
     xs=(.013,.057,.18,.32,.47,.64,.80,.943,.987);ys=(.017,.061,.19,.34,.51,.66,.82,.939,.983)
@@ -164,9 +167,9 @@ def request(s,p,model=None):
     return dict(schema='ns20-request-v1',source_sha256=s.source_sha256,proposal_sha256=digest(p),
         candidates={h:dict(candidate_sha256=sha(m['raw']),certificate_sha256=digest(m['cert'])) for h,m in models.items()},coverage=coverage,rows=rows,authorized=False)
 
-def preview(s,p,q,res,expected_q,expected_res):
+def preview(s,p,q,res,expected_q,expected_res,*,scan_z=None):
     need(digest(q)==expected_q and digest(res)==expected_res,'external range pins')
-    model=build(s,p);need(request(s,p,model)==q,'request replay');_,models=model
+    model=build(s,p);need(request(s,p,model,scan_z=scan_z)==q,'request replay');_,models=model
     need(isinstance(res,dict) and set(res)=={'schema','request_sha256','rows'} and res['schema']=='ns20-response-v1' and res['request_sha256']==expected_q,'range response binding')
     need(isinstance(res['rows'],list) and len(res['rows'])==len(q['rows']),'range inventory')
     fits={fam:{h:[] for h in HYPOTHESES} for fam in p['families']};missing=[]

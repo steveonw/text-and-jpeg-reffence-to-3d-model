@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**NS.2** compares paint, grooves, blind cavities and connected holes using matched local geometric hypotheses, trusted masks, RGB and cast shadows. [Protocol and limits](docs/round2/STEP_NS2.md) · [Synthetic measurements](results/round2/ns2/measurements.json). Across 50 fresh cases the full arm accepted 23 correct classes and abstained on 27, but hypothetical cell errors remain: no geometry edits applied. Next: NS.3 evidence-bounded scale brush.
+
 **NS.1** adds [opt-in negative-space cutout policies and explicit evidence states](docs/round2/STEP_NS1.md). Legacy carving is unchanged; the flat-background mode is a conditional RGB hypothesis, not proof of a hole. Cropped and unavailable rays abstain. [Synthetic measurements](results/round2/ns1/measurements.json). Next: NS.2 local hypotheses; the separate 10A.1 deformation queue remains open.
 
 **Step 10A.0** fixes clean test discovery and single-module imports (442 tests passed). [Renderer maintenance verification](https://github.com/steveonw/cpu3d-phyon/blob/main/docs/MAINTENANCE_10A_0.md). [Hosted compatibility gate](https://github.com/steveonw/text-and-jpeg-reffence-to-3d-model/actions/runs/50250400664): all 290 archived views match their frozen RGB/depth hashes, masks and coverage at one and eight workers, and the exact candidate archive installs successfully. `requirements-render.txt` now pins renderer `8f327ec`.

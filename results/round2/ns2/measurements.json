@@ -1,0 +1,679 @@
+{
+  "arms": {
+    "full": {
+      "accepted_through": 6,
+      "background_ray_audit": {
+        "certified_false": 0,
+        "certified_true": 7020,
+        "proposed": 12310,
+        "remaining_witnessed": 180,
+        "supported_by_background": 7020,
+        "unsupported": 5290
+      },
+      "by_class": {
+        "flat": {
+          "unknown": 6
+        },
+        "groove": {
+          "correct": 4,
+          "unknown": 4
+        },
+        "inconsistent": {
+          "unknown": 2
+        },
+        "paint": {
+          "correct": 5,
+          "unknown": 5
+        },
+        "pocket": {
+          "correct": 8,
+          "unknown": 6
+        },
+        "through": {
+          "correct": 6,
+          "unknown": 4
+        }
+      },
+      "by_group": {
+        "identical_side": {
+          "unknown": 10
+        },
+        "identical_top": {
+          "unknown": 4
+        },
+        "inconsistent": {
+          "unknown": 2
+        },
+        "informative": {
+          "correct": 22,
+          "unknown": 8
+        },
+        "out_of_bank": {
+          "correct": 1,
+          "unknown": 1
+        },
+        "unavailable": {
+          "unknown": 2
+        }
+      },
+      "cases": 50,
+      "circle_controls": {
+        "accepted": 8,
+        "invented_ellipse": 0
+      },
+      "false_observed_paths": 0,
+      "false_through": 0,
+      "geometry": {
+        "accepted": 23,
+        "exact_voxel_matches": 18,
+        "false_removed": 553,
+        "mean_iou": 0.9923858177138926,
+        "min_iou": 0.9470381989296919,
+        "missing_removed": 326,
+        "true_removed": 11757
+      },
+      "heldout_vetoes": 2,
+      "identical_groups": [
+        {
+          "all_unknown": true,
+          "group": "identical_side",
+          "identical_predictions": true,
+          "size": 5
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_top",
+          "identical_predictions": true,
+          "size": 2
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_side",
+          "identical_predictions": true,
+          "size": 5
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_top",
+          "identical_predictions": true,
+          "size": 2
+        }
+      ],
+      "informative": {
+        "correct": 22,
+        "unknown": 8
+      },
+      "observed_paths": 6,
+      "outcomes": {
+        "correct": 23,
+        "unknown": 27
+      }
+    },
+    "mask-only": {
+      "accepted_through": 6,
+      "background_ray_audit": {
+        "certified_false": 0,
+        "certified_true": 6960,
+        "proposed": 7120,
+        "remaining_witnessed": 240,
+        "supported_by_background": 6960,
+        "unsupported": 160
+      },
+      "by_class": {
+        "flat": {
+          "unknown": 6
+        },
+        "groove": {
+          "unknown": 8
+        },
+        "inconsistent": {
+          "unknown": 2
+        },
+        "paint": {
+          "unknown": 10
+        },
+        "pocket": {
+          "unknown": 14
+        },
+        "through": {
+          "correct": 6,
+          "unknown": 4
+        }
+      },
+      "by_group": {
+        "identical_side": {
+          "unknown": 10
+        },
+        "identical_top": {
+          "unknown": 4
+        },
+        "inconsistent": {
+          "unknown": 2
+        },
+        "informative": {
+          "correct": 6,
+          "unknown": 24
+        },
+        "out_of_bank": {
+          "unknown": 2
+        },
+        "unavailable": {
+          "unknown": 2
+        }
+      },
+      "cases": 50,
+      "circle_controls": {
+        "accepted": 2,
+        "invented_ellipse": 0
+      },
+      "false_observed_paths": 0,
+      "false_through": 0,
+      "geometry": {
+        "accepted": 6,
+        "exact_voxel_matches": 4,
+        "false_removed": 160,
+        "mean_iou": 0.9858757062146893,
+        "min_iou": 0.9576271186440678,
+        "missing_removed": 240,
+        "true_removed": 6960
+      },
+      "heldout_vetoes": 0,
+      "identical_groups": [
+        {
+          "all_unknown": true,
+          "group": "identical_side",
+          "identical_predictions": true,
+          "size": 5
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_top",
+          "identical_predictions": true,
+          "size": 2
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_side",
+          "identical_predictions": true,
+          "size": 5
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_top",
+          "identical_predictions": true,
+          "size": 2
+        }
+      ],
+      "informative": {
+        "correct": 6,
+        "unknown": 24
+      },
+      "observed_paths": 6,
+      "outcomes": {
+        "correct": 6,
+        "unknown": 44
+      }
+    },
+    "no-shadow": {
+      "accepted_through": 6,
+      "background_ray_audit": {
+        "certified_false": 0,
+        "certified_true": 7020,
+        "proposed": 7240,
+        "remaining_witnessed": 180,
+        "supported_by_background": 7020,
+        "unsupported": 220
+      },
+      "by_class": {
+        "flat": {
+          "unknown": 6
+        },
+        "groove": {
+          "unknown": 8
+        },
+        "inconsistent": {
+          "unknown": 2
+        },
+        "paint": {
+          "correct": 2,
+          "unknown": 8
+        },
+        "pocket": {
+          "unknown": 14
+        },
+        "through": {
+          "correct": 6,
+          "unknown": 4
+        }
+      },
+      "by_group": {
+        "identical_side": {
+          "unknown": 10
+        },
+        "identical_top": {
+          "unknown": 4
+        },
+        "inconsistent": {
+          "unknown": 2
+        },
+        "informative": {
+          "correct": 8,
+          "unknown": 22
+        },
+        "out_of_bank": {
+          "unknown": 2
+        },
+        "unavailable": {
+          "unknown": 2
+        }
+      },
+      "cases": 50,
+      "circle_controls": {
+        "accepted": 4,
+        "invented_ellipse": 0
+      },
+      "false_observed_paths": 0,
+      "false_through": 0,
+      "geometry": {
+        "accepted": 8,
+        "exact_voxel_matches": 6,
+        "false_removed": 220,
+        "mean_iou": 0.9893385829635557,
+        "min_iou": 0.9570815450643777,
+        "missing_removed": 180,
+        "true_removed": 7020
+      },
+      "heldout_vetoes": 2,
+      "identical_groups": [
+        {
+          "all_unknown": true,
+          "group": "identical_side",
+          "identical_predictions": true,
+          "size": 5
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_top",
+          "identical_predictions": true,
+          "size": 2
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_side",
+          "identical_predictions": true,
+          "size": 5
+        },
+        {
+          "all_unknown": true,
+          "group": "identical_top",
+          "identical_predictions": true,
+          "size": 2
+        }
+      ],
+      "informative": {
+        "correct": 8,
+        "unknown": 22
+      },
+      "observed_paths": 6,
+      "outcomes": {
+        "correct": 8,
+        "unknown": 42
+      }
+    }
+  },
+  "batches": 2,
+  "candidate_edits_applied": 0,
+  "cpu3d_projection": {
+    "exact_masks": 15,
+    "mean_iou": 0.9980632789018891,
+    "min_iou": 0.9929078014184397,
+    "rows": [
+      {
+        "cpu3d_pixels": 596,
+        "dda_pixels": 596,
+        "handle": true,
+        "iou": 1.0,
+        "kind": "flat",
+        "view": "top",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 266,
+        "dda_pixels": 266,
+        "handle": true,
+        "iou": 1.0,
+        "kind": "flat",
+        "view": "side_z",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 580,
+        "dda_pixels": 580,
+        "handle": true,
+        "iou": 1.0,
+        "kind": "flat",
+        "view": "east",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 606,
+        "dda_pixels": 604,
+        "handle": true,
+        "iou": 0.9966996699669967,
+        "kind": "flat",
+        "view": "new_diag",
+        "xor": 2
+      },
+      {
+        "cpu3d_pixels": 656,
+        "dda_pixels": 656,
+        "handle": true,
+        "iou": 0.993920972644377,
+        "kind": "flat",
+        "view": "bottom",
+        "xor": 4
+      },
+      {
+        "cpu3d_pixels": 576,
+        "dda_pixels": 576,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "paint",
+        "view": "top",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 240,
+        "dda_pixels": 240,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "paint",
+        "view": "side_z",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 576,
+        "dda_pixels": 576,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "paint",
+        "view": "east",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 596,
+        "dda_pixels": 594,
+        "handle": false,
+        "iou": 0.9966442953020134,
+        "kind": "paint",
+        "view": "new_diag",
+        "xor": 2
+      },
+      {
+        "cpu3d_pixels": 638,
+        "dda_pixels": 638,
+        "handle": false,
+        "iou": 0.99375,
+        "kind": "paint",
+        "view": "bottom",
+        "xor": 4
+      },
+      {
+        "cpu3d_pixels": 576,
+        "dda_pixels": 576,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "groove",
+        "view": "top",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 240,
+        "dda_pixels": 240,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "groove",
+        "view": "side_z",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 576,
+        "dda_pixels": 576,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "groove",
+        "view": "east",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 596,
+        "dda_pixels": 594,
+        "handle": false,
+        "iou": 0.9966442953020134,
+        "kind": "groove",
+        "view": "new_diag",
+        "xor": 2
+      },
+      {
+        "cpu3d_pixels": 638,
+        "dda_pixels": 638,
+        "handle": false,
+        "iou": 0.99375,
+        "kind": "groove",
+        "view": "bottom",
+        "xor": 4
+      },
+      {
+        "cpu3d_pixels": 596,
+        "dda_pixels": 596,
+        "handle": true,
+        "iou": 1.0,
+        "kind": "pocket",
+        "view": "top",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 266,
+        "dda_pixels": 266,
+        "handle": true,
+        "iou": 1.0,
+        "kind": "pocket",
+        "view": "side_z",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 580,
+        "dda_pixels": 580,
+        "handle": true,
+        "iou": 1.0,
+        "kind": "pocket",
+        "view": "east",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 606,
+        "dda_pixels": 604,
+        "handle": true,
+        "iou": 0.9966996699669967,
+        "kind": "pocket",
+        "view": "new_diag",
+        "xor": 2
+      },
+      {
+        "cpu3d_pixels": 656,
+        "dda_pixels": 656,
+        "handle": true,
+        "iou": 0.993920972644377,
+        "kind": "pocket",
+        "view": "bottom",
+        "xor": 4
+      },
+      {
+        "cpu3d_pixels": 466,
+        "dda_pixels": 466,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "through",
+        "view": "top",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 240,
+        "dda_pixels": 240,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "through",
+        "view": "side_z",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 576,
+        "dda_pixels": 576,
+        "handle": false,
+        "iou": 1.0,
+        "kind": "through",
+        "view": "east",
+        "xor": 0
+      },
+      {
+        "cpu3d_pixels": 596,
+        "dda_pixels": 594,
+        "handle": false,
+        "iou": 0.9966442953020134,
+        "kind": "through",
+        "view": "new_diag",
+        "xor": 2
+      },
+      {
+        "cpu3d_pixels": 562,
+        "dda_pixels": 562,
+        "handle": false,
+        "iou": 0.9929078014184397,
+        "kind": "through",
+        "view": "bottom",
+        "xor": 4
+      }
+    ],
+    "schema": "ns2-projection-crosscheck-v1",
+    "views": 25
+  },
+  "protocol": {
+    "angles": [
+      0,
+      45,
+      90,
+      135
+    ],
+    "arms": [
+      "full",
+      "mask-only",
+      "no-shadow"
+    ],
+    "fitting": "train only, same fine circle grid and depth grid; two bounded RGB albedos",
+    "geometry": "registered voxel slab, centered opening, optional fixed exterior handle",
+    "grid": [
+      36,
+      16,
+      36
+    ],
+    "holdout": "veto only, frozen parameters and albedos; no reselection",
+    "image": [
+      44,
+      44
+    ],
+    "radii": [
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5
+    ],
+    "rigs": {
+      "ambient": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        0.62,
+        0.0
+      ],
+      "light_a": [
+        [
+          0.63,
+          0.75,
+          0.24
+        ],
+        0.23,
+        0.76
+      ],
+      "light_b": [
+        [
+          -0.67,
+          0.5,
+          0.55
+        ],
+        0.29,
+        0.67
+      ]
+    },
+    "stretch": [
+      1.0,
+      1.5
+    ],
+    "thickness": 10,
+    "thresholds": {
+      "class_absolute": 0.008,
+      "class_relative": 0.12,
+      "holdout_max": 0.075,
+      "shape_absolute": 0.004,
+      "shape_relative": 0.1,
+      "train_max": 0.075
+    },
+    "views": {
+      "bottom": [
+        0.15,
+        -1.0,
+        0.1
+      ],
+      "east": [
+        1.0,
+        0.85,
+        0.0
+      ],
+      "new_diag": [
+        0.75,
+        0.8,
+        -1.0
+      ],
+      "new_west": [
+        -1.0,
+        0.55,
+        -0.7
+      ],
+      "north": [
+        -0.35,
+        0.85,
+        1.0
+      ],
+      "side_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "side_z": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "top": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "schema": "ns2-comparison-v1"
+}

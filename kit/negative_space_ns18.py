@@ -23,13 +23,13 @@ def sign_field(q,p):
     r=np.linalg.norm(u,axis=1) if p['shape']=='round' else abs(u).max(1)
     return p['radius']-r
 
-def contract(s,p):
+def contract(s,p,*,source_limit=MAX_SOURCE,allow_normal=False):
     need(isinstance(p,dict) and set(p)==SCHEMA,'proposal schema')
     need(p['source_sha256']==s.source_sha256,'source pin')
-    need(len(s.faces)<=MAX_SOURCE and len(s.positions)<=MAX_SOURCE,'source cap')
+    need(len(s.faces)<=source_limit and len(s.positions)<=source_limit,'source cap')
     idx=Source(s);need(idx.valid,'invalid source indexed topology')
     part=s.parts[0];at=part.attrs
-    need(all(k=='POSITION' or k.startswith(('TEXCOORD_','COLOR_')) for k in at),'normal/tangent/custom transfer unsupported')
+    need(all(k=='POSITION' or (allow_normal and k=='NORMAL') or k.startswith(('TEXCOORD_','COLOR_')) for k in at),'normal/tangent/custom transfer unsupported')
     need(not any('normalTexture' in m for m in s.document.get('materials',[])),'normal map transfer unsupported')
     need(all(a.dtype.kind=='f' or (a.dtype.kind=='u' and s.document['accessors'][part.accessor_ids[k]].get('normalized')) for k,a in at.items()),'attribute encoding')
     o,b=frame(p);scale=p['scale'];radius=p['radius'];delta=p['delta']
@@ -82,7 +82,7 @@ def fan(poly):
     i=poly.index(min(poly));p=poly[i:]+poly[:i]
     return [[p[0],p[j],p[j+1]] for j in range(1,len(p)-1)]
 
-def _append_glb(s,attrs,f,meta):
+def _append_glb(s,attrs,f,meta,preview_key="ns18_preview"):
     doc=copy.deepcopy(s.document);data=bytearray(s.binary)
     def append(a,old=None):
         data.extend(b'\0'*((-len(data))%4));off=len(data);data.extend(a.tobytes())
@@ -97,13 +97,13 @@ def _append_glb(s,attrs,f,meta):
     part=s.parts[0];prim=doc['meshes'][0]['primitives'][0]
     prim['attributes']={k:append(a,part.accessor_ids[k]) for k,a in sorted(attrs.items())}
     prim['indices']=append(np.asarray(f,'<u4').ravel())
-    doc['extras']=doc.get('extras',{})|{'ns18_preview':meta}
+    doc['extras']=doc.get('extras',{})|{preview_key:meta}
     doc['buffers'][0]['byteLength']=len(data);data.extend(b'\0'*((-len(data))%4))
     j=canonical(doc);j+=b' '*((-len(j))%4)
     return struct.pack('<4sII',b'glTF',2,28+len(j)+len(data))+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(data),b'BIN\0')+data
 
-def build(s,p):
-    idx,q,val,patch,protected,used,loop,poly,dv,ln,o,b,scale=contract(s,p)
+def build(s,p,*,contract_fn=contract,normal_policy=None,preview_key="ns18_preview"):
+    idx,q,val,patch,protected,used,loop,poly,dv,ln,o,b,scale=contract_fn(s,p)
     nv=len(q);attrs=s.parts[0].attrs
     touched=patch[(val[s.faces[patch]]>0).any(1)]
     touched_vertices=np.unique(s.faces[touched])
@@ -173,6 +173,10 @@ def build(s,p):
     need(link_audit(newf,len(v))==0,'stitched vertex links')
     need(all(audit[k]==idx.audit[k] for k in ('components','euler')),'unexpected topology intent')
     need(all(np.array_equal(a[:nv],attrs[k]) for k,a in final_attrs.items()),'original vertex prefix')
+    normal_audit=None
+    if normal_policy is not None:
+        normal_audit=normal_policy(s,idx,patch,protected,touched,loop,v,newf,final_attrs)
+        need(all(np.array_equal(a[:nv],attrs[k]) for k,a in final_attrs.items() if k!='NORMAL'),'original nonnormal vertex prefix')
     need(np.array_equal(newf[:len(kept)],s.faces[kept]),'outside face IDs')
     # Projected cap is sign-preserving as a piecewise-linear lift. Check actual
     # face normals vs parent and volume orientation after float storage.
@@ -184,11 +188,12 @@ def build(s,p):
         outside_parent_faces=out_origin,cap_parent_faces=in_origin,original_vertex_count=nv,new_vertices=records,
         interface_loop=cut_loop,interface_edges=len(boundary),exact_original_zero_edges=int(exact_edges),zero_faces_stationary=zero_faces,
         fixed_outer_loop=loop.tolist(),audit_before=idx.audit,audit_after=audit,clearance_candidates=nearby,authorized=False)
-    raw=_append_glb(s,final_attrs,newf,dict(source_sha256=s.source_sha256,proposal_sha256=digest(p),certificate_sha256=digest(cert),authorized=False))
+    if normal_audit is not None:cert['normal_audit']=normal_audit
+    raw=_append_glb(s,final_attrs,newf,dict(source_sha256=s.source_sha256,proposal_sha256=digest(p),certificate_sha256=digest(cert),authorized=False),preview_key)
     return dict(raw=raw,cert=cert,v=v,f=newf,q=coords,inside=inside,cap_start=len(kept)+len(outside),oldq=q,b=b,o=o,scale=scale)
 
-def request(s,p,model=None):
-    m=build(s,p) if model is None else model
+def request(s,p,model=None,*,build_fn=build,request_schema="ns18-range-request-v1"):
+    m=build_fn(s,p) if model is None else model
     d=np.asarray(p['directions']);local=d@m['b']
     obs=[(RayIndex(m['oldq'],s.faces,a),RayIndex(m['q'],m['f'],a)) for a in local]
     need(2*len(m['inside'])<=MAX_REQUEST,'range budget')
@@ -200,12 +205,12 @@ def request(s,p,model=None):
             need(before is not None and after is not None and abs(after)<TOL,'occluded or grazing cap sample')
             need(abs(before-after)>4*TOL,'change below range resolution')
             rows.append(dict(index=len(rows),cap_face=m['cap_start']+i,family=p['families'][k],point=(point*m['scale']@m['b'].T+m['o']).tolist(),direction=d[k].tolist(),before=before,prediction=after))
-    return dict(schema='ns18-range-request-v1',source_sha256=s.source_sha256,proposal_sha256=digest(p),candidate_sha256=sha(m['raw']),certificate_sha256=digest(m['cert']),rows=rows,authorized=False)
+    return dict(schema=request_schema,source_sha256=s.source_sha256,proposal_sha256=digest(p),candidate_sha256=sha(m['raw']),certificate_sha256=digest(m['cert']),rows=rows,authorized=False)
 
-def preview(s,p,q,res,expected_q,expected_res):
+def preview(s,p,q,res,expected_q,expected_res,*,build_fn=build,request_fn=request,response_schema="ns18-range-response-v1",receipt_schema="ns18-preview-v1"):
     need(digest(q)==expected_q and digest(res)==expected_res,'external range pins')
-    m=build(s,p);need(request(s,p,m)==q,'request replay')
-    need(isinstance(res,dict) and set(res)=={'schema','request_sha256','rows'} and res['schema']=='ns18-range-response-v1' and res['request_sha256']==expected_q,'range response binding')
+    m=build_fn(s,p);need(request_fn(s,p,m)==q,'request replay')
+    need(isinstance(res,dict) and set(res)=={'schema','request_sha256','rows'} and res['schema']==response_schema and res['request_sha256']==expected_q,'range response binding')
     need(isinstance(res['rows'],list) and len(res['rows'])==len(q['rows']),'range inventory')
     bad=[]
     for a,r in zip(q['rows'],res['rows']):
@@ -215,7 +220,7 @@ def preview(s,p,q,res,expected_q,expected_res):
         need(v is None or type(v) in (float,int) and np.isfinite(v),'range value')
         if v is None or abs(v-a['prediction'])+u>TOL or abs(v-a['before'])-u<=TOL:bad.append(a['index'])
     raw=None if bad else m['raw']
-    rec=dict(schema='ns18-preview-v1',source_sha256=s.source_sha256,proposal_sha256=digest(p),request_sha256=expected_q,response_sha256=expected_res,
+    rec=dict(schema=receipt_schema,source_sha256=s.source_sha256,proposal_sha256=digest(p),request_sha256=expected_q,response_sha256=expected_res,
         certificate=m['cert'],candidate_sha256=sha(raw) if raw is not None else None,unresolved=bad,status='overlay_only' if bad else 'unapproved_preview',
         authorized=False,physical_evidence=False)
     return rec|dict(sha256=digest(rec)),raw

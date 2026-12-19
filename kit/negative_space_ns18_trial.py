@@ -24,9 +24,9 @@ def mesh_glb(v,f,normal=False):
     j=canonical(d);j+=b' '*((-len(j))%4)
     return struct.pack('<4sII',b'glTF',2,28+len(j)+len(binary))+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(binary),b'BIN\0')+binary
 
-def fixture(family,seed):
+def fixture(family,seed,*,dense_n=101,dense_curve=False):
     core=PAIRED.get(family,family);rng=np.random.default_rng(seed);aligned=core in ('square_exact','square_zero_face','near_threshold')
-    n=101 if core=='dense' else 9;middle=n//2
+    n=dense_n if core=='dense' else 9;middle=n//2
     x=(np.arange(n)-middle)*.5;y=x.copy()
     if not aligned:
         x+=rng.uniform(-.035,.035,n);y+=rng.uniform(-.035,.035,n)
@@ -34,6 +34,7 @@ def fixture(family,seed):
     if aligned:slope=np.array([.125,-.0625])
     # Dense source is wider but retains a fixed local brush window.
     z=lambda x,y:.125+slope[0]*x+slope[1]*y+(.025*x*x-.018*y*y if not aligned and n<100 else 0)
+    if core=='dense' and dense_curve:z=lambda x,y:.125+slope[0]*x+slope[1]*y+.025*x*x/(1+x*x)-.018*y*y/(1+y*y)
     depth=.06 if core=='thin_wall' else (-4. if n>=100 else -.8)
     if core=='thin_wall':z=lambda x,y:np.full_like(x,.125)
     v,f,cells=slab(x,y,z,depth)

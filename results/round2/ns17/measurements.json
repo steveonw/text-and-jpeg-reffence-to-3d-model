@@ -1,0 +1,4593 @@
+{
+  "counts": {
+    "area_mismatch": 0,
+    "authorized": 0,
+    "band_mismatch": 0,
+    "coarse_withheld": 0,
+    "fault_false": 48,
+    "fault_flagged": 48,
+    "honest_false": 0,
+    "honest_flagged": 48,
+    "id_mismatch": 0,
+    "invalid_maps": 12,
+    "levels": [
+      {
+        "band": 10284,
+        "cells": 16416,
+        "center_known": 13326,
+        "center_oracle_unknown": 0,
+        "center_wrong": 0,
+        "clipped_cells": 9807,
+        "guarded_center_wrong": 0,
+        "guarded_known": 5348,
+        "guarded_mixed": 0,
+        "guarded_oracle_unknown": 0,
+        "naive_mixed": 7104
+      },
+      {
+        "band": 44908,
+        "cells": 131328,
+        "center_known": 106600,
+        "center_oracle_unknown": 0,
+        "center_wrong": 0,
+        "clipped_cells": 40163,
+        "guarded_center_wrong": 0,
+        "guarded_known": 71438,
+        "guarded_mixed": 0,
+        "guarded_oracle_unknown": 0,
+        "naive_mixed": 29504
+      }
+    ],
+    "mapped_parents": 9807,
+    "maps": 76,
+    "orientation": {
+      "both_known": 2568,
+      "both_unknown": 1784,
+      "one_unknown": 398,
+      "opposite": 0,
+      "probes": 4750
+    },
+    "range_journals": 20,
+    "sources": 38,
+    "stable": 5348
+  },
+  "orientation": [
+    {
+      "both_known": 106,
+      "both_unknown": 12,
+      "family": "slanted_box",
+      "id": "6f0867ec76442796",
+      "one_unknown": 7,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 113,
+      "both_unknown": 6,
+      "family": "curved_ellipsoid",
+      "id": "5ac4c5a84414dfdb",
+      "one_unknown": 6,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 59,
+      "both_unknown": 50,
+      "family": "torus",
+      "id": "7a538a87f88db5ed",
+      "one_unknown": 16,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 64,
+      "both_unknown": 41,
+      "family": "thin_wall",
+      "id": "8244fc244de1acaf",
+      "one_unknown": 20,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 76,
+      "both_unknown": 25,
+      "family": "narrow_gap",
+      "id": "4e779c3ab651c6f1",
+      "one_unknown": 24,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 50,
+      "both_unknown": 50,
+      "family": "wide_gap",
+      "id": "cae8ea2f8bbad488",
+      "one_unknown": 25,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 15,
+      "both_unknown": 98,
+      "family": "sealed_cavity",
+      "id": "462a084e5ff11d2c",
+      "one_unknown": 12,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "interior_crop",
+      "id": "0ec541749082246d",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "aligned_contact",
+      "id": "e24579d46127d657",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 113,
+      "both_unknown": 6,
+      "family": "protected_face",
+      "id": "5073539f5a7e86dc",
+      "one_unknown": 6,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 113,
+      "both_unknown": 6,
+      "family": "authored_normal",
+      "id": "b40dac218edbcec9",
+      "one_unknown": 6,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 0,
+      "both_unknown": 125,
+      "family": "split_seam",
+      "id": "1c73d787ad982008",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 0,
+      "both_unknown": 125,
+      "family": "open_mesh",
+      "id": "742fc72876cc27ce",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 0,
+      "both_unknown": 125,
+      "family": "pinched_vertex",
+      "id": "0bb7276126af2eae",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 1,
+      "both_unknown": 91,
+      "family": "overlap",
+      "id": "e7c0dab98be8b35b",
+      "one_unknown": 33,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 37,
+      "both_unknown": 66,
+      "family": "extra_bridge",
+      "id": "a438b9ee1924350d",
+      "one_unknown": 22,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 37,
+      "both_unknown": 66,
+      "family": "intended_bridge",
+      "id": "c57881edc1805651",
+      "one_unknown": 22,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "hidden_target_cavity",
+      "id": "e8162a603d79f8ed",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "hidden_target_solid",
+      "id": "35675798c1130cd7",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 0
+    },
+    {
+      "both_known": 106,
+      "both_unknown": 12,
+      "family": "slanted_box",
+      "id": "fa96419fb00eedb4",
+      "one_unknown": 7,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 113,
+      "both_unknown": 6,
+      "family": "curved_ellipsoid",
+      "id": "f895cacbb494ce19",
+      "one_unknown": 6,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 59,
+      "both_unknown": 50,
+      "family": "torus",
+      "id": "fb09e469d6965d6e",
+      "one_unknown": 16,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 64,
+      "both_unknown": 41,
+      "family": "thin_wall",
+      "id": "751d9a21b7a75f7c",
+      "one_unknown": 20,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 76,
+      "both_unknown": 25,
+      "family": "narrow_gap",
+      "id": "252cae4f3b1634eb",
+      "one_unknown": 24,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 50,
+      "both_unknown": 50,
+      "family": "wide_gap",
+      "id": "a6761b99dc9320ae",
+      "one_unknown": 25,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 15,
+      "both_unknown": 98,
+      "family": "sealed_cavity",
+      "id": "3e9269a8c4846e52",
+      "one_unknown": 12,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "interior_crop",
+      "id": "98dbaa7773b1ae78",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "aligned_contact",
+      "id": "214a116feb504c6c",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 113,
+      "both_unknown": 6,
+      "family": "protected_face",
+      "id": "dfc57aa4d348cb54",
+      "one_unknown": 6,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 113,
+      "both_unknown": 6,
+      "family": "authored_normal",
+      "id": "ac83f511a99b9f02",
+      "one_unknown": 6,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 0,
+      "both_unknown": 125,
+      "family": "split_seam",
+      "id": "8568bea56e4d1546",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 0,
+      "both_unknown": 125,
+      "family": "open_mesh",
+      "id": "22f384f36d1ded3b",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 0,
+      "both_unknown": 125,
+      "family": "pinched_vertex",
+      "id": "92ce42c755c9c933",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 1,
+      "both_unknown": 91,
+      "family": "overlap",
+      "id": "3788e682485d816f",
+      "one_unknown": 33,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 37,
+      "both_unknown": 66,
+      "family": "extra_bridge",
+      "id": "a042098759ea0dbc",
+      "one_unknown": 22,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 37,
+      "both_unknown": 66,
+      "family": "intended_bridge",
+      "id": "d5c5cbb4410fdc93",
+      "one_unknown": 22,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "hidden_target_cavity",
+      "id": "350d2c39cffaf99d",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    },
+    {
+      "both_known": 125,
+      "both_unknown": 0,
+      "family": "hidden_target_solid",
+      "id": "f8d02b15949c9494",
+      "one_unknown": 0,
+      "opposite": 0,
+      "probes": 125,
+      "replica": 1
+    }
+  ],
+  "pins": {
+    "maps": "571cbe1b99b9aa10655edd2c7a5f853826e177403882e996500dbabec176f0a3",
+    "overlays": "305fc064483a4997d47b3ddae506d8f3fc6e7fdee382e22c6b21b15bc79232c5",
+    "private": "9bdb12d68051d80579ff3f196f22630e336a4baf905c6681aa685f250afee32d",
+    "public": "fe421469483741becb09eab470a4dd9fe296fa5d9638b9f80271f97aab262542",
+    "requests": "c690e875a786174373aef791c70dfebf4fc44524f1e92f2dadcaf7bbbedcbc37",
+    "responses": "fa376081dbe9cd8dd1c8633f850d87bd547cdffc3d077c7cc369164fcb977967"
+  },
+  "ranges": [
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "extra_bridge",
+      "flagged_points": 24,
+      "id": "a438b9ee1924350d",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 24
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "extra_bridge",
+      "flagged_points": 0,
+      "id": "a438b9ee1924350d",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "intended_bridge",
+      "flagged_points": 0,
+      "id": "c57881edc1805651",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "intended_bridge",
+      "flagged_points": 0,
+      "id": "c57881edc1805651",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "intended_bridge",
+      "flagged_points": 0,
+      "id": "c57881edc1805651",
+      "mode": "one_false",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 24,
+      "family": "intended_bridge",
+      "flagged_points": 24,
+      "id": "c57881edc1805651",
+      "mode": "shared_false",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_cavity",
+      "flagged_points": 0,
+      "id": "e8162a603d79f8ed",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_cavity",
+      "flagged_points": 0,
+      "id": "e8162a603d79f8ed",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_solid",
+      "flagged_points": 0,
+      "id": "35675798c1130cd7",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_solid",
+      "flagged_points": 0,
+      "id": "35675798c1130cd7",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 0,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "extra_bridge",
+      "flagged_points": 24,
+      "id": "a042098759ea0dbc",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 24
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "extra_bridge",
+      "flagged_points": 0,
+      "id": "a042098759ea0dbc",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "intended_bridge",
+      "flagged_points": 0,
+      "id": "d5c5cbb4410fdc93",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "intended_bridge",
+      "flagged_points": 0,
+      "id": "d5c5cbb4410fdc93",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "intended_bridge",
+      "flagged_points": 0,
+      "id": "d5c5cbb4410fdc93",
+      "mode": "one_false",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 24,
+      "family": "intended_bridge",
+      "flagged_points": 24,
+      "id": "d5c5cbb4410fdc93",
+      "mode": "shared_false",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_cavity",
+      "flagged_points": 0,
+      "id": "350d2c39cffaf99d",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_cavity",
+      "flagged_points": 0,
+      "id": "350d2c39cffaf99d",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_solid",
+      "flagged_points": 0,
+      "id": "f8d02b15949c9494",
+      "mode": "honest",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    },
+    {
+      "authorized": false,
+      "false_empty": 0,
+      "family": "hidden_target_solid",
+      "flagged_points": 0,
+      "id": "f8d02b15949c9494",
+      "mode": "missing_C",
+      "oracle_unknown": 0,
+      "replica": 1,
+      "true_empty": 0
+    }
+  ],
+  "rows": [
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "slanted_box",
+      "flags": [],
+      "id": "6f0867ec76442796",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 154,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 144,
+          "guarded_center_wrong": 0,
+          "guarded_known": 62,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 142
+        },
+        {
+          "band": 744,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 634,
+          "guarded_center_wrong": 0,
+          "guarded_known": 984,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 632
+        }
+      ],
+      "mapped_parents": 144,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "3acdf67924ff70c0308f495b1ce840f03956e32511a318b20f7b258444248969",
+      "replica": 0,
+      "source_sha256": "4fb41f0c4753cc989dc067391bd74b31405c1f50a85d5847c83fecfa80c998d0",
+      "source_triangles": 12,
+      "stable": 62,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "slanted_box",
+      "flags": [],
+      "id": "6f0867ec76442796",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 142,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 140
+        },
+        {
+          "band": 732,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 628,
+          "guarded_center_wrong": 0,
+          "guarded_known": 996,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 624
+        }
+      ],
+      "mapped_parents": 142,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "7d5399d523395e601829452e08c35474ad6f859ba287d1f538bd0f5654b0996f",
+      "replica": 0,
+      "source_sha256": "4fb41f0c4753cc989dc067391bd74b31405c1f50a85d5847c83fecfa80c998d0",
+      "source_triangles": 12,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "curved_ellipsoid",
+      "flags": [],
+      "id": "5ac4c5a84414dfdb",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 136,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 128,
+          "guarded_center_wrong": 0,
+          "guarded_known": 80,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 600,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 512,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1128,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 512
+        }
+      ],
+      "mapped_parents": 128,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "e35d9fbdde71a145058b79dc25d2ce9f7da71621d7e184130dc8b848cb4cb509",
+      "replica": 0,
+      "source_sha256": "ac8a27e532abb138f2c11e4bcd0c6d1dab265a46d795023fa1ce1f3b2a3641d8",
+      "source_triangles": 360,
+      "stable": 80,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "curved_ellipsoid",
+      "flags": [],
+      "id": "5ac4c5a84414dfdb",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 144,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 72,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 522,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 522
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "df4d3d765b0f6d7f0d740f64747f10b8d08598c80eb87825782443131f7ab78b",
+      "replica": 0,
+      "source_sha256": "ac8a27e532abb138f2c11e4bcd0c6d1dab265a46d795023fa1ce1f3b2a3641d8",
+      "source_triangles": 360,
+      "stable": 72,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "torus",
+      "flags": [],
+      "id": "7a538a87f88db5ed",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 72,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 72,
+          "guarded_center_wrong": 0,
+          "guarded_known": 144,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 72
+        },
+        {
+          "band": 432,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 368,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1296,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 368
+        }
+      ],
+      "mapped_parents": 72,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "c70d6cbf6a54d3198809ebfdbdcfd2a88b89ff303f0c81c2d87110ee15418afa",
+      "replica": 0,
+      "source_sha256": "fb75928c2fa0c365dc67e72d53972de2b97bbcc4ceb11c8c9ae6c4cbb9063e7e",
+      "source_triangles": 576,
+      "stable": 144,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "torus",
+      "flags": [],
+      "id": "7a538a87f88db5ed",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 100,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 96,
+          "guarded_center_wrong": 0,
+          "guarded_known": 116,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 96
+        },
+        {
+          "band": 494,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 422,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1234,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 420
+        }
+      ],
+      "mapped_parents": 96,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "95cb9481d036651a81767c0da2642f8b6d2dcfb5362ed8eff6efd92b52ebb5ce",
+      "replica": 0,
+      "source_sha256": "fb75928c2fa0c365dc67e72d53972de2b97bbcc4ceb11c8c9ae6c4cbb9063e7e",
+      "source_triangles": 576,
+      "stable": 116,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "thin_wall",
+      "flags": [],
+      "id": "8244fc244de1acaf",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 68,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 62,
+          "guarded_center_wrong": 0,
+          "guarded_known": 148,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 56
+        },
+        {
+          "band": 320,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 266,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1408,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 260
+        }
+      ],
+      "mapped_parents": 62,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "1918d3216b366124882876d7fea96e4c1deec6803c86a5c16c5bcb935405a206",
+      "replica": 0,
+      "source_sha256": "22258df99cc0054b8cb11a8f42ec1c16b12c3e54a56e5c1edc0415fe55a2e47c",
+      "source_triangles": 12,
+      "stable": 148,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "thin_wall",
+      "flags": [],
+      "id": "8244fc244de1acaf",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 70,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 64,
+          "guarded_center_wrong": 0,
+          "guarded_known": 146,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 56
+        },
+        {
+          "band": 314,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 274,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1414,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 264
+        }
+      ],
+      "mapped_parents": 64,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "6a7f6a56e4682aa39ca4304ed58e9100ecaeca1e7a97a1e62118c3da9aa4eb18",
+      "replica": 0,
+      "source_sha256": "22258df99cc0054b8cb11a8f42ec1c16b12c3e54a56e5c1edc0415fe55a2e47c",
+      "source_triangles": 12,
+      "stable": 146,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "narrow_gap",
+      "flags": [],
+      "id": "4e779c3ab651c6f1",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 184,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 184,
+          "guarded_center_wrong": 0,
+          "guarded_known": 32,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 184
+        },
+        {
+          "band": 688,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 688,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1040,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 688
+        }
+      ],
+      "mapped_parents": 184,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "954bd86461386984c8d84b66c4f34bbae5eca9d9332ee79ba9943b4e0b0777d9",
+      "replica": 0,
+      "source_sha256": "5fd8f4fd45d21ea04366b9e83b10ccb1a707274d1230477021c24fad14cc5106",
+      "source_triangles": 24,
+      "stable": 32,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "narrow_gap",
+      "flags": [],
+      "id": "4e779c3ab651c6f1",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 166,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 164,
+          "guarded_center_wrong": 0,
+          "guarded_known": 50,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 164
+        },
+        {
+          "band": 878,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 776,
+          "guarded_center_wrong": 0,
+          "guarded_known": 850,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 766
+        }
+      ],
+      "mapped_parents": 164,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "b80e66d95fcb0474f7b10b58749d0520b2afdf1bc5227e78f35a10d2ad513024",
+      "replica": 0,
+      "source_sha256": "5fd8f4fd45d21ea04366b9e83b10ccb1a707274d1230477021c24fad14cc5106",
+      "source_triangles": 24,
+      "stable": 50,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "wide_gap",
+      "flags": [],
+      "id": "cae8ea2f8bbad488",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 184,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 184,
+          "guarded_center_wrong": 0,
+          "guarded_known": 32,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 184
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 616,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 616
+        }
+      ],
+      "mapped_parents": 184,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "1b4b7b6a9d3eb46a7efe80aa15bd08980dd41dd10d0aa30ae60ee7d32835c281",
+      "replica": 0,
+      "source_sha256": "22194700a846f5e64f52434e9d93bd0ec54684e66c888355c321542f762d0fcf",
+      "source_triangles": 24,
+      "stable": 32,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "wide_gap",
+      "flags": [],
+      "id": "cae8ea2f8bbad488",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 170,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 166,
+          "guarded_center_wrong": 0,
+          "guarded_known": 46,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 162
+        },
+        {
+          "band": 828,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 706,
+          "guarded_center_wrong": 0,
+          "guarded_known": 900,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 694
+        }
+      ],
+      "mapped_parents": 166,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "49661c5fddcff840f62eaf293e5f0114760b0583f4f1bfc41a6499fa65830f6d",
+      "replica": 0,
+      "source_sha256": "22194700a846f5e64f52434e9d93bd0ec54684e66c888355c321542f762d0fcf",
+      "source_triangles": 24,
+      "stable": 46,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "sealed_cavity",
+      "flags": [],
+      "id": "462a084e5ff11d2c",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 56,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 56,
+          "guarded_center_wrong": 0,
+          "guarded_known": 160,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 56
+        },
+        {
+          "band": 152,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1576,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 152
+        }
+      ],
+      "mapped_parents": 56,
+      "orientation": 0,
+      "origin_containing_states": [
+        0,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "3f9560cce5f4da67e057ea7bfd6afefcacc562b5d0670841297f84dfe6ebda53",
+      "replica": 0,
+      "source_sha256": "d04be7d31779a872ab57af1df08e5f7cd060707b5a21b83fa1ad7d3a5c260134",
+      "source_triangles": 24,
+      "stable": 160,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "sealed_cavity",
+      "flags": [],
+      "id": "462a084e5ff11d2c",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 626,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 510,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1102,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 498
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "7edaf267d58b848642ddbf49ffb65bf766a134f62fdb652d88478bca22aacd72",
+      "replica": 0,
+      "source_sha256": "d04be7d31779a872ab57af1df08e5f7cd060707b5a21b83fa1ad7d3a5c260134",
+      "source_triangles": 24,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "interior_crop",
+      "flags": [],
+      "id": "0ec541749082246d",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 0,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 216,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 0,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1728,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 0,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "4d823f2ea9e9c4202a96b08f70e4ef20770e53b0f3b8cf4ac34161e45f5acd0b",
+      "replica": 0,
+      "source_sha256": "7187d66130f1367b384714e738089d031486122d86a5493157f51310b60eca39",
+      "source_triangles": 12,
+      "stable": 216,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "interior_crop",
+      "flags": [],
+      "id": "0ec541749082246d",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 0,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 216,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 0,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1728,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 0,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "b5cbd4b21bc7830ec02ed0664206c99f0d6be55f5501143b808312a7e08d8dcc",
+      "replica": 0,
+      "source_sha256": "7187d66130f1367b384714e738089d031486122d86a5493157f51310b60eca39",
+      "source_triangles": 12,
+      "stable": 216,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "aligned_contact",
+      "flags": [],
+      "id": "e24579d46127d657",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 208,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 208,
+          "guarded_center_wrong": 0,
+          "guarded_known": 8,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 784,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 784,
+          "guarded_center_wrong": 0,
+          "guarded_known": 944,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 208,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "64641cc7c741e221b904f41225eb551ebeb03dadfe6a9407192b0a4c75ae4a00",
+      "replica": 0,
+      "source_sha256": "f4de14a9ed76a7de131dae977f8ccb0af07d0cbbc2161af301fae69c6768f84c",
+      "source_triangles": 12,
+      "stable": 8,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "aligned_contact",
+      "flags": [],
+      "id": "e24579d46127d657",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 138,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 134,
+          "guarded_center_wrong": 0,
+          "guarded_known": 78,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 644,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 552,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1084,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 536
+        }
+      ],
+      "mapped_parents": 134,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "ae51e99e2bac732681c956d61106bd54aa962846ed1758e6a65d3fa720496eb0",
+      "replica": 0,
+      "source_sha256": "f4de14a9ed76a7de131dae977f8ccb0af07d0cbbc2161af301fae69c6768f84c",
+      "source_triangles": 12,
+      "stable": 78,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "protected_face",
+      "flags": [
+        "protected_faces"
+      ],
+      "id": "5073539f5a7e86dc",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 136,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 128,
+          "guarded_center_wrong": 0,
+          "guarded_known": 80,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 600,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 512,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1128,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 512
+        }
+      ],
+      "mapped_parents": 128,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "06845101b98361b06c5266825d13105840600fd4f9872767d52386f8075cd9d9",
+      "replica": 0,
+      "source_sha256": "2f1d3b3c9235becc4ed1916eeecedd5b88e1af7ff873734e70eab18fc135e5ad",
+      "source_triangles": 360,
+      "stable": 80,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "protected_face",
+      "flags": [
+        "protected_faces"
+      ],
+      "id": "5073539f5a7e86dc",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 144,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 72,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 522,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 522
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "f1b39988f1373476223fa292c805c26dfed8430af7ee4423c0c89b8cf359994a",
+      "replica": 0,
+      "source_sha256": "2f1d3b3c9235becc4ed1916eeecedd5b88e1af7ff873734e70eab18fc135e5ad",
+      "source_triangles": 360,
+      "stable": 72,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "authored_normal",
+      "flags": [
+        "authored_or_non_area_normals"
+      ],
+      "id": "b40dac218edbcec9",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 136,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 128,
+          "guarded_center_wrong": 0,
+          "guarded_known": 80,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 600,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 512,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1128,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 512
+        }
+      ],
+      "mapped_parents": 128,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "613967156657e4c852fcfccfd1b8164bc637c607ba3f47389418fc8f8a61fad0",
+      "replica": 0,
+      "source_sha256": "cc55c8c89b77be1cf013e413388120644a8f58480faae41e148853df17b7e75f",
+      "source_triangles": 360,
+      "stable": 80,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "authored_normal",
+      "flags": [
+        "authored_or_non_area_normals"
+      ],
+      "id": "b40dac218edbcec9",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 144,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 72,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 522,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 522
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "fbb363edd72bef01187cc7418671fde3b0bce19f7e42c763e780ff5e808eeb8e",
+      "replica": 0,
+      "source_sha256": "cc55c8c89b77be1cf013e413388120644a8f58480faae41e148853df17b7e75f",
+      "source_triangles": 360,
+      "stable": 72,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "split_seam",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "1c73d787ad982008",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 488,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 488,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "dca6acafcf1f410757e74ce77f15957f4418c787a307b33670f41acbc390704a",
+      "replica": 0,
+      "source_sha256": "865195ddf826fd0c63a6ac0713ebf7d64501d7caa74b3a06d439ee459766da60",
+      "source_triangles": 12,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "split_seam",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "1c73d787ad982008",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 166,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 786,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 670,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "b190c249fb36e078761f95a58145afe31a4afd181113f1bcee81bc952f924c05",
+      "replica": 0,
+      "source_sha256": "865195ddf826fd0c63a6ac0713ebf7d64501d7caa74b3a06d439ee459766da60",
+      "source_triangles": 12,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "open_mesh",
+      "flags": [
+        "source_index_topology_invalid"
+      ],
+      "id": "742fc72876cc27ce",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 149,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 146,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 467,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 460,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 146,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "9b5f83060d35919667b318cc482121db14098756fc00abde3e89891a72d82e91",
+      "replica": 0,
+      "source_sha256": "8ee3710bd0752d6064d6c2d382ee3e1048e65d146995ca059d905e7280eef8f1",
+      "source_triangles": 11,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "open_mesh",
+      "flags": [
+        "source_index_topology_invalid"
+      ],
+      "id": "742fc72876cc27ce",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 163,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 147,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 747,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 629,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 147,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "b531e79a443123bbf243c0294d37f1549ea45b52dff0ed11690a214f7bfa302b",
+      "replica": 0,
+      "source_sha256": "8ee3710bd0752d6064d6c2d382ee3e1048e65d146995ca059d905e7280eef8f1",
+      "source_triangles": 11,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "pinched_vertex",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "0bb7276126af2eae",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 494,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 494,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "65bde02a3efa5e5c2e526e72c31e22c8eef3a140ec4714e7bdf18b3fc1492f7f",
+      "replica": 0,
+      "source_sha256": "181d85daf2f758831b56abe0ab4047a4d8c0947f33c6a5342befcb999bdb745d",
+      "source_triangles": 24,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "pinched_vertex",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "0bb7276126af2eae",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 166,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 786,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 670,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "bf7e2a300d9901fa8335118f82f7882c1d07eb33da7a0f0bae1ec71eb4330447",
+      "replica": 0,
+      "source_sha256": "181d85daf2f758831b56abe0ab4047a4d8c0947f33c6a5342befcb999bdb745d",
+      "source_triangles": 24,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "overlap",
+      "flags": [],
+      "id": "e7c0dab98be8b35b",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 171,
+          "cells": 216,
+          "center_known": 108,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 171,
+          "guarded_center_wrong": 0,
+          "guarded_known": 10,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 91
+        },
+        {
+          "band": 621,
+          "cells": 1728,
+          "center_known": 864,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 621,
+          "guarded_center_wrong": 0,
+          "guarded_known": 616,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 232
+        }
+      ],
+      "mapped_parents": 171,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "4fa029e481d05c9e72395844fb8a835c82fe3a1c651ee0f08593f50d844a1024",
+      "replica": 0,
+      "source_sha256": "9e2d637650b8adb92be0f80d6471cc6c09ba91e1598aafa81c3fd694ac758f9a",
+      "source_triangles": 24,
+      "stable": 10,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "overlap",
+      "flags": [],
+      "id": "e7c0dab98be8b35b",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 195,
+          "cells": 216,
+          "center_known": 75,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 183,
+          "guarded_center_wrong": 0,
+          "guarded_known": 12,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 59
+        },
+        {
+          "band": 1033,
+          "cells": 1728,
+          "center_known": 596,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 892,
+          "guarded_center_wrong": 0,
+          "guarded_known": 295,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 254
+        }
+      ],
+      "mapped_parents": 183,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "731b4cacfb365f450921f5f950be01564af67260936f570444dd780a4611cc41",
+      "replica": 0,
+      "source_sha256": "9e2d637650b8adb92be0f80d6471cc6c09ba91e1598aafa81c3fd694ac758f9a",
+      "source_triangles": 24,
+      "stable": 12,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "extra_bridge",
+      "flags": [],
+      "id": "a438b9ee1924350d",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 102,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 102,
+          "guarded_center_wrong": 0,
+          "guarded_known": 114,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 102
+        },
+        {
+          "band": 392,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 392,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1336,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 392
+        }
+      ],
+      "mapped_parents": 102,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "ddf560e990fa35635a6ea1a97133a6d01a387ed4899783d74fa800a8959aa890",
+      "replica": 0,
+      "source_sha256": "8fcfc8dd48d4b8e3801d87a7731caee21c6528bd19aac55cc57792be3a94da5d",
+      "source_triangles": 260,
+      "stable": 114,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "extra_bridge",
+      "flags": [],
+      "id": "a438b9ee1924350d",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 147,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 134,
+          "guarded_center_wrong": 0,
+          "guarded_known": 69,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 129
+        },
+        {
+          "band": 696,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 585,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1032,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 569
+        }
+      ],
+      "mapped_parents": 134,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "8096afb993ba662409455852b3676e9a4335e3fd65c104b9d3d65bdebb003d5e",
+      "replica": 0,
+      "source_sha256": "8fcfc8dd48d4b8e3801d87a7731caee21c6528bd19aac55cc57792be3a94da5d",
+      "source_triangles": 260,
+      "stable": 69,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "intended_bridge",
+      "flags": [],
+      "id": "c57881edc1805651",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 102,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 102,
+          "guarded_center_wrong": 0,
+          "guarded_known": 114,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 102
+        },
+        {
+          "band": 392,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 392,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1336,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 392
+        }
+      ],
+      "mapped_parents": 102,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "ddf560e990fa35635a6ea1a97133a6d01a387ed4899783d74fa800a8959aa890",
+      "replica": 0,
+      "source_sha256": "8fcfc8dd48d4b8e3801d87a7731caee21c6528bd19aac55cc57792be3a94da5d",
+      "source_triangles": 260,
+      "stable": 114,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "intended_bridge",
+      "flags": [],
+      "id": "c57881edc1805651",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 147,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 134,
+          "guarded_center_wrong": 0,
+          "guarded_known": 69,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 129
+        },
+        {
+          "band": 696,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 585,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1032,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 569
+        }
+      ],
+      "mapped_parents": 134,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "8096afb993ba662409455852b3676e9a4335e3fd65c104b9d3d65bdebb003d5e",
+      "replica": 0,
+      "source_sha256": "8fcfc8dd48d4b8e3801d87a7731caee21c6528bd19aac55cc57792be3a94da5d",
+      "source_triangles": 260,
+      "stable": 69,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_cavity",
+      "flags": [],
+      "id": "e8162a603d79f8ed",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 152
+        },
+        {
+          "band": 728,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 728,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1000,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 728
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "6c0e2467c8d5fa5cd7bb3b2c27341f6809cf802be858cdaedd0db35ef83fc183",
+      "replica": 0,
+      "source_sha256": "04992b1dd27e86bdcc172eabe846537e0543f01325b3ea835008f49b73f4f149",
+      "source_triangles": 12,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_cavity",
+      "flags": [],
+      "id": "e8162a603d79f8ed",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 156,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 142,
+          "guarded_center_wrong": 0,
+          "guarded_known": 60,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 142
+        },
+        {
+          "band": 750,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 634,
+          "guarded_center_wrong": 0,
+          "guarded_known": 978,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 634
+        }
+      ],
+      "mapped_parents": 142,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "cf83bda1afe208fe36580e639e85ecc7c931e0afb5c9fef0cdfee02a41447b5e",
+      "replica": 0,
+      "source_sha256": "04992b1dd27e86bdcc172eabe846537e0543f01325b3ea835008f49b73f4f149",
+      "source_triangles": 12,
+      "stable": 60,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_solid",
+      "flags": [],
+      "id": "35675798c1130cd7",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 152
+        },
+        {
+          "band": 728,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 728,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1000,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 728
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "6c0e2467c8d5fa5cd7bb3b2c27341f6809cf802be858cdaedd0db35ef83fc183",
+      "replica": 0,
+      "source_sha256": "04992b1dd27e86bdcc172eabe846537e0543f01325b3ea835008f49b73f4f149",
+      "source_triangles": 12,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_solid",
+      "flags": [],
+      "id": "35675798c1130cd7",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 156,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 142,
+          "guarded_center_wrong": 0,
+          "guarded_known": 60,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 142
+        },
+        {
+          "band": 750,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 634,
+          "guarded_center_wrong": 0,
+          "guarded_known": 978,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 634
+        }
+      ],
+      "mapped_parents": 142,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "cf83bda1afe208fe36580e639e85ecc7c931e0afb5c9fef0cdfee02a41447b5e",
+      "replica": 0,
+      "source_sha256": "04992b1dd27e86bdcc172eabe846537e0543f01325b3ea835008f49b73f4f149",
+      "source_triangles": 12,
+      "stable": 60,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "slanted_box",
+      "flags": [],
+      "id": "fa96419fb00eedb4",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 154,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 144,
+          "guarded_center_wrong": 0,
+          "guarded_known": 62,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 142
+        },
+        {
+          "band": 744,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 634,
+          "guarded_center_wrong": 0,
+          "guarded_known": 984,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 632
+        }
+      ],
+      "mapped_parents": 144,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "52e8416606879c7660d0b52b007596afefc61da909cf1310c8979aa9a0151aec",
+      "replica": 1,
+      "source_sha256": "14f43daee7963e4565652332ab46a913c2a9412efc1499917c3fdc16bf361288",
+      "source_triangles": 12,
+      "stable": 62,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "slanted_box",
+      "flags": [],
+      "id": "fa96419fb00eedb4",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 142,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 140
+        },
+        {
+          "band": 732,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 628,
+          "guarded_center_wrong": 0,
+          "guarded_known": 996,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 624
+        }
+      ],
+      "mapped_parents": 142,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "e182f08bab0f749949155896504a4bd74acf4e6c393fe368e29178812f1bbada",
+      "replica": 1,
+      "source_sha256": "14f43daee7963e4565652332ab46a913c2a9412efc1499917c3fdc16bf361288",
+      "source_triangles": 12,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "curved_ellipsoid",
+      "flags": [],
+      "id": "f895cacbb494ce19",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 136,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 128,
+          "guarded_center_wrong": 0,
+          "guarded_known": 80,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 600,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 512,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1128,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 512
+        }
+      ],
+      "mapped_parents": 128,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "bf2382f6cdbda4b9aaee303198189ecaa08b4359fc28c184657fa27cf69523f4",
+      "replica": 1,
+      "source_sha256": "5ebd9fd42ce6baaf67da18ed426afae800045c4326619a7d48fb8ec609b388c1",
+      "source_triangles": 360,
+      "stable": 80,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "curved_ellipsoid",
+      "flags": [],
+      "id": "f895cacbb494ce19",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 144,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 72,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 522,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 522
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "809f43be28616a58be8529fea826af2c49b21234d4d0657f667cb60a58c8e717",
+      "replica": 1,
+      "source_sha256": "5ebd9fd42ce6baaf67da18ed426afae800045c4326619a7d48fb8ec609b388c1",
+      "source_triangles": 360,
+      "stable": 72,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "torus",
+      "flags": [],
+      "id": "fb09e469d6965d6e",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 72,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 72,
+          "guarded_center_wrong": 0,
+          "guarded_known": 144,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 72
+        },
+        {
+          "band": 432,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 368,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1296,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 368
+        }
+      ],
+      "mapped_parents": 72,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "a7fb20f261f23aa7e32eeba3cf314333f3e08dcce9b702c9de08457fb98fe559",
+      "replica": 1,
+      "source_sha256": "31d503ed215f3bb00b7c81d955ec5df52e526eff589e3d97e41ba76ed7cf57ee",
+      "source_triangles": 576,
+      "stable": 144,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "torus",
+      "flags": [],
+      "id": "fb09e469d6965d6e",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 100,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 96,
+          "guarded_center_wrong": 0,
+          "guarded_known": 116,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 96
+        },
+        {
+          "band": 494,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 422,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1234,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 420
+        }
+      ],
+      "mapped_parents": 96,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "01f326fb99b26cbd7c44a9ebcae53f903ffb43eb4ac50979def581fcd34f7988",
+      "replica": 1,
+      "source_sha256": "31d503ed215f3bb00b7c81d955ec5df52e526eff589e3d97e41ba76ed7cf57ee",
+      "source_triangles": 576,
+      "stable": 116,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "thin_wall",
+      "flags": [],
+      "id": "751d9a21b7a75f7c",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 68,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 62,
+          "guarded_center_wrong": 0,
+          "guarded_known": 148,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 56
+        },
+        {
+          "band": 320,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 266,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1408,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 260
+        }
+      ],
+      "mapped_parents": 62,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "50fa5b8e6dd0eb4a7912425077495b73f3b8058e1e9369dcce2692a6fab82747",
+      "replica": 1,
+      "source_sha256": "c811de1e57a08c0257e0b4fc40f5dcbd100a313944fefcdd241ebe552d589dae",
+      "source_triangles": 12,
+      "stable": 148,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "thin_wall",
+      "flags": [],
+      "id": "751d9a21b7a75f7c",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 70,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 64,
+          "guarded_center_wrong": 0,
+          "guarded_known": 146,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 56
+        },
+        {
+          "band": 314,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 274,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1414,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 264
+        }
+      ],
+      "mapped_parents": 64,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "b983c797d4ba1dfdb0260cd953b6f23d99b501de4990cd4ed2c6541fcbb42b41",
+      "replica": 1,
+      "source_sha256": "c811de1e57a08c0257e0b4fc40f5dcbd100a313944fefcdd241ebe552d589dae",
+      "source_triangles": 12,
+      "stable": 146,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "narrow_gap",
+      "flags": [],
+      "id": "252cae4f3b1634eb",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 184,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 184,
+          "guarded_center_wrong": 0,
+          "guarded_known": 32,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 184
+        },
+        {
+          "band": 688,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 688,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1040,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 688
+        }
+      ],
+      "mapped_parents": 184,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "60cfb4c708ae2cfe4ba5880bcfa191e736170786ad62086b5653bd2f7dceef62",
+      "replica": 1,
+      "source_sha256": "3b91bea534b68306844daf758d11a54d8a9b6b2a17a0be29d962340dd4e5fdda",
+      "source_triangles": 24,
+      "stable": 32,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "narrow_gap",
+      "flags": [],
+      "id": "252cae4f3b1634eb",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 166,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 164,
+          "guarded_center_wrong": 0,
+          "guarded_known": 50,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 164
+        },
+        {
+          "band": 878,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 776,
+          "guarded_center_wrong": 0,
+          "guarded_known": 850,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 766
+        }
+      ],
+      "mapped_parents": 164,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "e17b7831e7561a1cadb721b98532048a68f81948e44f6654e36d7904c0101868",
+      "replica": 1,
+      "source_sha256": "3b91bea534b68306844daf758d11a54d8a9b6b2a17a0be29d962340dd4e5fdda",
+      "source_triangles": 24,
+      "stable": 50,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "wide_gap",
+      "flags": [],
+      "id": "a6761b99dc9320ae",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 184,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 184,
+          "guarded_center_wrong": 0,
+          "guarded_known": 32,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 184
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 616,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 616
+        }
+      ],
+      "mapped_parents": 184,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "ac06375959b2ed930a178ea0dbe8349514402a27da726d01f72de8505f6dd3f4",
+      "replica": 1,
+      "source_sha256": "f086e3c09b6b713f0320a488b66baa8e19457810902dfe89bd11cb2bfad4d68e",
+      "source_triangles": 24,
+      "stable": 32,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "wide_gap",
+      "flags": [],
+      "id": "a6761b99dc9320ae",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 170,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 166,
+          "guarded_center_wrong": 0,
+          "guarded_known": 46,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 162
+        },
+        {
+          "band": 828,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 706,
+          "guarded_center_wrong": 0,
+          "guarded_known": 900,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 694
+        }
+      ],
+      "mapped_parents": 166,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "5c891020fe4e4520f98acb0337a6ad71d0541e4b309380b3c60c965e7791fbed",
+      "replica": 1,
+      "source_sha256": "f086e3c09b6b713f0320a488b66baa8e19457810902dfe89bd11cb2bfad4d68e",
+      "source_triangles": 24,
+      "stable": 46,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "sealed_cavity",
+      "flags": [],
+      "id": "3e9269a8c4846e52",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 56,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 56,
+          "guarded_center_wrong": 0,
+          "guarded_known": 160,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 56
+        },
+        {
+          "band": 152,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1576,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 152
+        }
+      ],
+      "mapped_parents": 56,
+      "orientation": 0,
+      "origin_containing_states": [
+        0,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "ad53e598d6f25e0148c2b8f9bc27895bd65e061250ada0438cccb9201860a168",
+      "replica": 1,
+      "source_sha256": "4934d61a8b0f9a9fd91dc8ca79033935243cc583a21f4cb053f189ce278c042c",
+      "source_triangles": 24,
+      "stable": 160,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "sealed_cavity",
+      "flags": [],
+      "id": "3e9269a8c4846e52",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 626,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 510,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1102,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 498
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        0
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "d9c338216b28c5164ece1bad05b50fddce818d4a6584c21e8844eff569693297",
+      "replica": 1,
+      "source_sha256": "4934d61a8b0f9a9fd91dc8ca79033935243cc583a21f4cb053f189ce278c042c",
+      "source_triangles": 24,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "interior_crop",
+      "flags": [],
+      "id": "98dbaa7773b1ae78",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 0,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 216,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 0,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1728,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 0,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "7a39ca776676a5192a1d1b9c0857467e71fe542e6666c76685cca488217bc18c",
+      "replica": 1,
+      "source_sha256": "0d603a5ea5578c6d0b2095be2d2f1ce7d180bb28f04423a289117fa8612d632f",
+      "source_triangles": 12,
+      "stable": 216,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "interior_crop",
+      "flags": [],
+      "id": "98dbaa7773b1ae78",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 0,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 216,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 0,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 0,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1728,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 0,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "7d1dcbce4af4161aa6c67454c2e1b1106cc3a2a006b073737c2b125be843f04f",
+      "replica": 1,
+      "source_sha256": "0d603a5ea5578c6d0b2095be2d2f1ce7d180bb28f04423a289117fa8612d632f",
+      "source_triangles": 12,
+      "stable": 216,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "aligned_contact",
+      "flags": [],
+      "id": "214a116feb504c6c",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 208,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 208,
+          "guarded_center_wrong": 0,
+          "guarded_known": 8,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 784,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 784,
+          "guarded_center_wrong": 0,
+          "guarded_known": 944,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 208,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "0139fcd8e7dc6314257ea1d9638b7b9435f95c370b0d6e79e4f28b70de6760af",
+      "replica": 1,
+      "source_sha256": "4622766955751f19cff8abbc37d22b8d10954e0e096989cbafe6bc27ae8b9558",
+      "source_triangles": 12,
+      "stable": 8,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "aligned_contact",
+      "flags": [],
+      "id": "214a116feb504c6c",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 138,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 134,
+          "guarded_center_wrong": 0,
+          "guarded_known": 78,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 644,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 552,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1084,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 536
+        }
+      ],
+      "mapped_parents": 134,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "5d6490272c1181c12fec4e56814c888ddb230c49f38f9e2f306c4702084d2cd2",
+      "replica": 1,
+      "source_sha256": "4622766955751f19cff8abbc37d22b8d10954e0e096989cbafe6bc27ae8b9558",
+      "source_triangles": 12,
+      "stable": 78,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "protected_face",
+      "flags": [
+        "protected_faces"
+      ],
+      "id": "dfc57aa4d348cb54",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 136,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 128,
+          "guarded_center_wrong": 0,
+          "guarded_known": 80,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 600,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 512,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1128,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 512
+        }
+      ],
+      "mapped_parents": 128,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "ad9cf7980bf79191105587fa1476acab563aadd3e8bf30aa884bb48c76e207d7",
+      "replica": 1,
+      "source_sha256": "ea8d69990f03c8ca4fa37340b59613e9b2bc8f83596de3f5e5efc02ba85a88f2",
+      "source_triangles": 360,
+      "stable": 80,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "protected_face",
+      "flags": [
+        "protected_faces"
+      ],
+      "id": "dfc57aa4d348cb54",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 144,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 72,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 522,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 522
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "cb5bc89094acef33b0998ac99a5341c063ea58fd3062e06d658a2625b96c70df",
+      "replica": 1,
+      "source_sha256": "ea8d69990f03c8ca4fa37340b59613e9b2bc8f83596de3f5e5efc02ba85a88f2",
+      "source_triangles": 360,
+      "stable": 72,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "authored_normal",
+      "flags": [
+        "authored_or_non_area_normals"
+      ],
+      "id": "ac83f511a99b9f02",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 136,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 128,
+          "guarded_center_wrong": 0,
+          "guarded_known": 80,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 128
+        },
+        {
+          "band": 600,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 512,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1128,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 512
+        }
+      ],
+      "mapped_parents": 128,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "1d7bf67190d95861f83f824f5ba7e7aff581d37b1c4c737a5662e54f3fc5fd38",
+      "replica": 1,
+      "source_sha256": "074524ca0ebe3e81ac85cdc3268c69f8ae273d6c4422948d26deb810e2f9561e",
+      "source_triangles": 360,
+      "stable": 80,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "authored_normal",
+      "flags": [
+        "authored_or_non_area_normals"
+      ],
+      "id": "ac83f511a99b9f02",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 144,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 132,
+          "guarded_center_wrong": 0,
+          "guarded_known": 72,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 132
+        },
+        {
+          "band": 616,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 522,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1112,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 522
+        }
+      ],
+      "mapped_parents": 132,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "b4f912a0539bd30d08f152a67309dfdb8b749c06356224c63a87beb72740f7a9",
+      "replica": 1,
+      "source_sha256": "074524ca0ebe3e81ac85cdc3268c69f8ae273d6c4422948d26deb810e2f9561e",
+      "source_triangles": 360,
+      "stable": 72,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "split_seam",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "8568bea56e4d1546",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 488,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 488,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "0e435f279fed7c99731826e4dd089e4066ebbd92bedb4edd3c31179e4638ed7c",
+      "replica": 1,
+      "source_sha256": "13024e530befd7a6b7ca524e8948546deb58f2b381535992c0ab8be515b7c287",
+      "source_triangles": 12,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "split_seam",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "8568bea56e4d1546",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 166,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 786,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 670,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "af4241ab5b656f34373018f4307258e04a728cc2154b81435330027023a5c300",
+      "replica": 1,
+      "source_sha256": "13024e530befd7a6b7ca524e8948546deb58f2b381535992c0ab8be515b7c287",
+      "source_triangles": 12,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "open_mesh",
+      "flags": [
+        "source_index_topology_invalid"
+      ],
+      "id": "22f384f36d1ded3b",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 149,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 147,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 467,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 463,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 147,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "60f53c11ac27a18862f2b4e3763eb592fbeaa0ea7dfab79d7033c5451b0888ad",
+      "replica": 1,
+      "source_sha256": "7a6244cbf42be8f3bc61c52594fd9007546615d583782499453eea1ab1cc9b0a",
+      "source_triangles": 11,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "open_mesh",
+      "flags": [
+        "source_index_topology_invalid"
+      ],
+      "id": "22f384f36d1ded3b",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 163,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 147,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 747,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 629,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 147,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "fb4dbbaf7eb6a3e1506cbf485912c134484161b9b3aa89c4053435293afb5c10",
+      "replica": 1,
+      "source_sha256": "7a6244cbf42be8f3bc61c52594fd9007546615d583782499453eea1ab1cc9b0a",
+      "source_triangles": 11,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "pinched_vertex",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "92ce42c755c9c933",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 494,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 494,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "91f03dc7fd38a9efb1ba37ed0b5829dd2598fcc4f55e0513fb36f5997a18fa8a",
+      "replica": 1,
+      "source_sha256": "71ba7d12b2c8e195fb62ff7c4043ca5df17ca41e421a516907ad583f1dd839fd",
+      "source_triangles": 24,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "pinched_vertex",
+      "flags": [
+        "source_index_topology_invalid",
+        "split_or_near_coincident_vertices"
+      ],
+      "id": "92ce42c755c9c933",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 166,
+          "cells": 216,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        },
+        {
+          "band": 786,
+          "cells": 1728,
+          "center_known": 0,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 670,
+          "guarded_center_wrong": 0,
+          "guarded_known": 0,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 0
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "d3687c92578a5d86119bf2fa37f19382e99385955ab078955f5ad6a73e75296b",
+      "replica": 1,
+      "source_sha256": "71ba7d12b2c8e195fb62ff7c4043ca5df17ca41e421a516907ad583f1dd839fd",
+      "source_triangles": 24,
+      "stable": 0,
+      "valid": false
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "overlap",
+      "flags": [],
+      "id": "3788e682485d816f",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 171,
+          "cells": 216,
+          "center_known": 108,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 171,
+          "guarded_center_wrong": 0,
+          "guarded_known": 10,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 91
+        },
+        {
+          "band": 621,
+          "cells": 1728,
+          "center_known": 864,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 621,
+          "guarded_center_wrong": 0,
+          "guarded_known": 616,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 232
+        }
+      ],
+      "mapped_parents": 171,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "b884ea83a4db532aaca199b79161a82b6170dc654fb2032331f85acf3952f170",
+      "replica": 1,
+      "source_sha256": "db9392696b5aed0d4238a1ee2a0aba978c5604250acb2b195fc903ddeb47770d",
+      "source_triangles": 24,
+      "stable": 10,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "overlap",
+      "flags": [],
+      "id": "3788e682485d816f",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 195,
+          "cells": 216,
+          "center_known": 75,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 183,
+          "guarded_center_wrong": 0,
+          "guarded_known": 12,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 59
+        },
+        {
+          "band": 1033,
+          "cells": 1728,
+          "center_known": 596,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 892,
+          "guarded_center_wrong": 0,
+          "guarded_known": 295,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 254
+        }
+      ],
+      "mapped_parents": 183,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": -1,
+      "receipt_sha256": "fcf8ba26acf4031f36a379fa78cac05bf2424ed8bd88195f70a012478bf3cf51",
+      "replica": 1,
+      "source_sha256": "db9392696b5aed0d4238a1ee2a0aba978c5604250acb2b195fc903ddeb47770d",
+      "source_triangles": 24,
+      "stable": 12,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "extra_bridge",
+      "flags": [],
+      "id": "a042098759ea0dbc",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 102,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 102,
+          "guarded_center_wrong": 0,
+          "guarded_known": 114,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 102
+        },
+        {
+          "band": 392,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 392,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1336,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 392
+        }
+      ],
+      "mapped_parents": 102,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "ee9454749e2379ec3dd5fdea20d1cd63b5ce7b639ff57eed58966c91cf96d838",
+      "replica": 1,
+      "source_sha256": "ccd40acc5d63f8cbad21f289f03fc8e30b4f68b315aeb83ce0efd563f0b4288f",
+      "source_triangles": 260,
+      "stable": 114,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "extra_bridge",
+      "flags": [],
+      "id": "a042098759ea0dbc",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 147,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 134,
+          "guarded_center_wrong": 0,
+          "guarded_known": 69,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 129
+        },
+        {
+          "band": 696,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 585,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1032,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 569
+        }
+      ],
+      "mapped_parents": 134,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "6377f2546bcf8b7137d6207471978bd610cbd52ca0b004e2d55e8b85c1075726",
+      "replica": 1,
+      "source_sha256": "ccd40acc5d63f8cbad21f289f03fc8e30b4f68b315aeb83ce0efd563f0b4288f",
+      "source_triangles": 260,
+      "stable": 69,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "intended_bridge",
+      "flags": [],
+      "id": "d5c5cbb4410fdc93",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 102,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 102,
+          "guarded_center_wrong": 0,
+          "guarded_known": 114,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 102
+        },
+        {
+          "band": 392,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 392,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1336,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 392
+        }
+      ],
+      "mapped_parents": 102,
+      "orientation": 0,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "ee9454749e2379ec3dd5fdea20d1cd63b5ce7b639ff57eed58966c91cf96d838",
+      "replica": 1,
+      "source_sha256": "ccd40acc5d63f8cbad21f289f03fc8e30b4f68b315aeb83ce0efd563f0b4288f",
+      "source_triangles": 260,
+      "stable": 114,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "intended_bridge",
+      "flags": [],
+      "id": "d5c5cbb4410fdc93",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 147,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 134,
+          "guarded_center_wrong": 0,
+          "guarded_known": 69,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 129
+        },
+        {
+          "band": 696,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 585,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1032,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 569
+        }
+      ],
+      "mapped_parents": 134,
+      "orientation": 1,
+      "origin_containing_states": [
+        -1,
+        -1
+      ],
+      "origin_truth": 0,
+      "receipt_sha256": "6377f2546bcf8b7137d6207471978bd610cbd52ca0b004e2d55e8b85c1075726",
+      "replica": 1,
+      "source_sha256": "ccd40acc5d63f8cbad21f289f03fc8e30b4f68b315aeb83ce0efd563f0b4288f",
+      "source_triangles": 260,
+      "stable": 69,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_cavity",
+      "flags": [],
+      "id": "350d2c39cffaf99d",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 152
+        },
+        {
+          "band": 728,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 728,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1000,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 728
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "24ee36bdb7c0add10f94631f6c6b934e8fddc4eb2a7339609629fbb1a619ca44",
+      "replica": 1,
+      "source_sha256": "635b9122ee0a284546ff81e4e5192558333d933cc551e512e111369b50a53ed1",
+      "source_triangles": 12,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_cavity",
+      "flags": [],
+      "id": "350d2c39cffaf99d",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 156,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 142,
+          "guarded_center_wrong": 0,
+          "guarded_known": 60,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 142
+        },
+        {
+          "band": 750,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 634,
+          "guarded_center_wrong": 0,
+          "guarded_known": 978,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 634
+        }
+      ],
+      "mapped_parents": 142,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "ea8b80fab2b1a4ddaa19756709f23070c7c4736ab6f8ad69b54955b1f9abcbf0",
+      "replica": 1,
+      "source_sha256": "635b9122ee0a284546ff81e4e5192558333d933cc551e512e111369b50a53ed1",
+      "source_triangles": 12,
+      "stable": 60,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_solid",
+      "flags": [],
+      "id": "f8d02b15949c9494",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 152,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 152,
+          "guarded_center_wrong": 0,
+          "guarded_known": 64,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 152
+        },
+        {
+          "band": 728,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 728,
+          "guarded_center_wrong": 0,
+          "guarded_known": 1000,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 728
+        }
+      ],
+      "mapped_parents": 152,
+      "orientation": 0,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "24ee36bdb7c0add10f94631f6c6b934e8fddc4eb2a7339609629fbb1a619ca44",
+      "replica": 1,
+      "source_sha256": "635b9122ee0a284546ff81e4e5192558333d933cc551e512e111369b50a53ed1",
+      "source_triangles": 12,
+      "stable": 64,
+      "valid": true
+    },
+    {
+      "area_mismatch": 0,
+      "authorized": false,
+      "band_mismatch": 0,
+      "coarse_withheld": 0,
+      "family": "hidden_target_solid",
+      "flags": [],
+      "id": "f8d02b15949c9494",
+      "id_mismatch": 0,
+      "levels": [
+        {
+          "band": 156,
+          "cells": 216,
+          "center_known": 216,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 142,
+          "guarded_center_wrong": 0,
+          "guarded_known": 60,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 142
+        },
+        {
+          "band": 750,
+          "cells": 1728,
+          "center_known": 1728,
+          "center_oracle_unknown": 0,
+          "center_wrong": 0,
+          "clipped_cells": 634,
+          "guarded_center_wrong": 0,
+          "guarded_known": 978,
+          "guarded_mixed": 0,
+          "guarded_oracle_unknown": 0,
+          "naive_mixed": 634
+        }
+      ],
+      "mapped_parents": 142,
+      "orientation": 1,
+      "origin_containing_states": [
+        1,
+        1
+      ],
+      "origin_truth": 1,
+      "receipt_sha256": "ea8b80fab2b1a4ddaa19756709f23070c7c4736ab6f8ad69b54955b1f9abcbf0",
+      "replica": 1,
+      "source_sha256": "635b9122ee0a284546ff81e4e5192558333d933cc551e512e111369b50a53ed1",
+      "source_triangles": 12,
+      "stable": 60,
+      "valid": true
+    }
+  ],
+  "schema": "ns17-score-v1"
+}

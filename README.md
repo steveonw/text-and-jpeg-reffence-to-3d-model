@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**NS.3** tests a reversible evidence-bounded scale brush: [protocol and limits](docs/round2/STEP_NS3.md) · [68-case measurements](results/round2/ns3/measurements.json) · [extra acquisition audit](results/round2/ns3/acquisition.json). Direct rays avoid wrong removals under accurate masks but correlated bad masks can authorize false cuts; near-axis review with two independent training directions caught those tested. No production edit. Next: NS.4 evidence-driven additional acquisition.
+
 **NS.2** compares paint, grooves, blind cavities and connected holes using matched local geometric hypotheses, trusted masks, RGB and cast shadows. [Protocol and limits](docs/round2/STEP_NS2.md) · [Synthetic measurements](results/round2/ns2/measurements.json). Across 50 fresh cases the full arm accepted 23 correct classes and abstained on 27, but hypothetical cell errors remain: no geometry edits applied. Next: NS.3 evidence-bounded scale brush.
 
 **NS.1** adds [opt-in negative-space cutout policies and explicit evidence states](docs/round2/STEP_NS1.md). Legacy carving is unchanged; the flat-background mode is a conditional RGB hypothesis, not proof of a hole. Cropped and unavailable rays abstain. [Synthetic measurements](results/round2/ns1/measurements.json). Next: NS.2 local hypotheses; the separate 10A.1 deformation queue remains open.

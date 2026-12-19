@@ -1,0 +1,323 @@
+{
+  "arms": {
+    "direct-one": {
+      "extra_verdict": {
+        "accepted": 12,
+        "holdout_foreground_loss": 4,
+        "no_edit": 50
+      },
+      "mask": {
+        "clean": {
+          "affected": 10,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 22,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9361840453635655,
+          "missed": 21280,
+          "target": 31007,
+          "true_removed": 9727
+        },
+        "corrupted": {
+          "affected": 2,
+          "cases": 8,
+          "cases_with_false": 2,
+          "exact": 6,
+          "false_paths": 2,
+          "false_removed": 656,
+          "mean_iou": 0.9857638888888889,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict": {
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "target": 31007,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict_additional_vetoes": 12
+    },
+    "direct-two": {
+      "extra_verdict": {
+        "accepted": 10,
+        "holdout_foreground_loss": 4,
+        "no_edit": 52
+      },
+      "mask": {
+        "clean": {
+          "affected": 10,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9271119179783989,
+          "missed": 23910,
+          "target": 31007,
+          "true_removed": 7097
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict": {
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "target": 31007,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict_additional_vetoes": 10
+    },
+    "guided-one": {
+      "extra_verdict": {
+        "accepted": 7,
+        "holdout_foreground_loss": 4,
+        "no_edit": 55
+      },
+      "mask": {
+        "clean": {
+          "affected": 7,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 20,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.929442837733773,
+          "missed": 23531,
+          "target": 31007,
+          "true_removed": 7476
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict": {
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "target": 31007,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict_additional_vetoes": 7
+    },
+    "hypothesis": {
+      "extra_verdict": {
+        "accepted": 17,
+        "holdout_foreground_loss": 4,
+        "no_edit": 45
+      },
+      "mask": {
+        "clean": {
+          "affected": 17,
+          "cases": 58,
+          "cases_with_false": 4,
+          "exact": 27,
+          "false_paths": 0,
+          "false_removed": 384,
+          "mean_iou": 0.9388579589980077,
+          "missed": 19767,
+          "target": 31007,
+          "true_removed": 11240
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict": {
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "target": 31007,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict_additional_vetoes": 17
+    },
+    "no-edit": {
+      "extra_verdict": {
+        "no_edit": 66
+      },
+      "mask": {
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "target": 31007,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict": {
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "target": 31007,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "target": 0,
+          "true_removed": 0
+        }
+      },
+      "strict_additional_vetoes": 0
+    }
+  },
+  "protocol": {
+    "arms": [
+      "extra-mask-veto",
+      "extra-ray-required"
+    ],
+    "decision": "review only original holdout-passed transactions; never restore vetoed, rerank, split, or add cells",
+    "masks": "synthetic accurate review acquisition; unavailable stays unavailable; no test on corrupt extra views",
+    "schema": "ns3-review-v1",
+    "views": {
+      "ns3_bottom_offset": [
+        -0.16,
+        -1.0,
+        0.11
+      ],
+      "ns3_top_offset": [
+        0.12,
+        1.0,
+        -0.17
+      ]
+    }
+  }
+}

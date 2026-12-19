@@ -1,0 +1,1033 @@
+{
+  "arms": {
+    "direct-one": {
+      "all_rows": 68,
+      "exact_rollbacks": 68,
+      "final": {
+        "all_consistent_truth": {
+          "affected": 16,
+          "cases": 66,
+          "cases_with_false": 6,
+          "exact": 24,
+          "false_paths": 6,
+          "false_removed": 3936,
+          "mean_iou": 0.933565777238689,
+          "missed": 21280,
+          "new_train_loss": 0,
+          "removed": 13663,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 9727
+        },
+        "clean": {
+          "affected": 10,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 22,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9361840453635655,
+          "missed": 21280,
+          "new_train_loss": 0,
+          "removed": 9727,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 9727
+        },
+        "corrupted": {
+          "affected": 6,
+          "cases": 8,
+          "cases_with_false": 6,
+          "exact": 2,
+          "false_paths": 6,
+          "false_removed": 3936,
+          "mean_iou": 0.9145833333333333,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 3936,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 4,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9025648539681616,
+          "missed": 5524,
+          "new_train_loss": 0,
+          "removed": 2247,
+          "target": 7771,
+          "true_paths": 4,
+          "true_removed": 2247
+        }
+      },
+      "holdout": {
+        "accepted": 16,
+        "holdout_unavailable": 2,
+        "no_edit": 50
+      },
+      "limit_hits": 0,
+      "max_strokes": 10,
+      "rejected_reasons": {
+        "new_solid_disconnection": 5,
+        "new_train_foreground_loss": 5
+      },
+      "train": {
+        "all_consistent_truth": {
+          "affected": 18,
+          "cases": 66,
+          "cases_with_false": 8,
+          "exact": 22,
+          "false_paths": 8,
+          "false_removed": 6736,
+          "mean_iou": 0.926200457373369,
+          "missed": 21280,
+          "new_train_loss": 0,
+          "removed": 16463,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 9727
+        },
+        "clean": {
+          "affected": 10,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 22,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9361840453635655,
+          "missed": 21280,
+          "new_train_loss": 0,
+          "removed": 9727,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 9727
+        },
+        "corrupted": {
+          "affected": 8,
+          "cases": 8,
+          "cases_with_false": 8,
+          "exact": 0,
+          "false_paths": 8,
+          "false_removed": 6736,
+          "mean_iou": 0.8538194444444445,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 6736,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 4,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9025648539681616,
+          "missed": 5524,
+          "new_train_loss": 0,
+          "removed": 2247,
+          "target": 7771,
+          "true_paths": 4,
+          "true_removed": 2247
+        }
+      },
+      "unsupported_train": 0
+    },
+    "direct-two": {
+      "all_rows": 68,
+      "exact_rollbacks": 68,
+      "final": {
+        "all_consistent_truth": {
+          "affected": 14,
+          "cases": 66,
+          "cases_with_false": 4,
+          "exact": 20,
+          "false_paths": 4,
+          "false_removed": 2188,
+          "mean_iou": 0.9301913656308489,
+          "missed": 23910,
+          "new_train_loss": 0,
+          "removed": 9285,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 7097
+        },
+        "clean": {
+          "affected": 10,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9271119179783989,
+          "missed": 23910,
+          "new_train_loss": 0,
+          "removed": 7097,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 7097
+        },
+        "corrupted": {
+          "affected": 4,
+          "cases": 8,
+          "cases_with_false": 4,
+          "exact": 4,
+          "false_paths": 4,
+          "false_removed": 2188,
+          "mean_iou": 0.9525173611111112,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 2188,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 4,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.89136192510696,
+          "missed": 6154,
+          "new_train_loss": 0,
+          "removed": 1617,
+          "target": 7771,
+          "true_paths": 4,
+          "true_removed": 1617
+        }
+      },
+      "holdout": {
+        "accepted": 14,
+        "holdout_unavailable": 2,
+        "no_edit": 52
+      },
+      "limit_hits": 0,
+      "max_strokes": 7,
+      "rejected_reasons": {},
+      "train": {
+        "all_consistent_truth": {
+          "affected": 16,
+          "cases": 66,
+          "cases_with_false": 6,
+          "exact": 18,
+          "false_paths": 6,
+          "false_removed": 4292,
+          "mean_iou": 0.9246568538463372,
+          "missed": 23910,
+          "new_train_loss": 0,
+          "removed": 11389,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 7097
+        },
+        "clean": {
+          "affected": 10,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9271119179783989,
+          "missed": 23910,
+          "new_train_loss": 0,
+          "removed": 7097,
+          "target": 31007,
+          "true_paths": 10,
+          "true_removed": 7097
+        },
+        "corrupted": {
+          "affected": 6,
+          "cases": 8,
+          "cases_with_false": 6,
+          "exact": 2,
+          "false_paths": 6,
+          "false_removed": 4292,
+          "mean_iou": 0.9068576388888889,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 4292,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 4,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.89136192510696,
+          "missed": 6154,
+          "new_train_loss": 0,
+          "removed": 1617,
+          "target": 7771,
+          "true_paths": 4,
+          "true_removed": 1617
+        }
+      },
+      "unsupported_train": 0
+    },
+    "guided-one": {
+      "all_rows": 68,
+      "exact_rollbacks": 68,
+      "final": {
+        "all_consistent_truth": {
+          "affected": 11,
+          "cases": 66,
+          "cases_with_false": 4,
+          "exact": 24,
+          "false_paths": 4,
+          "false_removed": 3280,
+          "mean_iou": 0.9293672749108242,
+          "missed": 23531,
+          "new_train_loss": 0,
+          "removed": 10756,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 7476
+        },
+        "clean": {
+          "affected": 7,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 20,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.929442837733773,
+          "missed": 23531,
+          "new_train_loss": 0,
+          "removed": 7476,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 7476
+        },
+        "corrupted": {
+          "affected": 4,
+          "cases": 8,
+          "cases_with_false": 4,
+          "exact": 4,
+          "false_paths": 4,
+          "false_removed": 3280,
+          "mean_iou": 0.9288194444444444,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 3280,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 1,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.8714304514852769,
+          "missed": 7415,
+          "new_train_loss": 0,
+          "removed": 356,
+          "target": 7771,
+          "true_paths": 1,
+          "true_removed": 356
+        }
+      },
+      "holdout": {
+        "accepted": 11,
+        "holdout_unavailable": 2,
+        "no_edit": 55
+      },
+      "limit_hits": 0,
+      "max_strokes": 10,
+      "rejected_reasons": {},
+      "train": {
+        "all_consistent_truth": {
+          "affected": 13,
+          "cases": 66,
+          "cases_with_false": 6,
+          "exact": 22,
+          "false_paths": 6,
+          "false_removed": 6080,
+          "mean_iou": 0.9220019550455042,
+          "missed": 23531,
+          "new_train_loss": 0,
+          "removed": 13556,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 7476
+        },
+        "clean": {
+          "affected": 7,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 20,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.929442837733773,
+          "missed": 23531,
+          "new_train_loss": 0,
+          "removed": 7476,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 7476
+        },
+        "corrupted": {
+          "affected": 6,
+          "cases": 8,
+          "cases_with_false": 6,
+          "exact": 2,
+          "false_paths": 6,
+          "false_removed": 6080,
+          "mean_iou": 0.8680555555555556,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 6080,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 1,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.8714304514852769,
+          "missed": 7415,
+          "new_train_loss": 0,
+          "removed": 356,
+          "target": 7771,
+          "true_paths": 1,
+          "true_removed": 356
+        }
+      },
+      "unsupported_train": 0
+    },
+    "hypothesis": {
+      "all_rows": 68,
+      "exact_rollbacks": 68,
+      "final": {
+        "all_consistent_truth": {
+          "affected": 21,
+          "cases": 66,
+          "cases_with_false": 8,
+          "exact": 31,
+          "false_paths": 4,
+          "false_removed": 3664,
+          "mean_iou": 0.9376411693551515,
+          "missed": 19767,
+          "new_train_loss": 0,
+          "removed": 14904,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 11240
+        },
+        "clean": {
+          "affected": 17,
+          "cases": 58,
+          "cases_with_false": 4,
+          "exact": 27,
+          "false_paths": 0,
+          "false_removed": 384,
+          "mean_iou": 0.9388579589980077,
+          "missed": 19767,
+          "new_train_loss": 0,
+          "removed": 11624,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 11240
+        },
+        "corrupted": {
+          "affected": 4,
+          "cases": 8,
+          "cases_with_false": 4,
+          "exact": 4,
+          "false_paths": 4,
+          "false_removed": 3280,
+          "mean_iou": 0.9288194444444444,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 3280,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 2,
+          "cases": 10,
+          "cases_with_false": 2,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 226,
+          "mean_iou": 0.8772746071087545,
+          "missed": 6809,
+          "new_train_loss": 0,
+          "removed": 1188,
+          "target": 7771,
+          "true_paths": 1,
+          "true_removed": 962
+        }
+      },
+      "holdout": {
+        "accepted": 21,
+        "holdout_unavailable": 2,
+        "no_edit": 45
+      },
+      "limit_hits": 0,
+      "max_strokes": 10,
+      "rejected_reasons": {
+        "new_solid_disconnection": 2,
+        "new_train_foreground_loss": 5
+      },
+      "train": {
+        "all_consistent_truth": {
+          "affected": 23,
+          "cases": 66,
+          "cases_with_false": 10,
+          "exact": 29,
+          "false_paths": 6,
+          "false_removed": 6464,
+          "mean_iou": 0.9302758494898317,
+          "missed": 19767,
+          "new_train_loss": 0,
+          "removed": 17704,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 11240
+        },
+        "clean": {
+          "affected": 17,
+          "cases": 58,
+          "cases_with_false": 4,
+          "exact": 27,
+          "false_paths": 0,
+          "false_removed": 384,
+          "mean_iou": 0.9388579589980077,
+          "missed": 19767,
+          "new_train_loss": 0,
+          "removed": 11624,
+          "target": 31007,
+          "true_paths": 7,
+          "true_removed": 11240
+        },
+        "corrupted": {
+          "affected": 6,
+          "cases": 8,
+          "cases_with_false": 6,
+          "exact": 2,
+          "false_paths": 6,
+          "false_removed": 6080,
+          "mean_iou": 0.8680555555555556,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 6080,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 2,
+          "cases": 10,
+          "cases_with_false": 2,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 226,
+          "mean_iou": 0.8772746071087545,
+          "missed": 6809,
+          "new_train_loss": 0,
+          "removed": 1188,
+          "target": 7771,
+          "true_paths": 1,
+          "true_removed": 962
+        }
+      },
+      "unsupported_train": 4890
+    },
+    "no-edit": {
+      "all_rows": 68,
+      "exact_rollbacks": 68,
+      "final": {
+        "all_consistent_truth": {
+          "affected": 0,
+          "cases": 66,
+          "cases_with_false": 0,
+          "exact": 24,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9186270353317165,
+          "missed": 31007,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 31007,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 31007,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 0,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.8654969351599211,
+          "missed": 7771,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 7771,
+          "true_paths": 0,
+          "true_removed": 0
+        }
+      },
+      "holdout": {
+        "no_edit": 68
+      },
+      "limit_hits": 0,
+      "max_strokes": 0,
+      "rejected_reasons": {},
+      "train": {
+        "all_consistent_truth": {
+          "affected": 0,
+          "cases": 66,
+          "cases_with_false": 0,
+          "exact": 24,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9186270353317165,
+          "missed": 31007,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 31007,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "clean": {
+          "affected": 0,
+          "cases": 58,
+          "cases_with_false": 0,
+          "exact": 16,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.9074031781360911,
+          "missed": 31007,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 31007,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "corrupted": {
+          "affected": 0,
+          "cases": 8,
+          "cases_with_false": 0,
+          "exact": 8,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 1.0,
+          "missed": 0,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 0,
+          "true_paths": 0,
+          "true_removed": 0
+        },
+        "new_shapes": {
+          "affected": 0,
+          "cases": 10,
+          "cases_with_false": 0,
+          "exact": 0,
+          "false_paths": 0,
+          "false_removed": 0,
+          "mean_iou": 0.8654969351599211,
+          "missed": 7771,
+          "new_train_loss": 0,
+          "removed": 0,
+          "target": 7771,
+          "true_paths": 0,
+          "true_removed": 0
+        }
+      },
+      "unsupported_train": 0
+    }
+  },
+  "batches": 2,
+  "clean_cases": 58,
+  "corrupted_cases": 8,
+  "duplicate_groups": [
+    {
+      "all_no_edits": true,
+      "identical": true,
+      "size": 5
+    },
+    {
+      "all_no_edits": true,
+      "identical": true,
+      "size": 2
+    },
+    {
+      "all_no_edits": true,
+      "identical": true,
+      "size": 5
+    },
+    {
+      "all_no_edits": true,
+      "identical": true,
+      "size": 2
+    }
+  ],
+  "inconsistent_cases": 2,
+  "protocol": {
+    "brush": {
+      "arms": [
+        "no-edit",
+        "hypothesis",
+        "direct-one",
+        "direct-two",
+        "guided-one"
+      ],
+      "attempt_limit": 24,
+      "background": "available binary background, independent antipodal axes counted once",
+      "edit_limit": 2048,
+      "holdout": "veto whole transaction on new lost foreground or no available heldout ray through any changed cell; no refit",
+      "ns2": {
+        "angles": [
+          0,
+          45,
+          90,
+          135
+        ],
+        "arms": [
+          "full",
+          "mask-only",
+          "no-shadow"
+        ],
+        "fitting": "train only, same fine circle grid and depth grid; two bounded RGB albedos",
+        "geometry": "registered voxel slab, centered opening, optional fixed exterior handle",
+        "grid": [
+          36,
+          16,
+          36
+        ],
+        "holdout": "veto only, frozen parameters and albedos; no reselection",
+        "image": [
+          44,
+          44
+        ],
+        "radii": [
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          7.0,
+          7.5
+        ],
+        "rigs": {
+          "ambient": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            0.62,
+            0.0
+          ],
+          "light_a": [
+            [
+              0.63,
+              0.75,
+              0.24
+            ],
+            0.23,
+            0.76
+          ],
+          "light_b": [
+            [
+              -0.67,
+              0.5,
+              0.55
+            ],
+            0.29,
+            0.67
+          ]
+        },
+        "stretch": [
+          1.0,
+          1.5
+        ],
+        "thickness": 10,
+        "thresholds": {
+          "class_absolute": 0.008,
+          "class_relative": 0.12,
+          "holdout_max": 0.075,
+          "shape_absolute": 0.004,
+          "shape_relative": 0.1,
+          "train_max": 0.075
+        },
+        "views": {
+          "bottom": [
+            0.15,
+            -1.0,
+            0.1
+          ],
+          "east": [
+            1.0,
+            0.85,
+            0.0
+          ],
+          "new_diag": [
+            0.75,
+            0.8,
+            -1.0
+          ],
+          "new_west": [
+            -1.0,
+            0.55,
+            -0.7
+          ],
+          "north": [
+            -0.35,
+            0.85,
+            1.0
+          ],
+          "side_x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "side_z": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "top": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      },
+      "relative_shape_gain": 0.1,
+      "safeguards": "new foreground losses, increasing solid components, every new through component must contain a witnessed path; no edits based on holdout",
+      "scales": [
+        3.0,
+        6.0,
+        9.0,
+        10.5
+      ],
+      "schema": "ns3-brush-v1",
+      "scope": "registered slab LOCAL only, remove only, shallow first within scale",
+      "shape_gain": 0.004,
+      "stroke_limit": 192,
+      "variants": [
+        "straight",
+        "taper",
+        "slope",
+        "asymmetric",
+        "taper_asymmetric"
+      ]
+    },
+    "fixture": {
+      "added": [
+        "tapered_pocket",
+        "sloped_pocket",
+        "asymmetric_pocket",
+        "tapered_through",
+        "taper_asymmetric_through",
+        "single_corrupt_mask",
+        "joint_corrupt_acquisition",
+        "unavailable_holdout",
+        "occluded_corruption"
+      ],
+      "base_ns2_cases": 25,
+      "corruption": "wrong top-only photo/mask, coherently wrong multi-view photo/masks, unavailable holdout and side-only holdout",
+      "geometry": "off-grid radii and angles; varied lighting rigs/albedo/noise; small alternatives, no real photos",
+      "holdout": [
+        "north",
+        "new_diag",
+        "new_west"
+      ],
+      "shape_selection": "NS2 class winner; fixed optional five rim/floor variants need margin, no unknown promotion",
+      "train": [
+        "top",
+        "bottom",
+        "east",
+        "side_z"
+      ]
+    }
+  },
+  "raw": {
+    "raw_hypothesis": {
+      "all_consistent_truth": {
+        "affected": 23,
+        "cases": 66,
+        "cases_with_false": 12,
+        "exact": 29,
+        "false_paths": 6,
+        "false_removed": 6588,
+        "mean_iou": 0.9320971227176477,
+        "missed": 19011,
+        "new_train_loss": 22,
+        "removed": 18584,
+        "target": 31007,
+        "true_paths": 7,
+        "true_removed": 11996
+      },
+      "clean": {
+        "affected": 17,
+        "cases": 58,
+        "cases_with_false": 6,
+        "exact": 27,
+        "false_paths": 0,
+        "false_removed": 508,
+        "mean_iou": 0.940930442326212,
+        "missed": 19011,
+        "new_train_loss": 22,
+        "removed": 12504,
+        "target": 31007,
+        "true_paths": 7,
+        "true_removed": 11996
+      },
+      "corrupted": {
+        "affected": 6,
+        "cases": 8,
+        "cases_with_false": 6,
+        "exact": 2,
+        "false_paths": 6,
+        "false_removed": 6080,
+        "mean_iou": 0.8680555555555556,
+        "missed": 0,
+        "new_train_loss": 0,
+        "removed": 6080,
+        "target": 0,
+        "true_paths": 0,
+        "true_removed": 0
+      },
+      "new_shapes": {
+        "affected": 2,
+        "cases": 10,
+        "cases_with_false": 2,
+        "exact": 0,
+        "false_paths": 0,
+        "false_removed": 230,
+        "mean_iou": 0.879401658926068,
+        "missed": 6685,
+        "new_train_loss": 4,
+        "removed": 1316,
+        "target": 7771,
+        "true_paths": 1,
+        "true_removed": 1086
+      }
+    },
+    "raw_straight": {
+      "all_consistent_truth": {
+        "affected": 23,
+        "cases": 66,
+        "cases_with_false": 12,
+        "exact": 29,
+        "false_paths": 6,
+        "false_removed": 6680,
+        "mean_iou": 0.9319997618398723,
+        "missed": 18951,
+        "new_train_loss": 51,
+        "removed": 18736,
+        "target": 31007,
+        "true_paths": 7,
+        "true_removed": 12056
+      },
+      "clean": {
+        "affected": 17,
+        "cases": 58,
+        "cases_with_false": 6,
+        "exact": 27,
+        "false_paths": 0,
+        "false_removed": 600,
+        "mean_iou": 0.9408196523618471,
+        "missed": 18951,
+        "new_train_loss": 51,
+        "removed": 12656,
+        "target": 31007,
+        "true_paths": 7,
+        "true_removed": 12056
+      },
+      "corrupted": {
+        "affected": 6,
+        "cases": 8,
+        "cases_with_false": 6,
+        "exact": 2,
+        "false_paths": 6,
+        "false_removed": 6080,
+        "mean_iou": 0.8680555555555556,
+        "missed": 0,
+        "new_train_loss": 0,
+        "removed": 6080,
+        "target": 0,
+        "true_paths": 0,
+        "true_removed": 0
+      },
+      "new_shapes": {
+        "affected": 2,
+        "cases": 10,
+        "cases_with_false": 2,
+        "exact": 0,
+        "false_paths": 0,
+        "false_removed": 322,
+        "mean_iou": 0.8787590771327514,
+        "missed": 6625,
+        "new_train_loss": 33,
+        "removed": 1468,
+        "target": 7771,
+        "true_paths": 1,
+        "true_removed": 1146
+      }
+    }
+  },
+  "schema": "ns3-public-aggregate-v1",
+  "selected_variants": {
+    "straight": 27,
+    "taper": 1,
+    "unknown": 40
+  },
+  "temporary_transactions_only": true,
+  "total_cases": 68
+}

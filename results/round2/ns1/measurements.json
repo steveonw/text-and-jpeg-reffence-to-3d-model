@@ -1,0 +1,63 @@
+{
+  "cropped_ray_fixture": {
+    "candidate_surface": 16,
+    "in_frame": 16,
+    "seen_empty": 0,
+    "total_cells": 144,
+    "unseen": 128,
+    "unseen_still_unknown": 128
+  },
+  "schema": "negative-space-ns1-v1",
+  "synthetic_cutouts": [
+    {
+      "case": "exact gap",
+      "explicit_mask_open": 1009,
+      "flat_added": 0,
+      "flat_render_open": 1009,
+      "legacy_open": 1009,
+      "region_pixels": 1009,
+      "rgb_observed_labels": 0,
+      "true_empty": true
+    },
+    {
+      "case": "exact-gray paint",
+      "explicit_mask_open": 0,
+      "flat_added": 0,
+      "flat_render_open": 1009,
+      "legacy_open": 1009,
+      "region_pixels": 1009,
+      "rgb_observed_labels": 0,
+      "true_empty": false
+    },
+    {
+      "case": "near-gray shading",
+      "explicit_mask_open": 0,
+      "flat_added": 1009,
+      "flat_render_open": 0,
+      "legacy_open": 1009,
+      "region_pixels": 1009,
+      "rgb_observed_labels": 0,
+      "true_empty": false
+    },
+    {
+      "case": "offset background gap",
+      "explicit_mask_open": 1009,
+      "flat_added": 1009,
+      "flat_render_open": 0,
+      "legacy_open": 1009,
+      "region_pixels": 1009,
+      "rgb_observed_labels": 0,
+      "true_empty": true
+    },
+    {
+      "case": "noisy gap",
+      "explicit_mask_open": 1009,
+      "flat_added": 1009,
+      "flat_render_open": 0,
+      "legacy_open": 1009,
+      "region_pixels": 1009,
+      "rgb_observed_labels": 0,
+      "true_empty": true
+    }
+  ]
+}

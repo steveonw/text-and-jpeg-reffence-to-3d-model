@@ -12,10 +12,17 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage
 from skimage import measure
+from pathlib import Path
+import hashlib
+from negative_space import POLICIES, legacy_cutout, cutout as cutout_proposal
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--method", choices=("voxel", "signed"), default="voxel",
                 help="Original binary votes or interpolated outline distances")
+ap.add_argument("--cutout-policy", choices=POLICIES, default="legacy",
+                help="legacy replay (default), controlled flat-render RGB hypothesis, or explicit-mask")
+ap.add_argument("--cutout-mask-dir", help="independently justified R2-NN.mask.png files (explicit-mask only)")
+ap.add_argument("--cutout-audit", action="store_true", help="save candidate masks, deltas and pixel evidence")
 ap.add_argument("--imgs", default=f"{ROOT}/data/round2/images")
 ap.add_argument("--cams", default=f"{ROOT}/data/round2/cameras.json")
 ap.add_argument("--outdir", default=f"{ROOT}/out/round2")
@@ -38,6 +45,8 @@ ap.add_argument("--cpow", type=float, default=10)
 ap.add_argument("--nsmooth", type=float, default=3.0)
 ap.add_argument("--keep", default="largest", help="largest | all")
 A = ap.parse_args()
+if (A.cutout_policy == "explicit-mask") != bool(A.cutout_mask_dir):
+    ap.error("--cutout-mask-dir is required with explicit-mask and not allowed otherwise")
 import os; os.makedirs(A.outdir, exist_ok=True)
 T0 = time.time()
 
@@ -57,15 +66,49 @@ def load(k):
     return np.asarray(Image.open(f"{A.imgs}/R2-{k:02d}.png").convert("RGB"))
 
 
-def cutout(rgb):
-    """Kai = pixels that differ from the flat background colour. Enclosed background (a gap between legs or arm and
-    body) stays open; only tiny specks are filled."""
-    fg = np.abs(rgb.astype(int) - BG).sum(2) > 9
-    fg = ndimage.binary_opening(fg)
-    lab, n = ndimage.label(fg); fg = lab == 1 + int(np.argmax(ndimage.sum(fg, lab, range(1, n + 1))))
-    holes = ndimage.binary_fill_holes(fg) & ~fg; hl, hn = ndimage.label(holes)
-    small = np.isin(hl, 1 + np.nonzero(ndimage.sum(holes, hl, range(1, hn + 1)) < 40)[0])
-    return fg | small
+CUTOUT_AUDIT = A.cutout_audit or A.cutout_policy != "legacy"
+CUTOUT_DIR = Path(A.outdir) / f"{A.out}_cutout"
+CUTOUT_RECORDS = {}
+if CUTOUT_AUDIT:
+    CUTOUT_DIR.mkdir(parents=True, exist_ok=True)
+    if any(CUTOUT_DIR.iterdir()):
+        raise ValueError(f"cutout audit directory is not empty: {CUTOUT_DIR}")
+
+
+def cutout(k, rgb):
+    """Use explicit policy; preserve the old default mask bytes."""
+    if A.cutout_policy == "legacy" and not CUTOUT_AUDIT:
+        return legacy_cutout(rgb, BG)
+    trusted = None
+    mask_hash = None
+    if A.cutout_policy == "explicit-mask":
+        path = Path(A.cutout_mask_dir) / f"R2-{k:02d}.mask.png"
+        with Image.open(path) as im:
+            if im.mode not in ("1", "L"):
+                raise ValueError(f"{path}: expected monochrome binary mask")
+            raw = np.asarray(im.convert("L"))
+        if not np.isin(raw, (0, 255)).all():
+            raise ValueError(f"{path}: expected only 0 and 255")
+        trusted = raw == 255
+        mask_hash = hashlib.sha256(path.read_bytes()).hexdigest()
+    proposal = cutout_proposal(rgb, BG, A.cutout_policy, trusted_mask=trusted)
+    if CUTOUT_AUDIT:
+        stem = f"R2-{k:02d}"
+        np.savez_compressed(CUTOUT_DIR / f"{stem}.npz", candidate=proposal.candidate,
+                            legacy=proposal.legacy, added=proposal.added,
+                            removed=proposal.removed, enclosed=proposal.enclosed,
+                            pixel_labels=proposal.labels)
+        CUTOUT_RECORDS[stem] = dict(
+            rgb_sha256=hashlib.sha256(rgb.tobytes()).hexdigest(),
+            explicit_mask_sha256=mask_hash, legacy_available=proposal.legacy_available, added=int(proposal.added.sum()),
+            removed=int(proposal.removed.sum()),
+            labeled_pixels=int(np.count_nonzero(proposal.labels)),
+            regions=proposal.regions)
+        (CUTOUT_DIR / "manifest.json").write_text(json.dumps(dict(
+            policy=A.cutout_policy, background_rgb=BG.tolist(),
+            label_names={"0": "unknown", "1": "explicit background", "2": "explicit foreground"},
+            records=CUTOUT_RECORDS), sort_keys=True, indent=2) + "\n")
+    return proposal.candidate
 
 
 x0, x1, y0, y1, z0, z1 = map(float, A.box.split(","))
@@ -87,7 +130,7 @@ def proj(k, pts=None, *, slab=slice(None)):
 
 MASK = {}; RGB = {}
 for k in sorted(set(ids(A.carve) + ids(A.colour))):
-    RGB[k] = load(k); MASK[k] = cutout(RGB[k])
+    RGB[k] = load(k); MASK[k] = cutout(k, RGB[k])
 t_cut = time.time() - T0
 
 # ---- carve
@@ -158,7 +201,8 @@ if A.depth:
     votes = np.zeros(shape, np.int8)
     for k, src in pairs:
         m = MASK[k]; H, W = m.shape
-        dep = guess_depth(load(src), cutout(load(src)))
+        src_rgb = load(src)
+        dep = guess_depth(src_rgb, cutout(src, src_rgb))
         u, v, d = proj(k, P); u = np.round(u).astype(int); v = np.round(v).astype(int)
         r = max(1, int(round(A.vs * CAM[k]["pixels_per_unit"] / 2)))
         supported = rim > onrim[k] if k in onrim else rim > 0

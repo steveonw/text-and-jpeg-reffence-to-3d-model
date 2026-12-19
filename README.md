@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**NS.1** adds [opt-in negative-space cutout policies and explicit evidence states](docs/round2/STEP_NS1.md). Legacy carving is unchanged; the flat-background mode is a conditional RGB hypothesis, not proof of a hole. Cropped and unavailable rays abstain. [Synthetic measurements](results/round2/ns1/measurements.json). Next: NS.2 local hypotheses; the separate 10A.1 deformation queue remains open.
+
 **Step 10A.0** fixes clean test discovery and single-module imports (442 tests passed). [Renderer maintenance verification](https://github.com/steveonw/cpu3d-phyon/blob/main/docs/MAINTENANCE_10A_0.md). [Hosted compatibility gate](https://github.com/steveonw/text-and-jpeg-reffence-to-3d-model/actions/runs/50250400664): all 290 archived views match their frozen RGB/depth hashes, masks and coverage at one and eight workers, and the exact candidate archive installs successfully. `requirements-render.txt` now pins renderer `8f327ec`.
  
 **Step 10A** introduces experimental [controlled skinning and skinned GLB export](docs/round2/STEP_10A.md), including a procedural two-joint hinge fixture. No production model or renderer defaults changed. Next: compare joint-deformation alternatives.

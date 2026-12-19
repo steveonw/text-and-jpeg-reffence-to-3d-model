@@ -1,0 +1,448 @@
+{
+  "authorized": false,
+  "cases": [
+    {
+      "case": "matching",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 529,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 0
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 441,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 120
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 361,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 232
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 225,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 432
+        }
+      },
+      "truth_note": null
+    },
+    {
+      "case": "extra_bridge",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 99,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 430,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 0
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 63,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 302,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 120
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 35,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 178,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 232
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 3,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": null,
+          "shared_interior": 0,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 432
+        }
+      },
+      "truth_note": null
+    },
+    {
+      "case": "missing_surface",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 99,
+          "rgb_mae": 0.0,
+          "shared_interior": 430,
+          "source_foreground": 430,
+          "window_pixels": 961,
+          "withheld_or_border": 0
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 63,
+          "rgb_mae": 0.0,
+          "shared_interior": 302,
+          "source_foreground": 430,
+          "window_pixels": 961,
+          "withheld_or_border": 120
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 35,
+          "rgb_mae": 0.0,
+          "shared_interior": 178,
+          "source_foreground": 430,
+          "window_pixels": 961,
+          "withheld_or_border": 232
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 3,
+          "rgb_mae": null,
+          "shared_interior": 0,
+          "source_foreground": 430,
+          "window_pixels": 961,
+          "withheld_or_border": 432
+        }
+      },
+      "truth_note": null
+    },
+    {
+      "case": "ambiguous_paint_or_opening",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 430,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 99
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 302,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 219
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 178,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 331
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": null,
+          "shared_interior": 0,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 531
+        }
+      },
+      "truth_note": null
+    },
+    {
+      "case": "unknown_aperture",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 430,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 99
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 302,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 259
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 178,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 415
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 99,
+          "missing": 0,
+          "rgb_mae": null,
+          "shared_interior": 0,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 723
+        }
+      },
+      "truth_note": null
+    },
+    {
+      "case": "one_pixel_shift",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 23,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 23,
+          "rgb_mae": 0.0,
+          "shared_interior": 506,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 0
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 420,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 120
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 342,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 232
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 210,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 432
+        }
+      },
+      "truth_note": null
+    },
+    {
+      "case": "appearance_only",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 100.0,
+          "shared_interior": 529,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 0
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 100.0,
+          "shared_interior": 441,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 120
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 100.0,
+          "shared_interior": 361,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 232
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 529,
+          "excess": 0,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 100.0,
+          "shared_interior": 225,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 432
+        }
+      },
+      "truth_note": null
+    },
+    {
+      "case": "all_hypotheses_wrong",
+      "sensitivity": {
+        "0": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 99,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 430,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 0
+        },
+        "1": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 63,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 302,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 120
+        },
+        "2": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 35,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": 0.0,
+          "shared_interior": 178,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 232
+        },
+        "4": {
+          "authorized": false,
+          "consensus_foreground": 430,
+          "excess": 3,
+          "mask_disagreement_or_unavailable": 0,
+          "missing": 0,
+          "rgb_mae": null,
+          "shared_interior": 0,
+          "source_foreground": 529,
+          "window_pixels": 961,
+          "withheld_or_border": 432
+        }
+      },
+      "truth_note": "solid source is correct; correlated erroneous target masks"
+    }
+  ],
+  "opposite_direction_groups": [
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      2
+    ]
+  ],
+  "schema": "ns25-synthetic-screen-triage-v1"
+}

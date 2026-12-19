@@ -100,3 +100,7 @@ in the user's evidence archive, not this repository.
 ## Continuation handoff and private evidence
 
 See [H.6 handoff and Library filename index](H6_HANDOFF.md) and the [one-page handoff sheet](cpu3d-h6-handoff.pdf). Full private evidence is in the owner's authorized ChatGPT Library, not committed here.
+
+## Completed successor
+
+H.7 is now complete. Continue with [H.7 handoff and private Library index](H7_HANDOFF.md).

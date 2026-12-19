@@ -1,0 +1,17 @@
+{
+ "schema":"ns29-synthetic-surface-line-v1",
+ "development_seed":2919,"evaluation_seed":29931,
+ "evaluation_replicates":4,
+ "fit_views":[[-35,-12,0],[0,0,1],[32,13,2],[5,25,0],[-26,19,1],[0,0,2],[0,0,1]],
+ "novel_views":[[-48,17,3],[44,-18,4],[16,30,5]],
+ "image_size":192,"world_scale":87,
+ "anchor_step":0.025,"flank_distance":0.065,"min_abs_contrast":22,
+ "quiet_abs_contrast":10,"min_distinct_axes":3,"min_light_states":2,
+ "axis_tolerance_deg":0.1,"depth_tolerance":0.022,
+ "registration_offsets_px":[[0,0],[-1,0],[1,0],[0,-1],[0,1]],
+ "same_probe_tolerance":"all five fixed registration offsets must give same signed contrast state; uncertainty blocks an axis",
+ "test_cases":["painted_line","moving_shadow","view_highlight","open_gap","occluded_paint","registration_shift","static_shadow_twin","clean","persistent_bright","opposite_polarity"],
+ "repair_proposal":"only persistent contrast anchors, local radius 0.028; median signed center RGB across fit views; no geometry edit; proposal not authorized; baseline uniform source",
+ "scoring":"freeze fit predictions before accessing novel-view truth; compare heldout RGB MAE on target and source panel-common pixels and known intrinsic material, with clean/ambiguous cases; no thresholds changed after scoring",
+ "limits":"orthographic analytical planar witnesses, exact source geometry except open gap; target masks known in synthetic fixture; no depth supplied from target; apparent persistence not proof of paint/material or geometry; paired identical fit twin remains intentionally ambiguous."
+}

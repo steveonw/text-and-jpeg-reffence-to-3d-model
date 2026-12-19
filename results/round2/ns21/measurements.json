@@ -1,0 +1,1102 @@
+{
+  "authorized_count": 0,
+  "cases": 50,
+  "identical_input_groups": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    2
+  ],
+  "max_source_faces": 547596,
+  "rows": [
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "rect_through",
+      "id": "1ce3f8bdd25ca16e",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "oval_through",
+      "id": "271e63c514ba498e",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 168,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "dense_through",
+      "id": "0112baa1db7d1020",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 122496,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 1,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "pocket",
+      "id": "86a23c379e78dff7",
+      "intent": "pocket",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 1,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "paint",
+      "id": "cf353bd8ab2ed95e",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 1,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "shadow",
+      "id": "54d41ff528aaed2a",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "solid",
+      "id": "ef74bca2337c8468",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "hidden_cavity",
+      "id": "013c04659616f52c",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "shared_false_mask",
+      "id": "9ae93da8e440bbbc",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "one_false_mask",
+      "id": "c179471070b4d221",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "opposite mask disagreement"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "unknown_upper",
+      "id": "159e3231c215006d",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "reference or source pixels unavailable"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "unknown_lower",
+      "id": "ef2a160fda338e6a",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "reference or source pixels unavailable"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "unknown_away",
+      "id": "140e47b771aafb3f",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "shifted_mask",
+      "id": "fcb8fac73bdbb86d",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "nonconvex boundary"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "edge_notch",
+      "id": "8e6f3c1143c467a8",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "cue meets source silhouette or grazing projection"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "cropped",
+      "id": "ffd3fbd32c27eb0e",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "cue meets viewport edge"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "tiny",
+      "id": "e5cb7f858b8ad1b8",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "cue below pixel budget"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "coarse",
+      "id": "555d279c3891df47",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "cue below pixel budget"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "mismatched_rim",
+      "id": "a5928316a9cefd6c",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "nonconvex boundary"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "obstructed_prism",
+      "id": "b9797ebd8cf1b577",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "outside surface intersects or approaches swept prism"
+      ],
+      "replica": 0,
+      "source_faces": 332,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "protected_halo",
+      "id": "2551746546752bdf",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "protected or oversized normal halo"
+      ],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "existing_gap",
+      "id": "2c4cee42672113e4",
+      "intent": "through",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 288,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 2,
+      "candidates": 2,
+      "components": 2,
+      "cue_rim_iou": [
+        1.0,
+        1.0
+      ],
+      "exact_pairs": 2,
+      "expected_pairs": 2,
+      "family": "two_openings",
+      "id": "e3e2f126cba2356f",
+      "intent": "through",
+      "pair_iou": [
+        1.0,
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 49,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "noise",
+      "id": "911221c0eedd3e85",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "component_budget_withheld"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "low_contrast",
+      "id": "60ff37248e61e8af",
+      "intent": "pocket",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 0,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "rect_through",
+      "id": "2a408ccc999a7513",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "oval_through",
+      "id": "0c2b057b39e16671",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 168,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "dense_through",
+      "id": "c75fa703a6e8b610",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 547596,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 1,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "pocket",
+      "id": "146a39f1b3fefdae",
+      "intent": "pocket",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 1,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "paint",
+      "id": "4b8a8f854401cc32",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 1,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "shadow",
+      "id": "0d4257c173a1865f",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "solid",
+      "id": "8ea2918d8e3ceffe",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "hidden_cavity",
+      "id": "9d5a31533a1a5daf",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "shared_false_mask",
+      "id": "addbe6ae95d8ab29",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "one_false_mask",
+      "id": "6f28d1113b10aa86",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "opposite mask disagreement"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "unknown_upper",
+      "id": "3867639fcddcd0cf",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "reference or source pixels unavailable"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "unknown_lower",
+      "id": "b817cc9461c44dcb",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "reference or source pixels unavailable"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 1,
+      "candidates": 1,
+      "components": 1,
+      "cue_rim_iou": [
+        1.0
+      ],
+      "exact_pairs": 1,
+      "expected_pairs": 1,
+      "family": "unknown_away",
+      "id": "3af3d9e6c15662e2",
+      "intent": "through",
+      "pair_iou": [
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "shifted_mask",
+      "id": "fcf1d439c912b837",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "nonconvex boundary"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "edge_notch",
+      "id": "3ab5fa0b39bff1c6",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "cue meets source silhouette or grazing projection"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "cropped",
+      "id": "cbac15b6550b925f",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "cue meets viewport edge"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "tiny",
+      "id": "1d7142a98c0491e2",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "cue below pixel budget"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "coarse",
+      "id": "f8b9c408bed80a0c",
+      "intent": "through",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [
+        "cue below pixel budget"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "mismatched_rim",
+      "id": "f3b2f2b502f9f855",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "nonconvex boundary"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "obstructed_prism",
+      "id": "9223f6f4e6640be4",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "outside surface intersects or approaches swept prism"
+      ],
+      "replica": 1,
+      "source_faces": 332,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 1,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "protected_halo",
+      "id": "9e98a6891c59f2fa",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [
+        "protected or oversized normal halo"
+      ],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "existing_gap",
+      "id": "97f0ab93321f4190",
+      "intent": "through",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 288,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 2,
+      "candidates": 2,
+      "components": 2,
+      "cue_rim_iou": [
+        1.0,
+        1.0
+      ],
+      "exact_pairs": 2,
+      "expected_pairs": 2,
+      "family": "two_openings",
+      "id": "5a40315ac35c9aed",
+      "intent": "through",
+      "pair_iou": [
+        1.0,
+        1.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 49,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 0,
+      "family": "noise",
+      "id": "eec6a13dcbad3fdc",
+      "intent": "none",
+      "pair_iou": [],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "component_budget_withheld"
+    },
+    {
+      "appearance_candidates": 0,
+      "authorized": false,
+      "background_candidates": 0,
+      "candidates": 0,
+      "components": 0,
+      "cue_rim_iou": [],
+      "exact_pairs": 0,
+      "expected_pairs": 1,
+      "family": "low_contrast",
+      "id": "2d7b502566b6c001",
+      "intent": "pocket",
+      "pair_iou": [
+        0.0
+      ],
+      "preview_count": 0,
+      "reasons": [],
+      "replica": 1,
+      "source_faces": 320,
+      "status": "inspected"
+    }
+  ],
+  "schema": "ns21-score-v1",
+  "totals": {
+    "appearance_candidates": 6,
+    "background_candidates": 14,
+    "candidates": 20,
+    "exact_pairs": 14,
+    "expected_pairs": 24,
+    "preview_count": 0
+  }
+}

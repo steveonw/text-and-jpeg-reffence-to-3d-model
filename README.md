@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**NS.4** tests [intelligent observation and ideal calibrated first-hit range](docs/round2/STEP_NS4.md) · [62-case synthetic measurements](results/round2/ns4/measurements.json). In equal two-view trials fixed range recovered 18,563 valid cells, including 8,285 blind-recess cells; masks recovered no blind-recess cells. Adaptive range did not outperform the strong fixed pair. Corrupt sources still authorized wrong cuts before accurate holdout veto. No production edits; next NS.5 varied orientation and sparse targeted range.
+
 **NS.3** tests a reversible evidence-bounded scale brush: [protocol and limits](docs/round2/STEP_NS3.md) · [68-case measurements](results/round2/ns3/measurements.json) · [extra acquisition audit](results/round2/ns3/acquisition.json). Direct rays avoid wrong removals under accurate masks but correlated bad masks can authorize false cuts; near-axis review with two independent training directions caught those tested. No production edit. Next: NS.4 evidence-driven additional acquisition.
 
 **NS.2** compares paint, grooves, blind cavities and connected holes using matched local geometric hypotheses, trusted masks, RGB and cast shadows. [Protocol and limits](docs/round2/STEP_NS2.md) · [Synthetic measurements](results/round2/ns2/measurements.json). Across 50 fresh cases the full arm accepted 23 correct classes and abstained on 27, but hypothetical cell errors remain: no geometry edits applied. Next: NS.3 evidence-bounded scale brush.

@@ -6,6 +6,8 @@ anime-style character.
 
 ![Round 2 turntable](results/round2/turntable.gif)
 
+**NS.15** adds [protected source-only smoothing hypotheses](docs/round2/STEP_NS15.md) · [39 synthetic source measurements](results/round2/ns15/measurements.json) · [two matched direction controls](results/round2/ns15/carryover.json). Ordinary smoothing suggests 14 harmful clean-detail changes; protected proposals reduce this to 4 byte-identical intended/defective ambiguous sources, all withheld under truthful ranges. 11 correct unapproved previews, 12 overlays, 2 deliberately shared-false previews, 25 exact rollbacks. No actual depth, topology edit or authorization. NS.16 bounded addition/removal next.
+
 **NS.14** adds [adaptive original-face region construction](docs/round2/STEP_NS14.md) · [33 synthetic mesh results](results/round2/ns14/measurements.json). Stationary region eligibility improves from 8 to 17 of 33 sources (9 newly eligible, zero regressions); downstream frozen NS.13 transfer yields 9 correct unapproved previews, 10 overlays, 2 deliberately shared-false previews and 21 exact rollbacks. No displacement from construction alone, actual depth, topology edit or authorization. Next NS.15 protected smoothing and direction selection.
 
 **NS.13** adds the [dense local brush and protected normal refresh](docs/round2/STEP_NS13.md) · [11 synthetic mesh measurements](results/round2/ns13/measurements.json). Three correct unapproved previews including a 547,596-triangle mesh; six guard refusals, four overlay-only, one shared-false-range preview; eight exact rollbacks. Original triangle IDs, unaffected attributes and image bytes retained. No actual sensor, topology edit, custom normal/tangent reconstruction or authorization. NS.14 adaptive irregular region formation next.

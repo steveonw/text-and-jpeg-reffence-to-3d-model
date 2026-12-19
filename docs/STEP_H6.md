@@ -96,3 +96,7 @@ Use fixed fresh validation and clay rendering; require meaningful visible
 improvement without protected geometry or negative-space regression.
 Retain original mesh on failure. Keep the private exemplar art and meshes
 in the user's evidence archive, not this repository.
+
+## Continuation handoff and private evidence
+
+See [H.6 handoff and Library filename index](H6_HANDOFF.md) and the [one-page handoff sheet](cpu3d-h6-handoff.pdf). Full private evidence is in the owner's authorized ChatGPT Library, not committed here.

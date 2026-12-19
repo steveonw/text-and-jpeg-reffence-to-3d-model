@@ -14,7 +14,9 @@ MAX_VERTICES=1_000_000
 NORMAL_COS=np.cos(np.deg2rad(.5))
 
 def packed(s,name):
-    part=s.parts[0];a=s.document['accessors'][part.accessor_ids[name]]
+    part=s.parts[0];aid=part.accessor_ids[name]
+    need(sum(i==aid for i in part.accessor_ids.values())==1 and part.indices!=aid,'aliased '+name+' semantic')
+    a=s.document['accessors'][aid]
     k=a['bufferView'];v=s.document['bufferViews'][k];start=v.get('byteOffset',0);end=start+v['byteLength']
     need(a.get('byteOffset',0)==0 and v.get('byteStride',12)==12 and v['byteLength']==12*len(s.positions),'exclusive packed '+name+' required')
     need(sum(x.get('bufferView')==k for x in s.document['accessors'])==1,'aliased '+name+' accessor')

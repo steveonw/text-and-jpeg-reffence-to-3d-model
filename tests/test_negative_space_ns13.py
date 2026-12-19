@@ -80,6 +80,11 @@ class Tests(unittest.TestCase):
         for family,reason in [('obstacle','swept prism'),('occluder','not visible'),('custom_normal','authored')]:
             raw,_,_,p=fixture(family);path=self.dir/(family+'.glb');path.write_bytes(raw)
             with self.assertRaisesRegex(ValueError,reason):n.request(n.SceneIndex(load(path)),p)
+    def test_attribute_semantic_alias(self):
+        from dataclasses import replace
+        part=self.s.parts[0];attrs=dict(part.accessor_ids);attrs['COLOR_0']=attrs['NORMAL']
+        s=replace(self.s,parts=(replace(part,accessor_ids=attrs),))
+        with self.assertRaisesRegex(ValueError,'aliased NORMAL semantic'):n.SceneIndex(s)
     def test_near_coincident_seam(self):
         v=self.s.positions.copy();f=self.s.faces.copy();i=self.p['vertices'][0]
         x=v[i];tet=np.array([x,x+[.001,0,.002],x+[0,.001,.002],x+[0,0,.004]])

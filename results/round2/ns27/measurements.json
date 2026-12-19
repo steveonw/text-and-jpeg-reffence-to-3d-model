@@ -1,0 +1,50 @@
+{
+  "authorized": false,
+  "recipes": {
+    "diagonal": {
+      "changed_vertices": 2,
+      "heldout": {
+        "authorized": false,
+        "baseline_mae": 31.458333333333332,
+        "candidate_mae": 11.383333333333333,
+        "passes": true,
+        "pixels": 2,
+        "relative_gain": 0.6381456953642384,
+        "worst_view_regression": -20.075
+      },
+      "unsupported_unchanged": true
+    },
+    "ridge": {
+      "changed_vertices": 2,
+      "heldout": {
+        "authorized": false,
+        "baseline_mae": 31.458333333333332,
+        "candidate_mae": 9.941666666666668,
+        "passes": true,
+        "pixels": 2,
+        "relative_gain": 0.6839735099337748,
+        "worst_view_regression": -21.516666666666666
+      },
+      "unsupported_unchanged": true
+    }
+  },
+  "regression_control": {
+    "authorized": false,
+    "baseline_mae": 20.0,
+    "candidate_mae": 11.0,
+    "passes": false,
+    "pixels": 20,
+    "relative_gain": 0.45,
+    "worst_view_regression": 1.0
+  },
+  "schema": "ns27-synthetic-v1",
+  "unchanged_control": {
+    "authorized": false,
+    "baseline_mae": 0.0,
+    "candidate_mae": 0.0,
+    "passes": false,
+    "pixels": 10,
+    "relative_gain": 0.0,
+    "worst_view_regression": 0.0
+  }
+}

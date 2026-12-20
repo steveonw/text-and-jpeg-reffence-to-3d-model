@@ -1,5 +1,7 @@
 # Text and JPEG reference to 3D model
 
+**Stable production workflow — CPU3D Hybrid v1.0 (2026-12-19).** Build editable named parts first, use local carving only for difficult geometry, assemble independent assets, and deliver a real GLB with the clean original Studio CPU raster preview. See [the frozen workflow and validation results](docs/CPU3D_HYBRID_V1.md) and [portable utilities](kit/hybrid_v1/). The reconstruction research documented below remains available for explicit evidence-led experiments.
+
 Turn a set of reference pictures of a character (made by an image AI from a text prompt, or drawn) into a coloured
 3D model on an ordinary CPU, with no GPU and no large 3D-generation model. The test subject is Kai, an original
 anime-style character.

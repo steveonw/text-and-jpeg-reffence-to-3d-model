@@ -1,17 +1,18 @@
 # CPU3D Hybrid v1.0 — stable production workflow
 
 2026-12-19 | Production workflow frozen; research remains opt-in.
+2026-12-21 | Reference-first production clarification; tools and renderer unchanged.
 
 ## Decision
 
 The target is attractive, usable, editable static 3D objects, characters and scenes on an ordinary CPU. The production path is parts-first construction with local carving only where geometry needs it. Do not spend routine model runs repeatedly chasing research acceptance thresholds.
 
-1. Anchor the design in the supplied reference or one generated concept, if available. Request additional images only for useful targeted information. Synthetic views are artistic guidance, not metric geometry.
+1. Before constructing any new artistic asset or scene, obtain and inspect at least one relevant reference picture: supplied art first, otherwise one generated concept or a suitable existing visual reference when permitted. If none can be obtained, request a picture and defer the new build. For a scene, one overview can guide all modules; add views only for consequential ambiguities. Keep the accepted anchor unchanged and reuse it for revisions or rerenders. Technical smoke-test fixtures do not require an image. Synthetic views are artistic guidance, not metric geometry.
 2. Plan named modules, silhouette, proportions, interfaces and negative space in one coordinate system.
 3. Build actual parts: profiles, lofts, sweeps, solid shapes, shells, repeated assemblies and surface detail.
 4. Treat a difficult carve as its own fitted component: e.g. eye-socket mask, garment insert, animal muzzle, recessed vent. Preserve the stock/source and unchanged modules. Do not default to carving the whole subject.
 5. Assemble independent assets with explicit transforms and retain originals. Deliver named GLB meshes, optionally a Blender authoring file, and clean actual-export previews and turntables.
-6. Reopen, check valid finite geometry, inspect appearance from several directions and make at most one bounded correction pass unless a real blocking error requires resolution. Preserve the last valid version. Report known limits and deliver instead of reopening research indefinitely.
+6. Reopen, check valid finite geometry and compare the actual-export preview against the accepted reference for composition, proportions, pose and recognizable details. Inspect important contact and clearance from useful angles: for example, hands holding cards, arms clearing a table, hands above piano keys rather than through them, and the black/white key pattern. Make at most one bounded correction pass unless a real blocking error requires resolution. Preserve the last valid version. Report known limits and deliver instead of reopening research indefinitely.
 
 ## Implementation
 

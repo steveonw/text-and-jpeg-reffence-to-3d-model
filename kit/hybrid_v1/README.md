@@ -1,4 +1,6 @@
-# CPU3D Hybrid v1.1 portable utilities (compatible directory name)
+# CPU3D Hybrid portable utilities (compatible directory name)
+
+**Current agent workflow: v1.2.** The construction utilities below remain unchanged from v1.1. For the complete skill, adaptive close-up reference guidance, free-camera inspection and one bounded repair, use the [canonical skill repository](https://github.com/steveonw/cpu3d-ai-skill-and-workflow) or read the [v1.2 workflow notes](../../docs/CPU3D_HYBRID_V1_2.md).
 
 Dependency setup (Python 3.10+): pip install numpy scipy Pillow vtk. Install a C++17 compiler available as c++ (Linux/macOS compatible) and FFmpeg with libx264. VTK is required for carving, not previewing. Layered FastCut requires system GEOS >= 3.10 (libgeos_c.so.1 with constrained Delaunay triangulation); row shells require NumPy only. No GPU is needed. The original raster is compiled into a temporary shared library. The scripts expect static triangle GLB 2.0 with embedded buffers/images and no required extensions, skinning, morph targets, or compressed primitives.
 

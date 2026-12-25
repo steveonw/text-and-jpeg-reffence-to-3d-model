@@ -22,6 +22,10 @@ On December 19, 2026, this approach became the stable CPU3D Hybrid v1.0 workflow
 
 Tests progressed to human characters, an open bar with a bartender, a detailed starship, forest environments with animals, vehicles and a continuous camera flythrough. In a later exploratory run, a 60-second forest camera tour was rendered at 720p in about 95 seconds with six CPU workers. These are practical demonstrations, not formal comparisons with other systems. The result is a reusable, human-directed, AI-assisted production workflow, not a fully autonomous neural 3D generator.
 
+## December 25, 2026: Hybrid v1.1 and v1.2
+
+The creator approved FastCut and continuous cross-section lofts as complementary construction methods alongside named parts and original local SDF carving in v1.1. The subsequent Fen character test found that whole-body references alone did not sufficiently describe anatomy and accessories. Local detail views and both 45-degree free-camera checks supported targeted changes to face, hands, boots and pouch; the constructor modules and original renderer remained unchanged. This became v1.2, an adaptive artistic workflow, not a calibrated reconstruction claim. The new [CPU3D AI Skill & Workflow repository](https://github.com/steveonw/cpu3d-ai-skill-and-workflow) is the canonical portable skill distribution; this repository retains the earlier modeling and evidence-led research. See [v1.2 notes](CPU3D_HYBRID_V1_2.md).
+
 ## Acknowledgments and records
 
 Thanks to alparn for the original CPU3D renderer; steveonw for the research direction and creative decisions; and the three OpenAI sessions and OpenRouter and Claude reviewers for helping challenge assumptions, diagnose bugs and refine the approach.

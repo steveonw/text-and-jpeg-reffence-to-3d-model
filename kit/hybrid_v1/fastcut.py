@@ -78,7 +78,7 @@ class GEOS:
                 assert self.x(s,j,ct.byref(x)) and self.y(s,j,ct.byref(z))
                 t.append((round(x.value,10),round(z.value,10)))
             a,b,c=np.array(t)
-            if np.cross(b-a,c-a)<0:t=t[::-1]
+            if (b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0])<0:t=t[::-1]
             out.append(t)
         return out
     def close(self):

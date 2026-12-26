@@ -1,6 +1,6 @@
 # CPU3D Hybrid portable utilities (compatible directory name)
 
-**Current agent workflow: v1.7.** The four construction utilities and original raster remain unchanged. Read the [canonical skill repository](https://github.com/steveonw/cpu3d-ai-skill-and-workflow), [v1.7 handoff](../../docs/CPU3D_HYBRID_V1_7.md), and [face hybrid guide](face-hybrid.md). Optional orientation.py, uv_local.py, character_refine.py, garment_drape.py and hair_locks.py remain available. New optional Claude-contributed face_kit.py, textured.py, preview_uv.py and raster_uv.cpp support donor anatomy, mixed embedded image and vertex-color modules, and per-pixel base-color preview. Choose the likeness-first grafted sculpt or topology-preserving donor when useful; retain better originals. No new acceptance gates; use at most two purposeful local repairs. Original vertex-color exporter and Studio preview unchanged.
+**Current agent workflow: v1.8.** The four construction utilities and original raster remain unchanged. Read the [canonical skill repository](https://github.com/steveonw/cpu3d-ai-skill-and-workflow), [v1.8 handoff](../../docs/CPU3D_HYBRID_V1_8.md), [v1.7 handoff](../../docs/CPU3D_HYBRID_V1_7.md), and [face hybrid guide](face-hybrid.md). Optional orientation.py, uv_local.py, character_refine.py, garment_drape.py and hair_locks.py remain available. Optional Claude-contributed face_kit.py, textured.py, preview_uv.py and raster_uv.cpp support donor anatomy, mixed embedded image and vertex-color modules, and per-pixel base-color preview. Choose the likeness-first grafted sculpt or topology-preserving donor when useful; retain better originals. Optional ring_fit.py provides softened registered multi-view curvature for existing cross-section lofts; see [multi-view rings](multi-view-rings.md). No new acceptance gates; use at most two purposeful local repairs. Original vertex-color exporter and Studio preview unchanged.
 
 Dependency setup (Python 3.10+): pip install numpy scipy Pillow vtk. Install a C++17 compiler available as c++ (Linux/macOS compatible) and FFmpeg with libx264. VTK is required for carving, optional supported drape and hair filling, not previewing. Layered FastCut requires system GEOS >= 3.10 (libgeos_c.so.1 with constrained Delaunay triangulation); row shells require NumPy only. No GPU is needed. The original raster is compiled into a temporary shared library. The scripts expect static triangle GLB 2.0 with embedded buffers/images and no required extensions, skinning, morph targets, or compressed primitives.
 
@@ -17,6 +17,10 @@ Optional donor/texture fixtures and per-pixel check:
     python kit/hybrid_v1/face_kit.py /tmp/face-fixture.glb
     python kit/hybrid_v1/textured.py /tmp/texture-fixture.glb
     python kit/hybrid_v1/preview_uv.py --selftest
+
+Optional registered ring fit check:
+
+    python kit/hybrid_v1/ring_fit.py
 
 Preview your own GLB:
 

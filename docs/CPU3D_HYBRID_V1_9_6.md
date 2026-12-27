@@ -1,0 +1,7 @@
+# CPU3D Hybrid v1.9.6 — production handoff pointer
+
+2026-12-27. The canonical modeling skill is [v1.9.6](https://github.com/steveonw/cpu3d-ai-skill-and-workflow/blob/8e5357efa75fc2f30b817a087ab2a1f091d8f52d/docs/CPU3D_HYBRID_V1_9_6.md). This historical research repository and kit stay on their historical runtime; use the current canonical skill for production. Claude's v1.9.5 portability changes and v1.9.6 optional skin-join utility were independently reviewed, corrected and tested. Preserve the four construction methods, master reference, original Studio CPU rasterizer, coordinate conventions and at most two detailed visual repair rounds. No new evidence gates or mandatory Blender.
+
+The optional skin join backs up exact per-part arrays before replacing one explicitly selected closed group. It is not a fifth method; use before UV/material finishing only when a single solid organic surface is needed. It may erase small features and enclosed cavities and is insertion-order dependent for differing blend strengths. Technical tests passed for all four methods, hard surface, basic export, lettering, photo check, finish, the skin-join smoke, and both C++ and NumPy UV previews. Linux only independently verified; Shapely-bundled GEOS and Windows/macOS are not verified in the release review.
+
+The Combined Renderer stays unchanged. Nested alpha compositing (transparent anatomy shell over organs) is a deferred experiment, not a requirement. Previously deferred lighting/path-tracing work remains experimental. Private GLBs and images are not included.
